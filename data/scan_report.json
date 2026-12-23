@@ -1,0 +1,715 @@
+[
+ {
+  "council": "City of Karratha",
+  "html": 45,
+  "pdf": 0,
+  "error": 3,
+  "left": 2025,
+  "found": 58
+ },
+ {
+  "council": "Shire of Ashburton",
+  "html": 45,
+  "pdf": 18,
+  "error": 0,
+  "left": 214,
+  "found": 2
+ },
+ {
+  "council": "Shire of Augusta Margaret River",
+  "html": 10,
+  "pdf": 1,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Beverley",
+  "html": 19,
+  "pdf": 17,
+  "error": 0,
+  "left": 83,
+  "found": 9
+ },
+ {
+  "council": "Shire of Boddington",
+  "html": 27,
+  "pdf": 18,
+  "error": 0,
+  "left": 0,
+  "found": 4
+ },
+ {
+  "council": "Shire of Boyup Brook",
+  "html": 8,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 6
+ },
+ {
+  "council": "Shire of Bridgetown-Greenbushes",
+  "html": 36,
+  "pdf": 15,
+  "error": 1,
+  "left": 61,
+  "found": 1
+ },
+ {
+  "council": "Shire of Brookton",
+  "html": 26,
+  "pdf": 16,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Broome",
+  "html": 17,
+  "pdf": 18,
+  "error": 3,
+  "left": 0,
+  "found": 5
+ },
+ {
+  "council": "Shire of Broomehill-Tambellup",
+  "html": 44,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Bruce Rock",
+  "html": 28,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 2
+ },
+ {
+  "council": "Shire of Carnamah",
+  "html": 14,
+  "pdf": 0,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Carnarvon",
+  "html": 45,
+  "pdf": 18,
+  "error": 1,
+  "left": 107,
+  "found": 8
+ },
+ {
+  "council": "Shire of Chapman Valley",
+  "html": 35,
+  "pdf": 16,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Chittering",
+  "html": 27,
+  "pdf": 12,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Coolgardie",
+  "html": 18,
+  "pdf": 13,
+  "error": 1,
+  "left": 66,
+  "found": 5
+ },
+ {
+  "council": "Shire of Coorow",
+  "html": 0,
+  "pdf": 0,
+  "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Corrigin",
+  "html": 37,
+  "pdf": 0,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Cranbrook",
+  "html": 12,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Cuballing",
+  "html": 8,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 2
+ },
+ {
+  "council": "Shire of Cue",
+  "html": 30,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Cunderdin",
+  "html": 37,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Dalwallinu",
+  "html": 44,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 3
+ },
+ {
+  "council": "Shire of Dandaragan",
+  "html": 5,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Denmark",
+  "html": 43,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Derby-West Kimberley",
+  "html": 40,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 3
+ },
+ {
+  "council": "Shire of Dowerin",
+  "html": 31,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Dumbleyung",
+  "html": 5,
+  "pdf": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Dundas",
+  "html": 29,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of East Pilbara",
+  "html": 27,
+  "pdf": 0,
+  "known": 1,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Esperance",
+  "html": 39,
+  "pdf": 18,
+  "error": 0,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Exmouth",
+  "html": 27,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Gingin",
+  "html": 21,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 3
+ },
+ {
+  "council": "Shire of Gnowangerup",
+  "html": 16,
+  "pdf": 7,
+  "error": 1,
+  "left": 41,
+  "found": 5
+ },
+ {
+  "council": "Shire of Goomalling",
+  "html": 5,
+  "pdf": 9,
+  "error": 1,
+  "left": 90,
+  "found": 0
+ },
+ {
+  "council": "Shire of Irwin",
+  "html": 33,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Jerramungup",
+  "html": 32,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Katanning",
+  "html": 26,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Kellerberrin",
+  "html": 43,
+  "pdf": 18,
+  "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Kent",
+  "html": 39,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Kojonup",
+  "failed": "TimeoutError"
+ },
+ {
+  "council": "Shire of Kondinin",
+  "html": 26,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Koorda",
+  "html": 34,
+  "pdf": 14,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Kulin",
+  "html": 39,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Lake Grace",
+  "failed": "TimeoutError"
+ },
+ {
+  "council": "Shire of Leonora",
+  "html": 16,
+  "pdf": 15,
+  "error": 1,
+  "left": 214,
+  "found": 1
+ },
+ {
+  "council": "Shire of Meekatharra",
+  "html": 42,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 3
+ },
+ {
+  "council": "Shire of Menzies",
+  "html": 35,
+  "pdf": 18,
+  "error": 1,
+  "left": 53,
+  "found": 0
+ },
+ {
+  "council": "Shire of Merredin",
+  "html": 29,
+  "pdf": 18,
+  "error": 0,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Mingenew",
+  "html": 6,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 10
+ },
+ {
+  "council": "Shire of Moora",
+  "html": 38,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Morawa",
+  "html": 19,
+  "pdf": 16,
+  "error": 0,
+  "left": 204,
+  "found": 0
+ },
+ {
+  "council": "Shire of Mount Magnet",
+  "html": 4,
+  "pdf": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Mount Marshall",
+  "html": 16,
+  "pdf": 0,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Mukinbudin",
+  "html": 33,
+  "pdf": 14,
+  "error": 1,
+  "left": 0,
+  "found": 3
+ },
+ {
+  "council": "Shire of Murchison",
+  "html": 7,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Nannup",
+  "html": 25,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Narembeen",
+  "html": 36,
+  "pdf": 16,
+  "error": 1,
+  "left": 0,
+  "found": 7
+ },
+ {
+  "council": "Shire of Narrogin",
+  "html": 10,
+  "pdf": 17,
+  "error": 2,
+  "left": 61,
+  "found": 2
+ },
+ {
+  "council": "Shire of Northam",
+  "html": 45,
+  "pdf": 18,
+  "error": 1,
+  "left": 189,
+  "found": 1
+ },
+ {
+  "council": "Shire of Northampton",
+  "html": 19,
+  "pdf": 1,
+  "error": 0,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Nungarin",
+  "html": 4,
+  "pdf": 7,
+  "error": 9,
+  "left": 76,
+  "found": 0
+ },
+ {
+  "council": "Shire of Perenjori",
+  "html": 30,
+  "pdf": 15,
+  "error": 1,
+  "left": 87,
+  "found": 0
+ },
+ {
+  "council": "Shire of Pingelly",
+  "html": 35,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 2
+ },
+ {
+  "council": "Shire of Plantagenet",
+  "html": 27,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Quairading",
+  "html": 3,
+  "pdf": 18,
+  "error": 3,
+  "left": 0,
+  "found": 2
+ },
+ {
+  "council": "Shire of Ravensthorpe",
+  "html": 27,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Shark Bay",
+  "html": 6,
+  "pdf": 10,
+  "error": 2,
+  "left": 41,
+  "found": 0
+ },
+ {
+  "council": "Shire of Tammin",
+  "html": 29,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Three Springs",
+  "html": 15,
+  "pdf": 18,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Toodyay",
+  "html": 45,
+  "pdf": 0,
+  "error": 2,
+  "left": 216,
+  "found": 0
+ },
+ {
+  "council": "Shire of Trayning",
+  "html": 37,
+  "pdf": 16,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Upper Gascoyne",
+  "html": 24,
+  "pdf": 15,
+  "error": 1,
+  "left": 0,
+  "found": 6
+ },
+ {
+  "council": "Shire of Victoria Plains",
+  "html": 35,
+  "pdf": 15,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Wagin",
+  "html": 6,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Wandering",
+  "html": 29,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Shire of Waroona",
+  "html": 37,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of West Arthur",
+  "html": 4,
+  "pdf": 7,
+  "error": 1,
+  "left": 15,
+  "found": 1
+ },
+ {
+  "council": "Shire of Westonia",
+  "html": 41,
+  "pdf": 18,
+  "error": 7,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Wickepin",
+  "html": 32,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Williams",
+  "html": 44,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 5
+ },
+ {
+  "council": "Shire of Wiluna",
+  "html": 8,
+  "pdf": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Wongan-Ballidu",
+  "html": 35,
+  "pdf": 15,
+  "error": 1,
+  "left": 61,
+  "found": 1
+ },
+ {
+  "council": "Shire of Woodanilling",
+  "html": 6,
+  "pdf": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Wyalkatchem",
+  "html": 28,
+  "pdf": 16,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Shire of Wyndham-East Kimberley",
+  "html": 45,
+  "pdf": 18,
+  "error": 1,
+  "left": 2,
+  "found": 0
+ },
+ {
+  "council": "Shire of Yalgoo",
+  "html": 32,
+  "pdf": 18,
+  "error": 1,
+  "left": 0,
+  "found": 2
+ },
+ {
+  "council": "Shire of Yilgarn",
+  "html": 5,
+  "pdf": 18,
+  "error": 2,
+  "left": 0,
+  "found": 5
+ },
+ {
+  "council": "Shire of York",
+  "html": 32,
+  "pdf": 9,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Town of Port Hedland",
+  "html": 45,
+  "pdf": 16,
+  "error": 0,
+  "left": 6,
+  "found": 3
+ }
+]

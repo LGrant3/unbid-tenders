@@ -1,0 +1,22 @@
+{
+ "verdict": "no_bids",
+ "reference": "RFQ 04 25-26",
+ "title": "Three-bedroom staff house, Hatch Street",
+ "closed": "2026-03-31",
+ "decided": null,
+ "summary": "Build or deliver a three-bedroom, two-bathroom staff house.",
+ "quote": "the Shire did not receive any responses, whatsoever",
+ "key": "1aac1f0755e3",
+ "council": "Shire of Upper Gascoyne",
+ "state": "WA",
+ "url": "https://www.uppergascoyne.wa.gov.au/council-meetings/ordinary-council-meeting/ordinary-council-meeting-june-2026/122/documents/minutes_june-2026-confirmed-(7-files-merged).pdf",
+ "checked": "2026-12-23",
+ "reviewed_by": "hand check at launch",
+ "check": {
+  "now": "awarded",
+  "closed": null,
+  "evidence": "To award RFQ 04 25-26 to Modular Homes",
+  "evidence_url": "https://www.uppergascoyne.wa.gov.au/council-meetings/ordinary-council-meeting/ordinary-council-meeting-june-2026/122/documents/minutes_june-2026-confirmed-(7-files-merged).pdf",
+  "best_url": null
+ }
+}

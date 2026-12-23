@@ -1,0 +1,6 @@
+anthropic>=2.25,<3
+httpx>=0.28
+beautifulsoup4>=4.12
+lxml>=5
+pydantic>=2
+pytest>=8

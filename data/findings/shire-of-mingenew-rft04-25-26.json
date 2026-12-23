@@ -1,0 +1,22 @@
+{
+ "verdict": "no_bids",
+ "reference": "RFT04 25-26",
+ "title": "Recreation centre upgrade and evacuation hub",
+ "closed": "2026-02-27",
+ "decided": null,
+ "summary": "Design and build an upgrade of the Mingenew Recreation Centre as an evacuation hub. Budget $1,000,000 ex GST.",
+ "quote": "No tender response was received",
+ "key": "f27f20b3ce39",
+ "council": "Shire of Mingenew",
+ "state": "WA",
+ "url": "https://mingenew.wa.gov.au/wp-content/uploads/2026/09/15-September-2026-Ordinary-Council-Meeting-Minutes.pdf",
+ "checked": "2026-12-23",
+ "reviewed_by": "hand check at launch",
+ "check": {
+  "now": "awarded",
+  "closed": null,
+  "evidence": "Endorses AKRON as the preferred contractor for the project",
+  "evidence_url": "https://mingenew.wa.gov.au/wp-content/uploads/2026/09/15-September-2026-Ordinary-Council-Meeting-Minutes.pdf",
+  "best_url": null
+ }
+}

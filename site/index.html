@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbid Tenders</title>
+<meta name="description" content="Australian council tenders that closed without a single bid.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1434bd;font-family:Geist,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.45}
+a{color:#ffffff}a:hover{color:#dfe8ff}
+:focus-visible{outline:2px solid #ffffff;outline-offset:3px}
+input::placeholder{color:#d3ddff;opacity:1}
+input[type=search]::-webkit-search-cancel-button{display:none}
+.row{transition:background .18s;animation:drop .45s ease-out}
+.row:hover{background:rgba(255,255,255,.09)}
+.row .go{transition:transform .18s}.row:hover .go{transform:translateX(3px)}
+.row:focus-visible{outline-offset:-3px}
+.sm{display:none}
+@media (max-width:640px){.lg{display:none!important}.sm{display:inline}}
+.pulse{animation:run 9s linear infinite}
+@keyframes run{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.row,.row .go,.pulse{animation:none;transition:none}}
+dialog{padding:0;border:0;background:transparent;color:#fff;width:calc(100% - 40px);max-width:640px;max-height:calc(100dvh - 40px);overflow:visible}
+dialog::backdrop{background:rgba(5,14,76,.66)}
+.row{display:flex;align-items:center;gap:16px;width:100%;min-height:68px;padding:13px 22px;border:0;border-top:1px solid rgba(255,255,255,.12);background:transparent;color:#fff;font:inherit;text-align:left;cursor:pointer;animation-fill-mode:backwards}
+.muted{color:#d3ddff}.fact{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid rgba(255,255,255,.18)}.fact b{font-weight:600;text-align:right}
+</style>
+</head>
+<body>
+<div style="position:relative;min-height:100vh;box-sizing:border-box;overflow:hidden;background:#1434bd;color:#fff;font-family:Geist,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.45">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 60% 420px at 50% 0, #2450ea, transparent)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px); background-size: 40px 40px; -webkit-mask-image: radial-gradient(ellipse 70% 440px at 50% 0, #000, transparent); mask-image: radial-gradient(ellipse 70% 440px at 50% 0, #000, transparent)"></div>
+<svg aria-hidden="true" width="200" height="560" viewBox="0 0 200 560" fill="none" style="position: absolute; left: min(0px, calc(50% - 640px)); top: 0">
+<g stroke="#a9c3ff" stroke-opacity=".24"><path d="M0 200h80l40 40v160l-40 40H0"></path><path d="M0 120h120l40 40v80"></path></g>
+<path class="pulse" d="M0 120h120l40 40v80" stroke="#c4ecff" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="22 678"></path>
+<circle cx="160" cy="240" r="2.5" fill="#c4ecff"></circle>
+</svg>
+<svg aria-hidden="true" width="200" height="560" viewBox="0 0 200 560" fill="none" style="position: absolute; right: min(0px, calc(50% - 640px)); top: 80px">
+<g stroke="#a9c3ff" stroke-opacity=".24"><path d="M200 200h-80l-40 40v160l40 40h80"></path><path d="M200 120H80l-40 40v80"></path></g>
+<path class="pulse" d="M200 200h-80l-40 40v160l40 40h80" stroke="#c4ecff" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="22 678"></path>
+<circle cx="40" cy="240" r="2.5" fill="#c4ecff"></circle>
+</svg>
+
+<main style="position: relative; max-width: 880px; margin: 0 auto; padding: clamp(52px, 7vw, 88px) 20px 64px; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-size: clamp(40px, 5.4vw, 64px); line-height: 1.05; font-weight: 700; letter-spacing: -.04em; text-align: center">Unbid Tenders</h1>
+<div style="display: flex; align-items: center; height: 60px; border-radius: 16px; background: linear-gradient(rgba(255,255,255,.2), rgba(255,255,255,.1)); border: 1px solid rgba(255,255,255,.3); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 12px 32px rgba(5,16,90,.28); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px)">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" style="flex: none; margin-left: 22px"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
+<input type="search" aria-label="Search by state or council" placeholder="Search by state or council" id="q" autocomplete="off" style="flex: 1 1 0; min-width: 0; height: 100%; box-sizing: border-box; border: 0; border-radius: 16px; padding: 0 22px 0 14px; background: transparent; color: #ffffff; font: inherit; font-size: 17px; outline-offset: -4px">
+</div>
+<div style="border-radius:16px;overflow:hidden;background:rgba(10,28,130,.34);border:1px solid rgba(255,255,255,.16)">
+<div class="lg" aria-hidden="true" style="display: flex; gap: 16px; padding: 13px 22px; font-size: 14px; color: #c6d3ff"><span style="flex: none; width: 52px">State</span><span style="flex: 1 1 0">Tender</span><span style="flex: none; width: 230px">Council</span><span style="flex: none; width: 122px">Date</span></div>
+<div id="list" aria-live="polite"></div>
+</div>
+</main>
+</div>
+<dialog id="box" aria-labelledby="works"><div style="max-height:calc(100dvh - 40px);overflow-y:auto;box-sizing:border-box;padding:clamp(24px,4vw,40px);border-radius:20px;background:rgba(30,64,212,.94);border:1px solid rgba(255,255,255,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 30px 80px rgba(4,12,70,.5);display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px"><span id="who" style="color:#dbe4ff;font-weight:500"></span><button type="button" id="x" aria-label="Close" style="flex:none;width:44px;height:44px;margin:-8px -10px -8px 0;padding:0;border:0;border-radius:12px;background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"></path></svg></button></div>
+<h2 id="works" style="margin:0;font-size:clamp(24px,3.6vw,32px);line-height:1.18;font-weight:700;letter-spacing:-.025em;text-wrap:balance"></h2>
+<p id="detail" style="margin:0;font-size:17px;line-height:1.5;color:#eef2ff"></p>
+<div id="facts" style="border-bottom:1px solid rgba(255,255,255,.18)"></div>
+<a id="go" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:#fff;color:#1434bd;font-size:17px;font-weight:600;text-decoration:none">Go to council website</a>
+</div></dialog>
+<script>
+const $ = (id) => document.getElementById(id);
+const NAMES = { WA:'western australia', NSW:'new south wales', QLD:'queensland', VIC:'victoria', SA:'south australia', TAS:'tasmania', NT:'northern territory' };
+const day = (d, m) => d ? new Date(d + 'T12:00').toLocaleDateString('en-AU', { day:'numeric', month:m, year:'numeric' }) : '';
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };   // textContent only: data can never become HTML
+let all = [];
+function draw() {
+  const words = $('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean);
+  const hit = all.filter((t) => { const k = `${t.state} ${NAMES[t.state] || ''} ${t.council}`.toLowerCase().split(/[\s-]+/); return words.every((w) => k.some((x) => x.startsWith(w))); });
+  $('list').replaceChildren(...hit.map((t, i) => {
+    const r = el('button', 'row'); r.type = 'button'; r.style.animationDelay = Math.min(i, 10) * 60 + 'ms';
+    const st = el('span', '', t.state); st.style.cssText = 'flex:none;width:52px;font-weight:600';
+    const mid = el('span'); mid.style.cssText = 'flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:2px';
+    const ti = el('span', '', t.title); ti.style.cssText = 'font-size:17px;line-height:1.3;font-weight:600;letter-spacing:-.01em';
+    mid.append(ti, el('span', 'sm muted', t.council), el('span', 'sm muted', day(t.date, 'short')));
+    const co = el('span', 'lg muted', t.council); co.style.cssText = 'flex:none;width:230px';
+    const da = el('span', 'lg muted', day(t.date, 'short')); da.style.cssText = 'flex:none;width:122px;white-space:nowrap';
+    r.append(st, mid, co, da); r.onclick = () => open_(t); return r;
+  }));
+  if (!hit.length) { const p = el('p', '', all.length ? 'No tenders found for that state or council.' : 'No tenders listed yet.'); p.style.cssText = 'margin:0;padding:26px 22px;border-top:1px solid rgba(255,255,255,.12)'; $('list').append(p); }
+}
+function open_(t) {
+  $('who').textContent = `${t.council}, ${t.state}`; $('works').textContent = t.title; $('detail').textContent = t.detail; $('go').href = t.url;
+  const facts = [[t.date_label, day(t.date, 'long')], ['Tender number', t.reference], ['Bids received', 'None'], ['Last checked', day(t.checked, 'long')]];
+  $('facts').replaceChildren(...facts.filter((f) => f[1]).map(([k, v]) => { const d = el('div', 'fact'), a = el('span', '', k); a.style.color = '#dbe4ff'; d.append(a, el('b', '', v)); return d; }));
+  $('box').showModal();
+}
+$('x').onclick = () => $('box').close();
+$('box').onclick = (e) => { if (e.target === $('box')) $('box').close(); };
+$('q').oninput = draw;
+fetch('tenders.json').then((r) => r.json()).then((d) => { all = d; draw(); }).catch(() => { $('list').textContent = 'The list could not load. Please try again shortly.'; $('list').style.padding = '26px 22px'; });
+</script>
+</body>
+</html>

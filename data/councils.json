@@ -1,0 +1,452 @@
+[
+ {
+  "name": "Shire of Ashburton",
+  "state": "WA",
+  "home": "https://www.ashburton.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Augusta Margaret River",
+  "state": "WA",
+  "home": "https://www.amrshire.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Beverley",
+  "state": "WA",
+  "home": "https://www.beverley.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Boddington",
+  "state": "WA",
+  "home": "https://www.boddington.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Boyup Brook",
+  "state": "WA",
+  "home": "https://www.boyupbrook.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Bridgetown-Greenbushes",
+  "state": "WA",
+  "home": "https://www.bridgetown.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Brookton",
+  "state": "WA",
+  "home": "https://www.brookton.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Broome",
+  "state": "WA",
+  "home": "https://www.broome.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Broomehill-Tambellup",
+  "state": "WA",
+  "home": "https://www.shirebt.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Bruce Rock",
+  "state": "WA",
+  "home": "https://www.brucerock.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Carnamah",
+  "state": "WA",
+  "home": "https://www.carnamah.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Carnarvon",
+  "state": "WA",
+  "home": "https://www.carnarvon.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Chapman Valley",
+  "state": "WA",
+  "home": "https://www.chapmanvalley.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Chittering",
+  "state": "WA",
+  "home": "https://www.chittering.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Coolgardie",
+  "state": "WA",
+  "home": "https://www.coolgardie.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Coorow",
+  "state": "WA",
+  "home": "https://coorow.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Corrigin",
+  "state": "WA",
+  "home": "https://www.corrigin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Cranbrook",
+  "state": "WA",
+  "home": "https://www.cranbrook.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Cuballing",
+  "state": "WA",
+  "home": "https://www.cuballing.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Cue",
+  "state": "WA",
+  "home": "https://www.cue.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Cunderdin",
+  "state": "WA",
+  "home": "https://www.cunderdin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Dalwallinu",
+  "state": "WA",
+  "home": "https://www.dalwallinu.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Dandaragan",
+  "state": "WA",
+  "home": "https://www.dandaragan.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Denmark",
+  "state": "WA",
+  "home": "https://www.denmark.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Derby-West Kimberley",
+  "state": "WA",
+  "home": "https://www.sdwk.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Dowerin",
+  "state": "WA",
+  "home": "https://www.dowerin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Dumbleyung",
+  "state": "WA",
+  "home": "https://www.dumbleyung.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Dundas",
+  "state": "WA",
+  "home": "https://www.dundas.wa.gov.au/"
+ },
+ {
+  "name": "Shire of East Pilbara",
+  "state": "WA",
+  "home": "https://www.eastpilbara.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Esperance",
+  "state": "WA",
+  "home": "https://www.esperance.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Exmouth",
+  "state": "WA",
+  "home": "https://www.exmouth.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Gingin",
+  "state": "WA",
+  "home": "https://www.gingin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Gnowangerup",
+  "state": "WA",
+  "home": "https://www.gnowangerup.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Goomalling",
+  "state": "WA",
+  "home": "https://www.goomalling.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Irwin",
+  "state": "WA",
+  "home": "https://irwin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Jerramungup",
+  "state": "WA",
+  "home": "https://www.jerramungup.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Katanning",
+  "state": "WA",
+  "home": "https://www.katanning.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Kellerberrin",
+  "state": "WA",
+  "home": "https://www.kellerberrin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Kent",
+  "state": "WA",
+  "home": "https://www.kent.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Kojonup",
+  "state": "WA",
+  "home": "https://www.kojonup.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Kondinin",
+  "state": "WA",
+  "home": "https://www.kondinin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Koorda",
+  "state": "WA",
+  "home": "https://www.koorda.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Kulin",
+  "state": "WA",
+  "home": "https://www.kulin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Lake Grace",
+  "state": "WA",
+  "home": "https://www.lakegrace.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Leonora",
+  "state": "WA",
+  "home": "https://www.leonora.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Meekatharra",
+  "state": "WA",
+  "home": "https://www.meekashire.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Menzies",
+  "state": "WA",
+  "home": "https://www.menzies.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Merredin",
+  "state": "WA",
+  "home": "https://www.merredin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Mingenew",
+  "state": "WA",
+  "home": "https://mingenew.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Moora",
+  "state": "WA",
+  "home": "https://www.moora.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Morawa",
+  "state": "WA",
+  "home": "https://www.morawa.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Mount Magnet",
+  "state": "WA",
+  "home": "https://www.mtmagnet.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Mount Marshall",
+  "state": "WA",
+  "home": "https://mtmarshall.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Mukinbudin",
+  "state": "WA",
+  "home": "https://www.mukinbudin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Murchison",
+  "state": "WA",
+  "home": "https://www.murchison.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Nannup",
+  "state": "WA",
+  "home": "https://www.nannup.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Narembeen",
+  "state": "WA",
+  "home": "https://www.narembeen.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Narrogin",
+  "state": "WA",
+  "home": "https://www.narrogin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Northam",
+  "state": "WA",
+  "home": "https://www.northam.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Northampton",
+  "state": "WA",
+  "home": "https://www.northampton.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Nungarin",
+  "state": "WA",
+  "home": "https://www.nungarin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Perenjori",
+  "state": "WA",
+  "home": "https://www.perenjori.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Pingelly",
+  "state": "WA",
+  "home": "https://www.pingelly.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Plantagenet",
+  "state": "WA",
+  "home": "https://www.plantagenet.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Quairading",
+  "state": "WA",
+  "home": "https://www.quairading.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Ravensthorpe",
+  "state": "WA",
+  "home": "https://www.ravensthorpe.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Shark Bay",
+  "state": "WA",
+  "home": "https://www.sharkbay.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Tammin",
+  "state": "WA",
+  "home": "https://www.tammin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Three Springs",
+  "state": "WA",
+  "home": "https://www.threesprings.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Toodyay",
+  "state": "WA",
+  "home": "https://www.toodyay.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Trayning",
+  "state": "WA",
+  "home": "https://www.trayning.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Upper Gascoyne",
+  "state": "WA",
+  "home": "https://www.uppergascoyne.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Victoria Plains",
+  "state": "WA",
+  "home": "https://www.victoriaplains.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wagin",
+  "state": "WA",
+  "home": "https://www.wagin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wandering",
+  "state": "WA",
+  "home": "https://www.wandering.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Waroona",
+  "state": "WA",
+  "home": "https://www.waroona.wa.gov.au/"
+ },
+ {
+  "name": "Shire of West Arthur",
+  "state": "WA",
+  "home": "https://www.westarthur.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Westonia",
+  "state": "WA",
+  "home": "https://www.westonia.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wickepin",
+  "state": "WA",
+  "home": "https://www.wickepin.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Williams",
+  "state": "WA",
+  "home": "https://www.williams.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wiluna",
+  "state": "WA",
+  "home": "https://www.wiluna.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wongan-Ballidu",
+  "state": "WA",
+  "home": "https://www.wongan.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Woodanilling",
+  "state": "WA",
+  "home": "https://www.woodanilling.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wyalkatchem",
+  "state": "WA",
+  "home": "https://www.wyalkatchem.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Wyndham-East Kimberley",
+  "state": "WA",
+  "home": "https://www.swek.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Yalgoo",
+  "state": "WA",
+  "home": "https://www.yalgoo.wa.gov.au/"
+ },
+ {
+  "name": "Shire of Yilgarn",
+  "state": "WA",
+  "home": "https://www.yilgarn.wa.gov.au/"
+ },
+ {
+  "name": "Shire of York",
+  "state": "WA",
+  "home": "https://www.york.wa.gov.au/"
+ },
+ {
+  "name": "City of Karratha",
+  "state": "WA",
+  "home": "https://www.karratha.wa.gov.au/"
+ },
+ {
+  "name": "Town of Port Hedland",
+  "state": "WA",
+  "home": "https://www.porthedland.wa.gov.au/"
+ }
+]

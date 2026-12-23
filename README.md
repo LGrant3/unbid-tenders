@@ -1,0 +1,48 @@
+# Unbid Tenders
+
+Australian councils advertise work that sometimes gets **no bids at all**. The record of that is buried in tender registers and meeting minutes. This project finds those jobs and lists them on one free page.
+
+## How it works
+
+| Stage | What does it | Uses tokens? |
+|---|---|---|
+| 1. Scan | Plain code reads each council's register and minutes, skips anything unchanged, and keeps only passages like "no tenders were received" | No |
+| 2. Read | Claude Haiku 5.5 reads each passage once and fills in a fixed form | A little |
+| 3. Check | Claude Sonnet 5.6 judges the same passage without seeing the first answer. Code confirms the quote is really in the source | Only for likely finds |
+| 4. Investigate | An agent browses that council's own site for the closing date and whether the work has since been awarded | Only for agreed finds |
+| 5. Approve | A person approves each finding, with its quote and source, before it goes live | No |
+| 6. Publish | The site rebuilds from approved files | No |
+
+## Results so far (23 December 2026, Western Australia)
+
+- 90 councils tried, 88 finished: 2,298 pages and 1,243 PDFs read, with no model calls.
+- That came down to 132 short passages. Ten separate tenders had really drawn no bids. Six were already awarded or re-advertised, and four are listed.
+- Keyword search alone was right 21 times out of 51 when it said "no bids". That gap is why a model reads each passage.
+- The passages are kept as a labelled test set in `evals/`. They were read and labelled by Claude in a chat session, with a person approving what goes live. `evals/TRAPS.md` lists the cases that fooled simpler approaches.
+
+## Two ways to run it
+
+**Weekly, by hand (how it runs now).** `scout.scan --state WA`, then `scout.handoff show`. Claude judges in a chat session, `scout.handoff take` runs the same code checks on the answers, and the result is pushed here.
+
+**Unattended.** The same pipeline through the Claude API and GitHub Actions. It is built but switched off: add `ANTHROPIC_API_KEY` and uncomment the schedule in `.github/workflows/scout.yml`.
+
+## Why it can be trusted
+
+- Two models must agree, and disagreement means it isn't listed.
+- Every listing carries an exact quote. If the quote isn't in the document, code rejects it.
+- "Now awarded" or "re-advertised" needs proof too. Without it the agent must answer "unknown".
+- The agent has one read-only tool, locked to the council's own website, and at most 7 turns.
+- Spend stops at US$0.50 a stage per run (`MAX_USD_PER_RUN`). Unread passages wait for the next run.
+- The scanner obeys robots.txt, identifies itself, and makes one request at a time per council.
+
+## Run it with the API
+
+```
+pip install -r requirements.txt        # also needs poppler (pdftotext)
+python -m pytest -q                    # free
+python -m scout.scan --only Mingenew   # free
+export ANTHROPIC_API_KEY=...
+python -m scout.judge && python -m scout.investigate && python -m scout.publish
+```
+
+Add a council by adding a line to `data/councils.json`.
