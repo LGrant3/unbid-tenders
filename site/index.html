@@ -92,7 +92,7 @@ function open_(t) {
 $('x').onclick = () => $('box').close();
 $('box').onclick = (e) => { if (e.target === $('box')) $('box').close(); };
 $('q').oninput = draw;
-fetch('tenders.json').then((r) => r.json()).then((d) => { all = d; draw(); }).catch(() => { $('list').textContent = 'The list could not load. Please try again shortly.'; $('list').style.padding = '26px 22px'; });
+fetch('tenders.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => { all = d; draw(); }).catch(() => { $('list').textContent = 'The list could not load. Please try again shortly.'; $('list').style.padding = '26px 22px'; });
 </script>
 </body>
 </html>
