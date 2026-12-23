@@ -123,13 +123,7 @@ function show(tender) {
   byId("tender").showModal();
 }
 
-function choose(onlyNoBids, event) {
-  const tab = onlyNoBids ? tabs.noBids : tabs.all;
-  if (event?.detail) {
-    const box = tab.getBoundingClientRect(); // the frost spreads from the fingertip
-    tab.style.setProperty("--x", `${event.clientX - box.left}px`);
-    tab.style.setProperty("--y", `${event.clientY - box.top}px`);
-  }
+function choose(onlyNoBids) {
   tabs.noBids.setAttribute("aria-pressed", onlyNoBids);
   tabs.all.setAttribute("aria-pressed", !onlyNoBids);
   if (noBidsOnly === onlyNoBids) return;
@@ -152,8 +146,8 @@ async function start() {
   }
 }
 
-tabs.all.addEventListener("click", (event) => choose(false, event));
-tabs.noBids.addEventListener("click", (event) => choose(true, event));
+tabs.all.addEventListener("click", () => choose(false));
+tabs.noBids.addEventListener("click", () => choose(true));
 search.addEventListener("input", draw);
 byId("about-open").addEventListener("click", () => byId("about").showModal());
 for (const dialog of document.querySelectorAll("dialog")) {
