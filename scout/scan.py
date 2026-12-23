@@ -14,6 +14,15 @@ OLD = re.compile(r"\b(?:19\d\d|200\d|201\d|202[0-4])\b")
 
 MINUTES = re.compile(r"minute|_MIN[_.]", re.I)
 
+AGENCY = re.compile(r"supplier|contractor|governance|\bboard\b|business[- ]opportunit|publications|work(?:ing)?[- ]?with[- ]?us|doing[- ]business", re.I)
+agencies = False      # set by --agencies: public bodies file things under other names than councils do
+
+def agency_score(url, text, years):
+    s = unquote(url) + " " + text; pdfish = ".pdf" in url.lower()
+    if JUNK.search(s) or (OLD.search(s) and not any(y in s for y in years)): return None
+    if pdfish: return 4 if re.search(r"business[- ]?paper", s, re.I) and any(y[:4] in s for y in years) else None
+    return 4 if AGENCY.search(s) else None
+
 def score(url, text, years):
     """Lower is read sooner. None means not worth reading."""
     s = unquote(url) + " " + text
@@ -68,6 +77,7 @@ async def scan(council, client, state, years, max_pages, max_pdfs, seconds):
             u = re.sub(r"[?&]oc_lang=[\w-]+", "", u).replace("http://", "https://", 1)
             if u in seen or not u.startswith("http") or not site.same_site(u): continue
             p = score(u, t, years)
+            if p is None and agencies: p = agency_score(u, t, years)
             if p is None: continue
             if p < 2 and ".pdf" not in u.lower() and n["html"] > 14: p = 5      # enough tender pages; read the minutes too
             count += 1
@@ -80,12 +90,14 @@ async def main():
     a = argparse.ArgumentParser()
     a.add_argument("--unread", action="store_true", help="only councils never scanned, to finish a run that was cut off")
     a.add_argument("--again", action="store_true", help="only councils whose last scan read few minutes or ran out of pages")
+    a.add_argument("--agencies", action="store_true", help="water utilities, ports and other public bodies instead of councils")
     a.add_argument("--only"); a.add_argument("--state", help="WA, NSW, QLD ..."); a.add_argument("--limit", type=int, default=0)
     a.add_argument("--pages", type=int, default=45); a.add_argument("--pdfs", type=int, default=18)
     a.add_argument("--seconds", type=int, default=420)
     a.add_argument("--years", default="2026,2025-12"); a.add_argument("--at-once", type=int, default=16)
     a = a.parse_args()
-    councils = json.loads((DATA / "councils.json").read_text())
+    global agencies; agencies = a.agencies
+    councils = json.loads((DATA / ("agencies.json" if a.agencies else "councils.json")).read_text())
     if a.only: councils = [c for c in councils if a.only.lower() in c["name"].lower()]
     if a.unread:
         done = {r["council"] for r in json.loads((DATA / "scan_report.json").read_text()) if "failed" not in r}

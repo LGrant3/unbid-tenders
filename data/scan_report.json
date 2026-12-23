@@ -1,5 +1,32 @@
 [
  {
+  "council": "Aboriginal Areas Protection Authority",
+  "html": 2,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Adelaide Hills Region Waste Management Authority",
+  "html": 2,
+  "pdf": 0,
+  "known": 9,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Adelaide Venue Management",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Albury City Council",
   "html": 19,
   "pdf": 0,
@@ -12,6 +39,15 @@
   "council": "Alpine Shire Council",
   "html": 4,
   "pdf": 18,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Aqwest",
+  "html": 11,
+  "pdf": 0,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -207,6 +243,15 @@
   "found": 0
  },
  {
+  "council": "Botanic Gardens and Parks Authority",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Boulia Shire Council",
   "html": 3,
   "pdf": 18,
@@ -288,6 +333,15 @@
   "found": 0
  },
  {
+  "council": "Bunbury Harvey Regional Council",
+  "html": 9,
+  "pdf": 0,
+  "known": 17,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Bundaberg Regional Council",
   "html": 5,
   "pdf": 0,
@@ -324,9 +378,27 @@
   "found": 0
  },
  {
+  "council": "Busselton Water",
+  "html": 15,
+  "pdf": 0,
+  "known": 0,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Byron Shire Council",
   "html": 14,
   "pdf": 18,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "CS Energy",
+  "html": 25,
+  "pdf": 0,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -378,6 +450,15 @@
   "found": 1
  },
  {
+  "council": "Canberra Region Joint Organisation",
+  "html": 6,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Canterbury-Bankstown City Council",
   "html": 30,
   "pdf": 17,
@@ -412,6 +493,24 @@
   "error": 3,
   "left": 0,
   "found": 0
+ },
+ {
+  "council": "Castlereagh Macquarie County Council",
+  "html": 5,
+  "pdf": 0,
+  "known": 10,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Catalina Regional Council",
+  "html": 25,
+  "pdf": 7,
+  "known": 16,
+  "error": 2,
+  "left": 0,
+  "found": 1
  },
  {
   "council": "Central Coast Council",
@@ -462,6 +561,33 @@
   "council": "Central Highlands Regional Council",
   "html": 4,
   "pdf": 18,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Central NSW Joint Organisation",
+  "html": 6,
+  "pdf": 0,
+  "known": 7,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Central Tablelands Water",
+  "html": 8,
+  "pdf": 13,
+  "known": 12,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Central Tablelands Weeds Authority",
+  "html": 3,
+  "pdf": 14,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -1044,6 +1170,15 @@
   "found": 0
  },
  {
+  "council": "CleanCo Queensland",
+  "html": 0,
+  "pdf": 0,
+  "known": 0,
+  "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Cloncurry Shire Council",
   "html": 5,
   "pdf": 0,
@@ -1078,6 +1213,15 @@
   "error": 3,
   "left": 0,
   "found": 4
+ },
+ {
+  "council": "Coliban Water",
+  "html": 2,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
  },
  {
   "council": "Cook Shire Council",
@@ -1215,9 +1359,54 @@
   "found": 0
  },
  {
+  "council": "East Gippsland Water",
+  "html": 3,
+  "pdf": 1,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "East Waste",
+  "html": 14,
+  "pdf": 15,
+  "known": 0,
+  "error": 4,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Eastern Health Authority",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Eastern Metropolitan Regional Council",
+  "html": 7,
+  "pdf": 12,
+  "known": 11,
+  "error": 6,
+  "left": 233,
+  "found": 0
+ },
+ {
   "council": "Edward River Council",
   "html": 39,
   "pdf": 18,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Essential Water",
+  "html": 1,
+  "pdf": 0,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -1242,9 +1431,27 @@
   "found": 2
  },
  {
+  "council": "Far North Queensland Regional Organisation of Councils",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 100,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Federation Council",
   "html": 18,
   "pdf": 7,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Fleurieu Regional Waste Authority",
+  "html": 3,
+  "pdf": 0,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -1314,6 +1521,33 @@
   "found": 0
  },
  {
+  "council": "Gippsland Ports",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Gladstone Area Water Board",
+  "html": 9,
+  "pdf": 0,
+  "known": 0,
+  "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Gladstone Ports Corporation",
+  "html": 13,
+  "pdf": 0,
+  "known": 0,
+  "error": 4,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Gladstone Regional Council",
   "html": 30,
   "pdf": 18,
@@ -1368,6 +1602,15 @@
   "found": 0
  },
  {
+  "council": "Goldenfields Water County Council",
+  "html": 25,
+  "pdf": 7,
+  "known": 15,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Goondiwindi Regional Council",
   "html": 9,
   "pdf": 18,
@@ -1386,9 +1629,54 @@
   "found": 0
  },
  {
+  "council": "Goulburn Valley Water",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Goulburn-Murray Water",
+  "html": 25,
+  "pdf": 2,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Grampians Wimmera Mallee Water",
+  "html": 5,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Great Ocean Road Coast and Parks Authority",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Greater Hume Shire Council",
   "html": 44,
   "pdf": 18,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Greater Metropolitan Cemeteries Trust",
+  "html": 2,
+  "pdf": 0,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -1400,6 +1688,15 @@
   "pdf": 0,
   "known": 0,
   "error": 4,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Greater Sydney Parklands",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -1503,8 +1800,26 @@
   "found": 0
  },
  {
+  "council": "Horizon Power",
+  "html": 20,
+  "pdf": 1,
+  "known": 0,
+  "error": 7,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Hornsby Shire Council",
   "html": 5,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Hunter Water",
+  "html": 22,
   "pdf": 0,
   "known": 0,
   "error": 3,
@@ -1517,6 +1832,15 @@
   "pdf": 0,
   "known": 0,
   "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Hydro Tasmania",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -1553,6 +1877,15 @@
   "pdf": 15,
   "known": 0,
   "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Jacana Energy",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -1629,9 +1962,36 @@
   "found": 0
  },
  {
+  "council": "Land Development Corporation",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Landcom",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Leeton Shire Council",
   "html": 35,
   "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Limestone Coast Local Government Association",
+  "html": 4,
+  "pdf": 33,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -1719,6 +2079,15 @@
   "found": 6
  },
  {
+  "council": "Lower Murray Water",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "MacDonnell Regional Council",
   "html": 27,
   "pdf": 18,
@@ -1791,6 +2160,33 @@
   "found": 0
  },
  {
+  "council": "Melbourne Water",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Mid North Coast Joint Organisation",
+  "html": 25,
+  "pdf": 2,
+  "known": 5,
+  "error": 5,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Mid West Ports",
+  "html": 14,
+  "pdf": 0,
+  "known": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Mid-Coast",
   "html": 35,
   "pdf": 15,
@@ -1807,6 +2203,15 @@
   "error": 20,
   "left": 0,
   "found": 2
+ },
+ {
+  "council": "Mindarie Regional Council",
+  "html": 7,
+  "pdf": 14,
+  "known": 16,
+  "error": 1,
+  "left": 0,
+  "found": 0
  },
  {
   "council": "Moira Shire Council",
@@ -1876,6 +2281,15 @@
   "html": 30,
   "pdf": 0,
   "known": 15,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Mount Isa Water Board",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
   "error": 3,
   "left": 0,
   "found": 0
@@ -2070,6 +2484,15 @@
   "found": 0
  },
  {
+  "council": "New England Weeds Authority",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Nillumbik Shire Council",
   "html": 9,
   "pdf": 14,
@@ -2084,6 +2507,15 @@
   "pdf": 5,
   "known": 0,
   "error": 4,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Northern Adelaide Waste Management Authority",
+  "html": 2,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -2124,6 +2556,15 @@
   "found": 1
  },
  {
+  "council": "Northern Rivers Joint Organisation",
+  "html": 3,
+  "pdf": 0,
+  "known": 7,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Norwood, Payneham and St Peters Council",
   "html": 2,
   "pdf": 0,
@@ -2160,6 +2601,15 @@
   "found": 0
  },
  {
+  "council": "Parks Victoria",
+  "html": 7,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Paroo Shire Council",
   "html": 6,
   "pdf": 18,
@@ -2187,11 +2637,38 @@
   "found": 0
  },
  {
+  "council": "Pilbara Ports",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Pormpuraaw Aboriginal Shire Council",
   "html": 5,
   "pdf": 18,
   "known": 0,
   "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Port Arthur Historic Site Management Authority",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Port Authority of NSW",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -2203,6 +2680,15 @@
   "error": 2,
   "left": 0,
   "found": 3
+ },
+ {
+  "council": "Ports Victoria",
+  "html": 2,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
  },
  {
   "council": "Pyrenees Shire Council",
@@ -2223,6 +2709,15 @@
   "found": 3
  },
  {
+  "council": "Queensland Rail",
+  "html": 14,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Quilpie Shire Council",
   "html": 4,
   "pdf": 0,
@@ -2241,6 +2736,15 @@
   "found": 0
  },
  {
+  "council": "Renewal SA",
+  "html": 12,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Richmond Valley Council",
   "html": 35,
   "pdf": 17,
@@ -2248,6 +2752,24 @@
   "error": 3,
   "left": 0,
   "found": 3
+ },
+ {
+  "council": "Riverina Eastern Regional Organisation of Councils",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Riverina Water County Council",
+  "html": 11,
+  "pdf": 14,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
  },
  {
   "council": "Rockhampton Regional Council",
@@ -2264,6 +2786,15 @@
   "pdf": 16,
   "known": 0,
   "error": 2,
+  "left": 0,
+  "found": 1
+ },
+ {
+  "council": "Rous County Council",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 1
  },
@@ -2325,6 +2856,15 @@
   "council": "Scenic Rim Regional Council",
   "html": 9,
   "pdf": 18,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Seqwater",
+  "html": 6,
+  "pdf": 4,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -3224,6 +3764,15 @@
   "found": 0
  },
  {
+  "council": "South Bank Corporation",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "South Burnett Regional Council",
   "html": 10,
   "pdf": 18,
@@ -3260,11 +3809,74 @@
   "found": 2
  },
  {
+  "council": "Southern Metropolitan Cemeteries Trust",
+  "html": 5,
+  "pdf": 0,
+  "known": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Southern Midlands Council",
   "html": 6,
   "pdf": 12,
   "known": 0,
   "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Southern Ports",
+  "html": 7,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Southern Region Waste Resource Authority",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Southern Rural Water",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Southern Sydney Regional Organisation of Councils",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Stadiums Queensland",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Stanwell",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -3278,9 +3890,27 @@
   "found": 0
  },
  {
+  "council": "Suburban Land Agency",
+  "html": 3,
+  "pdf": 5,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Sunshine Coast Regional Council",
   "html": 21,
   "pdf": 15,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Sunwater",
+  "html": 5,
+  "pdf": 1,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -3292,6 +3922,33 @@
   "pdf": 1,
   "known": 1,
   "error": 7,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Sydney Olympic Park Authority",
+  "html": 9,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Sydney Water",
+  "html": 13,
+  "pdf": 1,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "TT-Line",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 2,
   "left": 0,
   "found": 0
  },
@@ -3314,9 +3971,36 @@
   "found": 2
  },
  {
+  "council": "Taronga Conservation Society",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "TasNetworks",
+  "html": 8,
+  "pdf": 11,
+  "known": 0,
+  "error": 0,
+  "left": 41,
+  "found": 0
+ },
+ {
   "council": "Tasman Council",
   "html": 2,
   "pdf": 12,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Tasmanian Irrigation",
+  "html": 5,
+  "pdf": 0,
   "known": 0,
   "error": 3,
   "left": 0,
@@ -3337,6 +4021,15 @@
   "pdf": 0,
   "known": 0,
   "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Territory Generation",
+  "html": 6,
+  "pdf": 0,
+  "known": 0,
+  "error": 4,
   "left": 0,
   "found": 0
  },
@@ -3382,6 +4075,15 @@
   "pdf": 0,
   "known": 0,
   "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Torres Strait Regional Authority",
+  "html": 5,
+  "pdf": 0,
+  "known": 0,
+  "error": 2,
   "left": 0,
   "found": 0
  },
@@ -3485,6 +4187,15 @@
   "found": 0
  },
  {
+  "council": "Unitywater",
+  "html": 12,
+  "pdf": 0,
+  "known": 0,
+  "error": 4,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Unley Council",
   "html": 44,
   "pdf": 18,
@@ -3521,11 +4232,47 @@
   "found": 2
  },
  {
+  "council": "Urban Utilities",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Venues NSW",
+  "html": 1,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "VenuesWest",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Victoria Daly Regional Council",
   "html": 18,
   "pdf": 18,
   "known": 0,
   "error": 2,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "WSROC",
+  "html": 3,
+  "pdf": 4,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  },
@@ -3553,6 +4300,15 @@
   "pdf": 0,
   "known": 0,
   "error": 0,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Wannon Water",
+  "html": 25,
+  "pdf": 0,
+  "known": 0,
+  "error": 1,
   "left": 0,
   "found": 0
  },
@@ -3683,6 +4439,42 @@
   "found": 0
  },
  {
+  "council": "Western Metropolitan Regional Council",
+  "html": 25,
+  "pdf": 4,
+  "known": 18,
+  "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Western Sydney Weeds Authority",
+  "html": 3,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Westernport Water",
+  "html": 6,
+  "pdf": 0,
+  "known": 0,
+  "error": 8,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Whitehorse Manningham Libraries",
+  "html": 11,
+  "pdf": 1,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Whitsunday Regional Council",
   "html": 3,
   "pdf": 18,
@@ -3755,6 +4547,15 @@
   "found": 0
  },
  {
+  "council": "Yarra Valley Water",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
+  "left": 0,
+  "found": 0
+ },
+ {
   "council": "Yarrabah Aboriginal Shire Council",
   "html": 6,
   "pdf": 18,
@@ -3787,6 +4588,15 @@
   "pdf": 18,
   "known": 0,
   "error": 1,
+  "left": 0,
+  "found": 0
+ },
+ {
+  "council": "Zoos Victoria",
+  "html": 4,
+  "pdf": 0,
+  "known": 0,
+  "error": 3,
   "left": 0,
   "found": 0
  }

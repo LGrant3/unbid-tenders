@@ -1,0 +1,254 @@
+[
+ {
+  "name": "WaterNSW",
+  "state": "NSW",
+  "site": "waternsw.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Murrumbidgee Irrigation",
+  "state": "NSW",
+  "site": "mirrigation.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Essential Energy",
+  "state": "NSW",
+  "site": "essentialenergy.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Transport for NSW",
+  "state": "NSW",
+  "site": "transport.nsw.gov.au",
+  "reason": "403"
+ },
+ {
+  "name": "Forestry Corporation of NSW",
+  "state": "NSW",
+  "site": "forestrycorporation.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Hunter Joint Organisation",
+  "state": "NSW",
+  "site": "hunterjo.com.au",
+  "reason": "503"
+ },
+ {
+  "name": "South East Water",
+  "state": "VIC",
+  "site": "southeastwater.com.au",
+  "reason": "502"
+ },
+ {
+  "name": "Greater Western Water",
+  "state": "VIC",
+  "site": "gww.com.au",
+  "reason": "ReadTimeout"
+ },
+ {
+  "name": "Barwon Water",
+  "state": "VIC",
+  "site": "barwonwater.vic.gov.au",
+  "reason": "403"
+ },
+ {
+  "name": "Central Highlands Water",
+  "state": "VIC",
+  "site": "chw.net.au",
+  "reason": "403"
+ },
+ {
+  "name": "Gippsland Water",
+  "state": "VIC",
+  "site": "gippswater.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "North East Water",
+  "state": "VIC",
+  "site": "newater.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "South Gippsland Water",
+  "state": "VIC",
+  "site": "sgwater.com.au",
+  "reason": "503"
+ },
+ {
+  "name": "VicTrack",
+  "state": "VIC",
+  "site": "victrack.com.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Development Victoria",
+  "state": "VIC",
+  "site": "development.vic.gov.au",
+  "reason": "403"
+ },
+ {
+  "name": "Powerlink Queensland",
+  "state": "QLD",
+  "site": "powerlink.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Energy Queensland",
+  "state": "QLD",
+  "site": "energyq.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Port of Townsville",
+  "state": "QLD",
+  "site": "townsville-port.com.au",
+  "reason": "429"
+ },
+ {
+  "name": "North Queensland Bulk Ports",
+  "state": "QLD",
+  "site": "nqbp.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Ports North",
+  "state": "QLD",
+  "site": "portsnorth.com.au",
+  "reason": "429"
+ },
+ {
+  "name": "Water Corporation",
+  "state": "WA",
+  "site": "watercorporation.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Resource Recovery Group",
+  "state": "WA",
+  "site": "resourcerecoverygroup.com.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Rivers Regional Council",
+  "state": "WA",
+  "site": "rrc.wa.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Synergy",
+  "state": "WA",
+  "site": "synergy.net.au",
+  "reason": "403"
+ },
+ {
+  "name": "Fremantle Ports",
+  "state": "WA",
+  "site": "fremantleports.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "DevelopmentWA",
+  "state": "WA",
+  "site": "developmentwa.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Rottnest Island Authority",
+  "state": "WA",
+  "site": "ria.wa.gov.au",
+  "reason": "403"
+ },
+ {
+  "name": "SA Water",
+  "state": "SA",
+  "site": "sawater.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "TasWater",
+  "state": "TAS",
+  "site": "taswater.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "TasPorts",
+  "state": "TAS",
+  "site": "tasports.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Dulverton Waste Management",
+  "state": "TAS",
+  "site": "dulvertonwaste.com.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "Power and Water Corporation",
+  "state": "NT",
+  "site": "powerwater.com.au",
+  "reason": "403"
+ },
+ {
+  "name": "Icon Water",
+  "state": "ACT",
+  "site": "iconwater.com.au",
+  "reason": "ReadTimeout"
+ },
+ {
+  "name": "Pilbara Regional Council",
+  "state": "WA",
+  "site": "prc.wa.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Murchison Regional Vermin Council",
+  "state": "WA",
+  "site": "mrvc.wa.gov.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "Place Management NSW",
+  "state": "NSW",
+  "site": "placemaking.nsw.gov.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "Alpine Resorts Victoria",
+  "state": "VIC",
+  "site": "alpineresorts.vic.gov.au",
+  "reason": "403"
+ },
+ {
+  "name": "Trade and Investment Queensland",
+  "state": "QLD",
+  "site": "tiq.qld.gov.au",
+  "reason": "429"
+ },
+ {
+  "name": "Gawler River Floodplain Management Authority",
+  "state": "SA",
+  "site": "gawlerriver.com.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "Highbury Landfill Authority",
+  "state": "SA",
+  "site": "highburylandfill.com.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "Copping Refuse Disposal Site Joint Authority",
+  "state": "TAS",
+  "site": "coppingjointauthority.com.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "National Capital Authority",
+  "state": "ACT",
+  "site": "nca.gov.au",
+  "reason": "ReadTimeout"
+ }
+]

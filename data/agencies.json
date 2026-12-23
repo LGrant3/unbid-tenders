@@ -1,0 +1,452 @@
+[
+ {
+  "name": "Sydney Water",
+  "state": "NSW",
+  "home": "https://www.sydneywater.com.au/"
+ },
+ {
+  "name": "Hunter Water",
+  "state": "NSW",
+  "home": "https://www.hunterwater.com.au/"
+ },
+ {
+  "name": "Essential Water",
+  "state": "NSW",
+  "home": "https://www.essentialwater.com.au/"
+ },
+ {
+  "name": "Riverina Water County Council",
+  "state": "NSW",
+  "home": "https://www.rwcc.nsw.gov.au/"
+ },
+ {
+  "name": "Goldenfields Water County Council",
+  "state": "NSW",
+  "home": "https://www.gwcc.nsw.gov.au/"
+ },
+ {
+  "name": "Rous County Council",
+  "state": "NSW",
+  "home": "https://rous.nsw.gov.au/"
+ },
+ {
+  "name": "Central Tablelands Water",
+  "state": "NSW",
+  "home": "https://www.ctw.nsw.gov.au/"
+ },
+ {
+  "name": "Central Tablelands Weeds Authority",
+  "state": "NSW",
+  "home": "https://ctwa.nsw.gov.au/"
+ },
+ {
+  "name": "Western Sydney Weeds Authority",
+  "state": "NSW",
+  "home": "https://wswa.nsw.gov.au/"
+ },
+ {
+  "name": "New England Weeds Authority",
+  "state": "NSW",
+  "home": "https://www.newa.com.au/"
+ },
+ {
+  "name": "Castlereagh Macquarie County Council",
+  "state": "NSW",
+  "home": "https://cmcc.nsw.gov.au/"
+ },
+ {
+  "name": "Port Authority of NSW",
+  "state": "NSW",
+  "home": "https://www.portauthoritynsw.com.au/"
+ },
+ {
+  "name": "Landcom",
+  "state": "NSW",
+  "home": "https://www.landcom.com.au/"
+ },
+ {
+  "name": "Venues NSW",
+  "state": "NSW",
+  "home": "https://www.venuesnsw.com/"
+ },
+ {
+  "name": "Melbourne Water",
+  "state": "VIC",
+  "home": "https://www.melbournewater.com.au/"
+ },
+ {
+  "name": "Yarra Valley Water",
+  "state": "VIC",
+  "home": "https://www.yvw.com.au/"
+ },
+ {
+  "name": "Coliban Water",
+  "state": "VIC",
+  "home": "https://www.coliban.com.au/"
+ },
+ {
+  "name": "East Gippsland Water",
+  "state": "VIC",
+  "home": "https://egwater.vic.gov.au/"
+ },
+ {
+  "name": "Goulburn Valley Water",
+  "state": "VIC",
+  "home": "https://www.gvwater.vic.gov.au/"
+ },
+ {
+  "name": "Grampians Wimmera Mallee Water",
+  "state": "VIC",
+  "home": "https://www.gwmwater.org.au/"
+ },
+ {
+  "name": "Lower Murray Water",
+  "state": "VIC",
+  "home": "https://www.lmw.vic.gov.au/"
+ },
+ {
+  "name": "Southern Rural Water",
+  "state": "VIC",
+  "home": "https://www.srw.com.au/"
+ },
+ {
+  "name": "Wannon Water",
+  "state": "VIC",
+  "home": "https://www.wannonwater.com.au/"
+ },
+ {
+  "name": "Westernport Water",
+  "state": "VIC",
+  "home": "https://www.westernportwater.com.au/"
+ },
+ {
+  "name": "Goulburn-Murray Water",
+  "state": "VIC",
+  "home": "https://www.g-mwater.com.au/"
+ },
+ {
+  "name": "Parks Victoria",
+  "state": "VIC",
+  "home": "https://www.parks.vic.gov.au/"
+ },
+ {
+  "name": "Seqwater",
+  "state": "QLD",
+  "home": "https://www.seqwater.com.au/"
+ },
+ {
+  "name": "Urban Utilities",
+  "state": "QLD",
+  "home": "https://www.urbanutilities.com.au/"
+ },
+ {
+  "name": "Unitywater",
+  "state": "QLD",
+  "home": "https://www.unitywater.com/"
+ },
+ {
+  "name": "Sunwater",
+  "state": "QLD",
+  "home": "https://www.sunwater.com.au/"
+ },
+ {
+  "name": "Gladstone Area Water Board",
+  "state": "QLD",
+  "home": "https://www.gawb.qld.gov.au/"
+ },
+ {
+  "name": "Mount Isa Water Board",
+  "state": "QLD",
+  "home": "https://mountisawater.qld.gov.au/"
+ },
+ {
+  "name": "Gladstone Ports Corporation",
+  "state": "QLD",
+  "home": "https://gpcl.com.au/"
+ },
+ {
+  "name": "Queensland Rail",
+  "state": "QLD",
+  "home": "https://www.queenslandrail.com.au/"
+ },
+ {
+  "name": "Stadiums Queensland",
+  "state": "QLD",
+  "home": "https://stadiums.qld.gov.au/"
+ },
+ {
+  "name": "Busselton Water",
+  "state": "WA",
+  "home": "https://www.busseltonwater.wa.gov.au/"
+ },
+ {
+  "name": "Aqwest",
+  "state": "WA",
+  "home": "https://aqwest.com.au/"
+ },
+ {
+  "name": "Eastern Metropolitan Regional Council",
+  "state": "WA",
+  "home": "https://www.emrc.org.au/"
+ },
+ {
+  "name": "Mindarie Regional Council",
+  "state": "WA",
+  "home": "https://www.mrc.wa.gov.au/"
+ },
+ {
+  "name": "Catalina Regional Council",
+  "state": "WA",
+  "home": "https://www.catalina.wa.gov.au/"
+ },
+ {
+  "name": "Western Metropolitan Regional Council",
+  "state": "WA",
+  "home": "https://www.wmrc.wa.gov.au/"
+ },
+ {
+  "name": "Bunbury Harvey Regional Council",
+  "state": "WA",
+  "home": "https://bhrc.wa.gov.au/"
+ },
+ {
+  "name": "Horizon Power",
+  "state": "WA",
+  "home": "https://www.horizonpower.com.au/"
+ },
+ {
+  "name": "Pilbara Ports",
+  "state": "WA",
+  "home": "https://www.pilbaraports.com.au/"
+ },
+ {
+  "name": "Mid West Ports",
+  "state": "WA",
+  "home": "https://www.midwestports.com.au/"
+ },
+ {
+  "name": "Southern Ports",
+  "state": "WA",
+  "home": "https://www.southernports.com.au/"
+ },
+ {
+  "name": "East Waste",
+  "state": "SA",
+  "home": "https://www.eastwaste.com.au/"
+ },
+ {
+  "name": "Northern Adelaide Waste Management Authority",
+  "state": "SA",
+  "home": "https://www.nawma.sa.gov.au/"
+ },
+ {
+  "name": "Fleurieu Regional Waste Authority",
+  "state": "SA",
+  "home": "https://fleurieuregionalwasteauthority.com.au/"
+ },
+ {
+  "name": "Adelaide Hills Region Waste Management Authority",
+  "state": "SA",
+  "home": "https://www.ahrwma.com/"
+ },
+ {
+  "name": "Renewal SA",
+  "state": "SA",
+  "home": "https://renewalsa.sa.gov.au/"
+ },
+ {
+  "name": "Hydro Tasmania",
+  "state": "TAS",
+  "home": "https://www.hydro.com.au/"
+ },
+ {
+  "name": "TasNetworks",
+  "state": "TAS",
+  "home": "https://www.tasnetworks.com.au/"
+ },
+ {
+  "name": "Tasmanian Irrigation",
+  "state": "TAS",
+  "home": "https://tasmanianirrigation.com.au/"
+ },
+ {
+  "name": "Land Development Corporation",
+  "state": "NT",
+  "home": "https://landdevcorp.com.au/"
+ },
+ {
+  "name": "Suburban Land Agency",
+  "state": "ACT",
+  "home": "https://www.suburbanland.act.gov.au/"
+ },
+ {
+  "name": "Botanic Gardens and Parks Authority",
+  "state": "WA",
+  "home": "https://www.bgpa.wa.gov.au/"
+ },
+ {
+  "name": "VenuesWest",
+  "state": "WA",
+  "home": "https://www.venueswest.wa.gov.au/"
+ },
+ {
+  "name": "Mid North Coast Joint Organisation",
+  "state": "NSW",
+  "home": "https://www.mncjo.nsw.gov.au/"
+ },
+ {
+  "name": "Riverina Eastern Regional Organisation of Councils",
+  "state": "NSW",
+  "home": "https://reroc.com.au/"
+ },
+ {
+  "name": "Central NSW Joint Organisation",
+  "state": "NSW",
+  "home": "https://centraljo.nsw.gov.au/"
+ },
+ {
+  "name": "Canberra Region Joint Organisation",
+  "state": "NSW",
+  "home": "https://www.crjo.nsw.gov.au/"
+ },
+ {
+  "name": "Northern Rivers Joint Organisation",
+  "state": "NSW",
+  "home": "https://www.northernriversjo.nsw.gov.au/"
+ },
+ {
+  "name": "Southern Sydney Regional Organisation of Councils",
+  "state": "NSW",
+  "home": "https://ssroc.nsw.gov.au/"
+ },
+ {
+  "name": "WSROC",
+  "state": "NSW",
+  "home": "https://www.wsroc.com.au/"
+ },
+ {
+  "name": "Greater Sydney Parklands",
+  "state": "NSW",
+  "home": "https://www.greatersydneyparklands.nsw.gov.au/"
+ },
+ {
+  "name": "Sydney Olympic Park Authority",
+  "state": "NSW",
+  "home": "https://www.sydneyolympicpark.nsw.gov.au/"
+ },
+ {
+  "name": "Taronga Conservation Society",
+  "state": "NSW",
+  "home": "https://www.taronga.org.au/"
+ },
+ {
+  "name": "Greater Metropolitan Cemeteries Trust",
+  "state": "VIC",
+  "home": "https://www.gmct.com.au/"
+ },
+ {
+  "name": "Southern Metropolitan Cemeteries Trust",
+  "state": "VIC",
+  "home": "https://www.smct.org.au/"
+ },
+ {
+  "name": "Ports Victoria",
+  "state": "VIC",
+  "home": "https://ports.vic.gov.au/"
+ },
+ {
+  "name": "Zoos Victoria",
+  "state": "VIC",
+  "home": "https://www.zoo.org.au/"
+ },
+ {
+  "name": "Great Ocean Road Coast and Parks Authority",
+  "state": "VIC",
+  "home": "https://www.greatoceanroadauthority.vic.gov.au/"
+ },
+ {
+  "name": "Gippsland Ports",
+  "state": "VIC",
+  "home": "https://gippslandports.vic.gov.au/"
+ },
+ {
+  "name": "Whitehorse Manningham Libraries",
+  "state": "VIC",
+  "home": "https://www.wml.vic.gov.au/"
+ },
+ {
+  "name": "South Bank Corporation",
+  "state": "QLD",
+  "home": "https://www.visitsouthbank.com.au/"
+ },
+ {
+  "name": "CS Energy",
+  "state": "QLD",
+  "home": "https://www.csenergy.com.au/"
+ },
+ {
+  "name": "Stanwell",
+  "state": "QLD",
+  "home": "https://www.stanwell.com/"
+ },
+ {
+  "name": "CleanCo Queensland",
+  "state": "QLD",
+  "home": "https://www.cleancoqueensland.com.au/"
+ },
+ {
+  "name": "Far North Queensland Regional Organisation of Councils",
+  "state": "QLD",
+  "home": "https://www.fnqroc.qld.gov.au/"
+ },
+ {
+  "name": "Torres Strait Regional Authority",
+  "state": "QLD",
+  "home": "https://www.tsra.gov.au/"
+ },
+ {
+  "name": "Eastern Health Authority",
+  "state": "SA",
+  "home": "https://www.eha.sa.gov.au/"
+ },
+ {
+  "name": "Limestone Coast Local Government Association",
+  "state": "SA",
+  "home": "https://www.lclga.sa.gov.au/"
+ },
+ {
+  "name": "Southern Region Waste Resource Authority",
+  "state": "SA",
+  "home": "https://www.srwra.com.au/"
+ },
+ {
+  "name": "Adelaide Venue Management",
+  "state": "SA",
+  "home": "https://www.avmc.com.au/"
+ },
+ {
+  "name": "Port Arthur Historic Site Management Authority",
+  "state": "TAS",
+  "home": "https://portarthur.org.au/"
+ },
+ {
+  "name": "TT-Line",
+  "state": "TAS",
+  "home": "https://www.spiritoftasmania.com.au/"
+ },
+ {
+  "name": "Jacana Energy",
+  "state": "NT",
+  "home": "https://www.jacanaenergy.com.au/"
+ },
+ {
+  "name": "Territory Generation",
+  "state": "NT",
+  "home": "https://www.territorygeneration.com.au/"
+ },
+ {
+  "name": "Aboriginal Areas Protection Authority",
+  "state": "NT",
+  "home": "https://aapant.org.au/"
+ }
+]

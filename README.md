@@ -30,11 +30,17 @@ Australian councils advertise work that sometimes gets **no bids at all**. The r
 | NT: Quotations and Tenders Online | Yes. The closing list says "No Tenders Received" | Yes, `scout.nt` |
 | VIC, TAS | Only "Not Awarded", with no reason | Only for the "not awarded" list, `scout.lists` |
 | ACT | Has a "Not Awarded" status, but its search returned nothing | No |
-| SA | Closed tenders need a login | No |
+| SA | The tender list needs a login | No |
 | QLD: QTenders | Its robots.txt closes the data feed to automated visitors | No |
-| NSW, WA, AusTender | Unknown. They block automated visitors | No |
+| NSW, WA, AusTender | Unknown. They block automated visitors. AusTender's open data service was checked too, but it only holds signed contracts | No |
 
 These two records state the answer outright, so plain code reads them and no model is needed. If a newer job looks similar, the listing is held back until a person checks it.
+
+## Water utilities and other public bodies
+
+`python -m scout.scan --agencies` covers 90 more bodies: water utilities, ports, energy companies, county councils and regional waste groups. Another 42 refused or could not be reached (`data/agencies_not_covered.json`).
+
+Most publish no outcome at all. Sydney Water runs tenders through Ariba, Hunter Water and several others through TenderLink, and Gladstone's port and water bodies through VendorPanel, and those portals don't show the public who bid or whether anything was awarded. Two groups do show it: Victorian bodies on the state portal (`scout.lists`), and county and regional councils, which follow local government tender rules and publish minutes.
 
 ## The two lists
 
