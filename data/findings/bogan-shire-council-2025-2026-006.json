@@ -11,5 +11,11 @@
  "state": "NSW",
  "url": "https://bogan.nsw.gov.au/ArticleDocuments/318/Ordinary%20Minutes%2023%20July%202026.pdf.aspx",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "cancelled",
+  "evidence": "Council cancelled the proposal.",
+  "evidence_url": "https://bogan.nsw.gov.au/ArticleDocuments/318/Ordinary%20Minutes%2023%20July%202026.pdf.aspx"
+ },
+ "checked": "2026-12-23"
 }

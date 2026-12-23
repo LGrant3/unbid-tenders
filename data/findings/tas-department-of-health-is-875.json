@@ -1,0 +1,19 @@
+{
+ "key": "29158f31fced37ab",
+ "verdict": "not_awarded",
+ "reference": "IS-875",
+ "title": "Statewide Preventative Maintenance – Fire Services",
+ "closed": "2026-03-04",
+ "decided": null,
+ "summary": "The Department of Health closed this tender without awarding it. The Tasmanian Government's tender list gives no reason.",
+ "quote": "Not Awarded",
+ "council": "Department of Health",
+ "state": "TAS",
+ "url": "https://www.tenders.tas.gov.au/ClosedForBids/Details/6468",
+ "check": {
+  "now": "review",
+  "evidence": "Possible match: Closed IS-1020 Statewide/Regional Preventative Maintenance - Fire Services",
+  "evidence_url": "https://www.tenders.tas.gov.au/ClosedForBids/Details/6468"
+ },
+ "checked": "2026-12-23"
+}

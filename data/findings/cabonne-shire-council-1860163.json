@@ -1,15 +1,21 @@
 {
  "verdict": "not_awarded",
  "reference": "1860163",
- "title": "Design and Construction of Edward Street, Cudal and Baghdad Road, Cargo Traffic Bridges",
+ "title": "Edward Street and Baghdad Road bridges, Cudal and Cargo",
  "closed": null,
  "decided": "2026-07-28",
- "summary": "All tenders rejected.",
+ "summary": "Council rejected every tender in July 2026. A September report says negotiations were under way with one of the contractors.",
  "quote": "Reject all tenders",
  "key": "b0f7ffb767ad",
  "council": "Cabonne Shire Council",
  "state": "NSW",
  "url": "https://www.cabonne.nsw.gov.au/files/sharedassets/public/v/1/council/business-papers-reports-policies-and-publications/agendas-and-minutes/27-october-2026-ordinary-council-meeting-business-paper_1.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "reserved",
+  "evidence": "Council is negotiating directly.",
+  "evidence_url": "https://www.cabonne.nsw.gov.au/files/sharedassets/public/v/1/council/business-papers-reports-policies-and-publications/agendas-and-minutes/27-october-2026-ordinary-council-meeting-business-paper_1.pdf"
+ },
+ "checked": "2026-12-23"
 }

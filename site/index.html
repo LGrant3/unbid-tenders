@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unbid Tenders</title>
-<meta name="description" content="Australian council tenders that closed without a single bid.">
+<meta name="description" content="Australian government and council tenders that drew no bids or were never awarded.">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#1434bd;font-family:Geist,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.45}
@@ -21,7 +21,18 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 .pulse{animation:run 9s linear infinite}
 @keyframes run{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
-@media (prefers-reduced-motion:reduce){.row,.row .go,.pulse{animation:none;transition:none}}
+@media (prefers-reduced-motion:reduce){.row,.row .go,.pulse,.thaw,.tab,.tab::before{animation:none;transition:none}}
+@property --frost{syntax:'<percentage>';inherits:false;initial-value:0%}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:-12px}
+.tab{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:112px;padding:16px 12px;border-radius:20px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 12px 32px rgba(5,16,90,.28);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:#fff;font:inherit;font-weight:600;line-height:1.25;text-align:center;text-wrap:balance;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .3s ease .08s,border-color .4s,transform .18s}
+.tab:active{transform:scale(.98)}
+.tab::before{content:"";position:absolute;inset:0;z-index:-1;--frost:0%;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.1 -.36'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23f)'/%3E%3C/svg%3E") 0 0/160px,radial-gradient(ellipse 75% 80% at 50% 50%,rgba(226,235,255,.7),rgba(250,252,255,.94));
+ -webkit-mask-image:radial-gradient(circle at var(--x,50%) var(--y,50%),#000 calc(var(--frost) - 45%),transparent var(--frost));mask-image:radial-gradient(circle at var(--x,50%) var(--y,50%),#000 calc(var(--frost) - 45%),transparent var(--frost));transition:--frost .75s cubic-bezier(.3,.7,.2,1)}
+.tab[aria-pressed=true]{color:#0f2a9c;border-color:rgba(255,255,255,.95)}
+.tab[aria-pressed=true]::before{--frost:190%}
+.thaw{animation:thaw .5s ease-out}
+@keyframes thaw{from{opacity:.25;filter:blur(9px)}}
 dialog{padding:0;border:0;background:transparent;color:#fff;width:calc(100% - 40px);max-width:640px;max-height:calc(100dvh - 40px);overflow:visible}
 dialog::backdrop{background:rgba(5,14,76,.66)}
 .row{display:flex;align-items:center;gap:16px;width:100%;min-height:68px;padding:13px 22px;border:0;border-top:1px solid rgba(255,255,255,.12);background:transparent;color:#fff;font:inherit;text-align:left;cursor:pointer;animation-fill-mode:backwards}
@@ -45,12 +56,16 @@ dialog::backdrop{background:rgba(5,14,76,.66)}
 
 <main style="position: relative; max-width: 880px; margin: 0 auto; padding: clamp(52px, 7vw, 88px) 20px 64px; display: flex; flex-direction: column; gap: 28px">
 <h1 style="margin: 0; font-size: clamp(40px, 5.4vw, 64px); line-height: 1.05; font-weight: 700; letter-spacing: -.04em; text-align: center">Unbid Tenders</h1>
+<div class="tabs" role="group" aria-label="Choose a list">
+<button type="button" class="tab" id="none" aria-pressed="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 13.5 6.2 5.9A1.4 1.4 0 0 1 7.5 5h9a1.4 1.4 0 0 1 1.3.9l2.7 7.6V18a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"></path><path d="M3.5 13.5h4.7l1.3 2.4h5l1.3-2.4h4.7"></path></svg>Tenders with no bids</button>
+<button type="button" class="tab" id="unawarded" aria-pressed="false"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"></circle><path d="m8.6 13.4-1.4 7.1L12 17.8l4.8 2.7-1.4-7.1"></path><path d="m10 7 4 4M14 7l-4 4"></path></svg>Tenders not awarded</button>
+</div>
 <div style="display: flex; align-items: center; height: 60px; border-radius: 16px; background: linear-gradient(rgba(255,255,255,.2), rgba(255,255,255,.1)); border: 1px solid rgba(255,255,255,.3); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 12px 32px rgba(5,16,90,.28); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px)">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" style="flex: none; margin-left: 22px"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
 <input type="search" aria-label="Search by state or council" placeholder="Search by state or council" id="q" autocomplete="off" style="flex: 1 1 0; min-width: 0; height: 100%; box-sizing: border-box; border: 0; border-radius: 16px; padding: 0 22px 0 14px; background: transparent; color: #ffffff; font: inherit; font-size: 17px; outline-offset: -4px">
 </div>
 <div style="border-radius:16px;overflow:hidden;background:rgba(10,28,130,.34);border:1px solid rgba(255,255,255,.16)">
-<div class="lg" aria-hidden="true" style="display: flex; gap: 16px; padding: 13px 22px; font-size: 14px; color: #c6d3ff"><span style="flex: none; width: 52px">State</span><span style="flex: 1 1 0">Tender</span><span style="flex: none; width: 230px">Council</span><span style="flex: none; width: 122px">Date</span></div>
+<div class="lg" aria-hidden="true" style="display: flex; gap: 16px; padding: 13px 22px; font-size: 14px; color: #c6d3ff"><span style="flex: none; width: 52px">State</span><span style="flex: 1 1 0">Tender</span><span style="flex: none; width: 230px">Council or agency</span><span style="flex: none; width: 122px">Date</span></div>
 <div id="list" aria-live="polite"></div>
 </div>
 </main>
@@ -67,10 +82,10 @@ const $ = (id) => document.getElementById(id);
 const NAMES = { WA:'western australia', NSW:'new south wales', QLD:'queensland', VIC:'victoria', SA:'south australia', TAS:'tasmania', NT:'northern territory' };
 const day = (d, m) => d ? new Date(d + 'T12:00').toLocaleDateString('en-AU', { day:'numeric', month:m, year:'numeric' }) : '';
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };   // textContent only: data can never become HTML
-let all = [];
+let all = [], none = location.hash !== '#not-awarded';
 function draw() {
   const words = $('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean);
-  const hit = all.filter((t) => { const k = `${t.state} ${NAMES[t.state] || ''} ${t.council}`.toLowerCase().split(/[\s-]+/); return words.every((w) => NAMES[w.toUpperCase()] ? t.state.toLowerCase() === w : k.some((x) => x.startsWith(w))); });   // "wa" is Western Australia, not New South Wales
+  const hit = all.filter((t) => !none || t.no_bids).filter((t) => { const k = `${t.state} ${NAMES[t.state] || ''} ${t.council}`.toLowerCase().split(/[\s-]+/); return words.every((w) => NAMES[w.toUpperCase()] ? t.state.toLowerCase() === w : k.some((x) => x.startsWith(w))); });   // "wa" is Western Australia, not New South Wales
   $('list').replaceChildren(...hit.map((t, i) => {
     const r = el('button', 'row'); r.type = 'button'; r.style.animationDelay = Math.min(i, 10) * 60 + 'ms';
     const st = el('span', '', t.state); st.style.cssText = 'flex:none;width:52px;font-weight:600';
@@ -85,10 +100,20 @@ function draw() {
 }
 function open_(t) {
   $('who').textContent = `${t.council}, ${t.state}`; $('works').textContent = t.title; $('detail').textContent = t.detail; $('go').href = t.url;
-  const facts = [[t.date_label, day(t.date, 'long')], ['Tender number', t.reference], ['Bids received', 'None'], ['Last checked', day(t.checked, 'long')]];
+  const facts = [[t.date_label, day(t.date, 'long')], ['Tender number', t.reference], ['Bids received', t.bids], ['Outcome', t.no_bids ? '' : 'Not awarded'], ['Since then', t.since], ['Last checked', day(t.checked, 'long')]];
   $('facts').replaceChildren(...facts.filter((f) => f[1]).map(([k, v]) => { const d = el('div', 'fact'), a = el('span', '', k); a.style.color = '#dbe4ff'; d.append(a, el('b', '', v)); return d; }));
   $('box').showModal();
 }
+function pick(toNone, e) {
+  const b = $(toNone ? 'none' : 'unawarded');
+  if (e && e.detail) { const r = b.getBoundingClientRect(); b.style.setProperty('--x', e.clientX - r.left + 'px'); b.style.setProperty('--y', e.clientY - r.top + 'px'); }      // frost spreads from the fingertip
+  $('none').setAttribute('aria-pressed', toNone); $('unawarded').setAttribute('aria-pressed', !toNone);
+  if (none === toNone) return;
+  none = toNone; history.replaceState(null, '', none ? location.pathname : '#not-awarded'); draw();
+  $('list').classList.remove('thaw'); void $('list').offsetWidth; $('list').classList.add('thaw');
+}
+$('none').onclick = (e) => pick(true, e); $('unawarded').onclick = (e) => pick(false, e);
+if (!none) pick(false);
 $('x').onclick = () => $('box').close();
 $('box').onclick = (e) => { if (e.target === $('box')) $('box').close(); };
 $('q').oninput = draw;

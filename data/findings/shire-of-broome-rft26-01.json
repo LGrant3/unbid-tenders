@@ -4,12 +4,18 @@
  "title": "Cable Beach Stage 2 wayfinding and interpretation signs",
  "closed": "2026-08-05",
  "decided": null,
- "summary": "Supply 9 wayfinding signs and 15 interpretation signs. One bid.",
+ "summary": "Supply 9 wayfinding signs and 15 interpretation signs. One bid. The council did not award it.",
  "quote": "Tender not awarded Tender not awarded Tender not awarded",
  "key": "81c3c2eda2ab",
  "council": "Shire of Broome",
  "state": "WA",
  "url": "https://www.broome.wa.gov.au/files/assets/public/v/1/tender-register-rft26-01-15.09.2026.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

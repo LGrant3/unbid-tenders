@@ -4,12 +4,18 @@
  "title": "House upgrade, 4 Gunn Place, Newman",
  "closed": "2026-03-05",
  "decided": "2026-05-01",
- "summary": "Upgrade a council house. One bid.",
+ "summary": "Upgrade a council house. One bid. The council did not award it.",
  "quote": "All Tenders were Rejected",
  "key": "629e6e4860e4",
  "council": "Shire of East Pilbara",
  "state": "WA",
  "url": "https://www.eastpilbara.wa.gov.au/Profiles/shire/Assets/ClientData/Electronic_RFx_Register_2025__For_Website__v2-Sept_2026.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

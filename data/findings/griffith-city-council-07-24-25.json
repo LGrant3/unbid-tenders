@@ -11,5 +11,11 @@
  "state": "NSW",
  "url": "https://www.griffith.nsw.gov.au/Business/Tenders-RFQs-and-EOIs/Awarded-Tenders/Tender-07-2425",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

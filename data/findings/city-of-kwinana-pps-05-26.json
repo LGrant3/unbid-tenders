@@ -1,15 +1,21 @@
 {
  "verdict": "not_awarded",
  "reference": "PPS 05 26",
- "title": "Supply and Delivery of Reticulation Pipe and Fittings",
- "closed": null,
+ "title": "Reticulation pipe and fittings supply",
+ "closed": "2026-10-28",
  "decided": null,
- "summary": "All tenders rejected.",
+ "summary": "Council rejected every tender it received.",
  "quote": "All Tenders Rejected",
  "key": "92e77f124631",
  "council": "City of Kwinana",
  "state": "WA",
  "url": "https://www.kwinana.wa.gov.au/council/work-with-council/tenders-and-eois",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

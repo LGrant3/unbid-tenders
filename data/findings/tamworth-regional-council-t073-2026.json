@@ -4,12 +4,18 @@
  "title": "Tamworth Airport Car Park Management System Upgrade",
  "closed": null,
  "decided": "2026-04-14",
- "summary": "Tenders declined; negotiation authorised.",
+ "summary": "Council declined every tender and chose to negotiate directly.",
  "quote": "declines to accept any of the tenders",
  "key": "3d14607f132e",
  "council": "Tamworth Regional Council",
  "state": "NSW",
  "url": "https://www.tamworth.nsw.gov.au/ArticleDocuments/474/Minutes - 14 April 2026.pdf.aspx",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "reserved",
+  "evidence": "Council is negotiating directly.",
+  "evidence_url": "https://www.tamworth.nsw.gov.au/ArticleDocuments/474/Minutes - 14 April 2026.pdf.aspx"
+ },
+ "checked": "2026-12-23"
 }

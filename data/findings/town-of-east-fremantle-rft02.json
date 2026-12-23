@@ -4,12 +4,18 @@
  "title": "Riverside Road Resurfacing",
  "closed": "2025-10-13",
  "decided": "2025-11-18",
- "summary": "All tenders declined.",
+ "summary": "Council declined every tender it received.",
  "quote": "declined to accept any Tender",
  "key": "1f00dac4c501",
  "council": "Town of East Fremantle",
  "state": "WA",
  "url": "https://www.eastfremantle.wa.gov.au/Profiles/eastfremantle/Assets/ClientData/Tenders_Register_2025-26.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

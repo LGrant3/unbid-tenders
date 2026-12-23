@@ -11,5 +11,11 @@
  "state": "TAS",
  "url": "https://www.warwyn.tas.gov.au/download/816/meeting-18-may-2026/35363/council-minutes-18-may-2026-public.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "cancelled",
+  "evidence": "Council closed the process to explore a different service model.",
+  "evidence_url": "https://www.warwyn.tas.gov.au/download/816/meeting-18-may-2026/35363/council-minutes-18-may-2026-public.pdf"
+ },
+ "checked": "2026-12-23"
 }

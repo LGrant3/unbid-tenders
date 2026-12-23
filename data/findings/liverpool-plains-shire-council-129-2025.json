@@ -4,12 +4,18 @@
  "title": "Landfill and Transfer Stations Management Services",
  "closed": null,
  "decided": "2026-03-25",
- "summary": "All tenders rejected.",
+ "summary": "Council rejected every tender it received.",
  "quote": "Reject all Tenders",
  "key": "6f416bc336fd",
  "council": "Liverpool Plains Shire Council",
  "state": "NSW",
  "url": "https://www.liverpoolplains.nsw.gov.au/files/assets/public/v/1/governance/business-papers/2026/25-march-2026/minutes-ordinary-meeting-25-march-2026.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

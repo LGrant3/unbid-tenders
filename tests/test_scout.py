@@ -1,3 +1,4 @@
+from datetime import date
 import types
 from scout.detect import find, newest_year
 from scout.investigate import Browser
@@ -59,8 +60,12 @@ def test_agent_stays_on_council_site():
 
 def test_site_hides_gone_and_duplicates():
     base = {**F().model_dump(), "council": "Shire of X", "state": "WA", "url": "https://a", "checked": "2026-12-23"}
-    r = rows([base, base, {**base, "reference": "RFT 2", "check": {"now": "awarded"}}, {**base, "reference": "RFT 3", "verdict": "not_awarded"}])
-    assert [x["reference"] for x in r] == ["RFT 1"]
+    r = rows([base, base, {**base, "reference": "RFT 2", "check": {"now": "awarded"}}, {**base, "reference": "RFT 3", "verdict": "not_awarded", "closed": "2026-10-01"}], today=date(2026, 12, 23))
+    assert {x["reference"]: x["no_bids"] for x in r} == {"RFT 1": True, "RFT 3": False}      # no-bid tenders are in both lists, the rest only in "not awarded"
+
+def test_old_declined_tenders_drop_off():
+    old = {**F().model_dump(), "council": "Shire of X", "state": "WA", "url": "https://a", "verdict": "not_awarded", "closed": "2025-06-01", "decided": "2025-07-01"}
+    assert rows([old], today=date(2026, 12, 23)) == [] and len(rows([old], today=date(2026, 1, 5))) == 1
 
 def test_chat_verdicts_face_the_same_checks(tmp_path, monkeypatch):
     import json; from scout import handoff
@@ -99,10 +104,10 @@ def test_repeat_false_alarms_are_filtered():
         assert find(t) == [], t
     assert find("RFT CON00819 Disposal of Biosolids. Open request for tender closed on 28 October 2026 at 10am with no responses received.")
 
-def test_reserved_for_named_suppliers_is_not_listed():
+def test_reserved_for_named_suppliers_leaves_the_no_bids_list():
     from scout.publish import rows
     f = {"verdict": "no_bids", "state": "QLD", "council": "X", "title": "T", "summary": "s", "closed": "2026-08-26", "url": "https://x.qld.gov.au/a"}
-    assert rows([{**f, "check": {"now": "reserved"}}]) == [] and len(rows([{**f, "check": {"now": "unknown"}}])) == 1
+    assert [r["no_bids"] for r in rows([{**f, "check": {"now": "reserved"}}])] == [False] and [r["no_bids"] for r in rows([{**f, "check": {"now": "unknown"}}])] == [True]
 
 def test_reissued_state_tenders_are_caught():
     from scout.portals import similar
@@ -119,3 +124,14 @@ def test_nt_closing_list():
     page = "Closing list Index T26-1306 Repairs of Systems Q26-0100 Fencing Works Details T26-1306 Repairs of Systems Tenderers No Tenders Received Q26-0100 Fencing Works Tenderers Acme Pty Ltd Back to list"
     got = closing_list(page)
     assert [(n, t, b.startswith(NONE)) for n, t, b in got] == [("T26-1306", "Repairs of Systems", True), ("Q26-0100", "Fencing Works", False)]
+
+def test_victorian_list_row():
+    from scout.lists import vic_rows
+    html = '''<table><tr data-tender-code="RFT 9"><td class="tender-code-state"><b>RFT 9</b><br><span class="tender-row-state">Not Awarded</span><br>Request for Tender</td>
+    <td><a href="/tender/view?id=77" class="strong tenderRowTitle"> Tanks </a><span class="line-item-detail">Issued by: Some Water</span></td><td><span class="closing_date">Tue, 29 September 2026 2:00 pm</span></td></tr></table>'''
+    assert vic_rows(html) == [{"number": "RFT 9", "title": "Tanks", "buyer": "Some Water", "kind": "Request for Tender", "status": "Not Awarded", "id": 77, "closed": "2026-09-29"}]
+
+def test_qbuild_failed_offers():
+    from scout.qbuild import failed
+    assert failed("all suppliers withdrew offers") and failed("submissions received lack of value for money")
+    assert not failed("Tender cancelled due to age") and not failed("Tender Withdrawn") and not failed("Change in scope")

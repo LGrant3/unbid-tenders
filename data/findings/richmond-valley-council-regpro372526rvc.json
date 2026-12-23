@@ -4,12 +4,18 @@
  "title": "Bulk Fuel and Fuel Cards",
  "closed": null,
  "decided": "2026-06-30",
- "summary": "All tenders declined.",
+ "summary": "Council declined every tender it received.",
  "quote": "Declines all tenders",
  "key": "11429b156ec4",
  "council": "Richmond Valley Council",
  "state": "NSW",
  "url": "https://richmondvalley.nsw.gov.au/wp-content/uploads/2026/06/CO_20260630_MIN_3318.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

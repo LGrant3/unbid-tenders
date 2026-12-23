@@ -13,6 +13,13 @@ BASE = "https://etender.hpw.qld.gov.au/public/"
 NONE = re.compile(r"\b(?:no|nil|zero|0)\s+(?:\w+\s+){0,2}?(?:offers?|tenders?|bids?|responses?|submissions?|quotes?|quotations?|tenderers?|tender offers?)\b", re.I)
 NOT_NONE = re.compile(r"conforming|suitable|acceptable|compliant|longer|valid|no tenders? (?:was|were|will be|to be)?\s*(?:accepted|awarded)", re.I)
 
+FAILED = [(re.compile(r"withdr[ae]w", re.I), "Every supplier that made an offer withdrew it, so QBuild cancelled the tender."),
+          (re.compile(r"value for money|higher than|viable option|pricing received outside", re.I), "QBuild received offers but cancelled the tender because of price or value.")]
+
+def failed(reason):
+    """Offers came in, but none worked out. Cancellations for age, scope or a client's change of mind are left out."""
+    return None if re.search(r"^\s*tender withdrawn\s*$", reason, re.I) else next((text for p, text in FAILED if p.search(reason)), None)
+
 def form(soup):
     return {i["name"]: i.get("value", "") for i in soup.find_all("input", {"type": "hidden"}) if i.get("name")}
 
@@ -56,7 +63,7 @@ def main():
         if not cancelled: raise SystemExit("The cancelled list came back empty. The page has probably changed.")
         others = {tid: (where, t) for where in ("Current", "UnderReview", "Accepted") for tid, t in listing(c, where, titles).items()}
         hits = [r for r in cancelled.values() if no_offers(r["reason"])]
-        for r in hits:
+        for r in hits + [r for r in cancelled.values() if not no_offers(r["reason"]) and failed(r["reason"])]:
             url = f"{BASE}TenderDetailsCancelled.aspx?tid={r['tid']}"
             text = re.sub(r"\s+", " ", BeautifulSoup(c.get(url).text, "lxml").get_text(" ")); time.sleep(0.4)
             m, area = re.search(r"Closing Date/Time : (\d{1,2}/\d{1,2}/\d{4})", text), re.search(r"Local Authorities : (.*?) Tender Category", text)
@@ -64,7 +71,7 @@ def main():
             if (closed or r["cancelled"]) < "2025": continue
             newer = [(overlap(r["title"], o), f"{w} {t} {o[:90]}") for t, (w, o) in others.items() if int(t) > int(r["tid"]) and similar(r["title"], o)]      # a re-issue always has a higher id
             match = max(newer)[1] if newer else None
-            now = save("QLD", "QBuild" + (f", {area[1]} area" if area and area[1].strip() else ""), r["number"], r["title"], closed, r["cancelled"], f"QBuild cancelled this tender. Its notice says: {r['reason']}", r["reason"], url, match)
+            now = save("QLD", "QBuild" + (f", {area[1]} area" if area and area[1].strip() else ""), r["number"], r["title"], closed, r["cancelled"], f"QBuild cancelled this tender. Its notice says: {r['reason']}" if no_offers(r["reason"]) else failed(r["reason"]), r["reason"], url, match, "no_bids" if no_offers(r["reason"]) else "not_awarded")
             print(now, r["number"], "|", r["title"][:80], "|", match or "")
     print(f"{len(cancelled)} cancelled tenders, {len(hits)} with no offers")
 

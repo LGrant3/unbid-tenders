@@ -28,13 +28,17 @@ Australian councils advertise work that sometimes gets **no bids at all**. The r
 |---|---|---|
 | QLD: QBuild eTender | Yes. Its cancelled list prints the reason, such as "No offers received" | Yes, `scout.qbuild` |
 | NT: Quotations and Tenders Online | Yes. The closing list says "No Tenders Received" | Yes, `scout.nt` |
-| VIC, TAS | Only "Not Awarded", with no reason | No, it isn't proof |
+| VIC, TAS | Only "Not Awarded", with no reason | Only for the "not awarded" list, `scout.lists` |
 | ACT | Has a "Not Awarded" status, but its search returned nothing | No |
 | SA | Closed tenders need a login | No |
 | QLD: QTenders | Its robots.txt closes the data feed to automated visitors | No |
 | NSW, WA, AusTender | Unknown. They block automated visitors | No |
 
 These two records state the answer outright, so plain code reads them and no model is needed. If a newer job looks similar, the listing is held back until a person checks it.
+
+## The two lists
+
+**No bids** needs the buyer's own record to say nobody bid. **Not awarded** is wider: it holds every no-bid tender, plus tenders where bids came in but none was accepted. Tenders that drew bids leave that list after 12 months. If the buyer is negotiating directly with a supplier, the listing says so. Later council documents were searched for awards and re-tenders, and anything found to be filled, dropped or re-advertised is removed.
 
 ## Two ways to run it
 

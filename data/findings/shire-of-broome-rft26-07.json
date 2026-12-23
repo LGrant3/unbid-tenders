@@ -4,12 +4,18 @@
  "title": "Reid Road blackspot works",
  "closed": "2026-12-04",
  "decided": null,
- "summary": "Road-safety upgrades at the Reid Road roundabouts. One bid.",
+ "summary": "Road-safety upgrades at the Reid Road roundabouts. One bid. The council did not award it.",
  "quote": "Closed and Tender Not Awarded",
  "key": "f9baa88a651c",
  "council": "Shire of Broome",
  "state": "WA",
  "url": "https://www.broome.wa.gov.au/Council/Procurement/Tenders/Tender-Register",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

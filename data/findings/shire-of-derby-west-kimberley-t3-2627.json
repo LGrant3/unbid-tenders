@@ -11,5 +11,11 @@
  "state": "WA",
  "url": "https://www.sdwk.wa.gov.au/Profiles/sdwk/Assets/ClientData/Tender_Register_Form_-_T3-2627_Geikie_Gorge_Road__finalised_.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

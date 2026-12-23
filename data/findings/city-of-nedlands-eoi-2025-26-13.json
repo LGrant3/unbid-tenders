@@ -4,12 +4,18 @@
  "title": "Lease of Site 2, Lot 502 John XXIII Depot",
  "closed": "2026-06-02",
  "decided": null,
- "summary": "No suitable response received.",
+ "summary": "Council received no suitable response.",
  "quote": "No suitable response received",
  "key": "a58ec4152873",
  "council": "City of Nedlands",
  "state": "WA",
  "url": "https://www.nedlands.wa.gov.au/council/tenders-and-procurement/tender-register.aspx",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

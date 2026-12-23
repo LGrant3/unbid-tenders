@@ -1,0 +1,19 @@
+{
+ "key": "7c2d1601728c3aab",
+ "verdict": "not_awarded",
+ "reference": "DECYP 2211",
+ "title": "Burnie High School - Canteen service",
+ "closed": "2025-12-03",
+ "decided": null,
+ "summary": "The Department for Education, Children and Young People closed this tender without awarding it. The Tasmanian Government's tender list gives no reason.",
+ "quote": "Not Awarded",
+ "council": "Department for Education, Children and Young People",
+ "state": "TAS",
+ "url": "https://www.tenders.tas.gov.au/ClosedForBids/Details/6436",
+ "check": {
+  "now": "review",
+  "evidence": "Possible match: Closed DECYP 2510 Riverside Primary School - Canteen service",
+  "evidence_url": "https://www.tenders.tas.gov.au/ClosedForBids/Details/6436"
+ },
+ "checked": "2026-12-23"
+}

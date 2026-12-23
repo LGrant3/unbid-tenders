@@ -1,15 +1,21 @@
 {
  "verdict": "not_awarded",
- "reference": "RFT) 2526-062",
- "title": "Eden Sewerage Treatment Plant (STP) drying bed renewal",
+ "reference": "RFT 2526-062",
+ "title": "Eden sewage treatment plant: drying bed renewal",
  "closed": null,
  "decided": "2026-08-19",
- "summary": "All tenders rejected; council intends to go back to market.",
+ "summary": "Council rejected every tender and plans to go back to market.",
  "quote": "rejects all tenders",
  "key": "2caa16362dfe",
  "council": "Bega Valley Shire Council",
  "state": "NSW",
  "url": "https://begavalley.infocouncil.biz/RedirectToDoc.aspx?URL=Open/2026/08/OC_19082026_MIN_1212.PDF",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

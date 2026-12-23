@@ -4,12 +4,18 @@
  "title": "Lilliane Brady Village Bathroom Upgrade (Stage 2)",
  "closed": null,
  "decided": "2026-05-28",
- "summary": "All submissions declined.",
+ "summary": "Council declined every submission it received.",
  "quote": "decline to accept any of the submissions",
  "key": "664d8ed12212",
  "council": "Cobar Shire Council",
  "state": "NSW",
  "url": "https://www.cobar.nsw.gov.au/wp-content/uploads/2026/06/28-May-2026-Ordinary-Meeting-Minutes.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

@@ -11,5 +11,11 @@
  "state": "NSW",
  "url": "https://www.ryde.nsw.gov.au/tenders/",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

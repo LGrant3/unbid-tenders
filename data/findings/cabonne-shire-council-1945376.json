@@ -4,12 +4,18 @@
  "title": "Construction of Offner Road Culvert",
  "closed": null,
  "decided": "2026-03-24",
- "summary": "All tenders rejected.",
+ "summary": "Council rejected every tender it received.",
  "quote": "Reject all tenders",
  "key": "13d597f8bb03",
  "council": "Cabonne Shire Council",
  "state": "NSW",
  "url": "https://www.cabonne.nsw.gov.au/files/sharedassets/public/v/1/council/business-papers-reports-policies-and-publications/agendas-and-minutes/27-october-2026-ordinary-council-meeting-business-paper_1.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

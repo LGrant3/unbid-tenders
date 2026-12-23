@@ -4,12 +4,18 @@
  "title": "Expansion of Sewer Ponds at Bamaga",
  "closed": null,
  "decided": "2026-09-22",
- "summary": "All tenders rejected.",
+ "summary": "Council rejected every tender it received.",
  "quote": "reject all tenders",
  "key": "5bfe2db69d94",
  "council": "Northern Peninsula Area Regional Council",
  "state": "QLD",
  "url": "https://www.nparc.qld.gov.au/files/assets/public/v/1/our-council/documents/council-meetings/2026/october-ordinary-council-meeting-minutes.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

@@ -4,12 +4,18 @@
  "title": "Birchley Road Boat Ramp Upgrade",
  "closed": "2026-09-29",
  "decided": "2026-11-26",
- "summary": "All tenders declined.",
+ "summary": "Council declined every tender it received.",
  "quote": "Decline to Accept any Tender",
  "key": "36ed603e5a5c",
  "council": "City of Mandurah",
  "state": "WA",
  "url": "https://www.mandurah.wa.gov.au/getContentAsset/8091b81f-048b-416c-9421-154e53e0cbf0/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026 Tender Register - External.pdf?language=en",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

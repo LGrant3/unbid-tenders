@@ -4,12 +4,18 @@
  "title": "Evans Head Sewage Treatment Plant Stage 2 Upgrade Construction",
  "closed": null,
  "decided": "2026-12-01",
- "summary": "All five submissions declined.",
+ "summary": "Council declined all five submissions.",
  "quote": "Declines all five submissions",
  "key": "d5894aab2e3c",
  "council": "Richmond Valley Council",
  "state": "NSW",
  "url": "https://richmondvalley.nsw.gov.au/wp-content/uploads/2026/11/CO_20261201_MIN_3338_EXTRA.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

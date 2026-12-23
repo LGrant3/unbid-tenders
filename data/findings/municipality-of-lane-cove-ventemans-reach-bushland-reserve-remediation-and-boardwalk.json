@@ -4,12 +4,18 @@
  "title": "Ventemans Reach Bushland Reserve remediation and boardwalk",
  "closed": null,
  "decided": null,
- "summary": "All submissions exceeded the budget.",
+ "summary": "Every tender was over budget, so council declined them all in December 2025 and chose to negotiate with preferred tenderers.",
  "quote": "decline all submissions",
  "key": "09fc0bbacf75",
  "council": "Municipality of Lane Cove",
  "state": "NSW",
  "url": "https://www.lanecove.nsw.gov.au/Council/Working-With-Council/Suppliers-and-Tenders",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "reserved",
+  "evidence": "Council is negotiating directly.",
+  "evidence_url": "https://www.lanecove.nsw.gov.au/Council/Working-With-Council/Suppliers-and-Tenders"
+ },
+ "checked": "2026-12-23"
 }

@@ -1,0 +1,19 @@
+{
+ "key": "d4e4d5e534de07b4",
+ "verdict": "not_awarded",
+ "reference": "CT10439",
+ "title": "Wandiligong - Clear Water Storage - Roof Replacement",
+ "closed": "2025-06-23",
+ "decided": null,
+ "summary": "North East Water closed this tender without awarding it. The Victorian Government's tender list gives no reason.",
+ "quote": "Not Awarded",
+ "council": "North East Water",
+ "state": "VIC",
+ "url": "https://www.tenders.vic.gov.au/tender/view?id=291224",
+ "check": {
+  "now": "review",
+  "evidence": "Possible match: Awarded CT10657 Wandiligong - Clear Water Storage - Roof Replacement",
+  "evidence_url": "https://www.tenders.vic.gov.au/tender/view?id=291224"
+ },
+ "checked": "2026-12-23"
+}

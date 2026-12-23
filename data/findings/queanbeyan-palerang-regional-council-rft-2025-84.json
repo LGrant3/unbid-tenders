@@ -1,15 +1,21 @@
 {
  "verdict": "not_awarded",
  "reference": "RFT 2025-84",
- "title": "Supply, Install, and Maintain Stationary Waste Compactors",
+ "title": "Stationary waste compactors: supply, install and maintain",
  "closed": null,
  "decided": "2026-11-11",
- "summary": "All submissions exceeded the budget.",
+ "summary": "Every submission was over budget.",
  "quote": "Refuse to accept any of the tenders",
  "key": "0b83560945d4",
  "council": "Queanbeyan-Palerang Regional Council",
  "state": "NSW",
  "url": "https://www.qprc.nsw.gov.au/files/assets/public/v/1/2026-council-meeting-documents/2026-minutes/20261111-minutes.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

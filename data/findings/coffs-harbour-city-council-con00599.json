@@ -4,12 +4,18 @@
  "title": "North Bonville Roads and Cycleway",
  "closed": "2025-03-12",
  "decided": "2025-05-01",
- "summary": "All tenders rejected.",
+ "summary": "Council rejected every tender it received.",
  "quote": "All tenders were rejected",
  "key": "304f430ad3bf",
  "council": "Coffs Harbour City Council",
  "state": "NSW",
  "url": "https://www.coffsharbour.nsw.gov.au/Business/Doing-business-with-us/Pending-and-awarded-tenders",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

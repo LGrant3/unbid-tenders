@@ -4,12 +4,18 @@
  "title": "Water Reclamation Plant Digestor",
  "closed": "2026-10-14",
  "decided": "2026-11-26",
- "summary": "Tenders declined; direct negotiation authorised.",
+ "summary": "Council declined every tender and chose to negotiate directly.",
  "quote": "decline to accept any of the tender submissions",
  "key": "628fe4413065",
  "council": "Coffs Harbour City Council",
  "state": "NSW",
  "url": "https://www.coffsharbour.nsw.gov.au/Business/Doing-business-with-us/Pending-and-awarded-tenders",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "reserved",
+  "evidence": "Council is negotiating directly.",
+  "evidence_url": "https://www.coffsharbour.nsw.gov.au/Business/Doing-business-with-us/Pending-and-awarded-tenders"
+ },
+ "checked": "2026-12-23"
 }

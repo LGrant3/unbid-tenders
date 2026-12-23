@@ -18,11 +18,11 @@ def similar(a, b):
     place = next((w for w in re.findall(r"[a-z]{4,}", a.lower()) if w not in STOP and w != "various"), None)
     return overlap(a, b) >= 0.6 or bool(place) and place in words(b)      # same site counts, even if the work is described differently
 
-def save(state, buyer, number, title, closed, decided, summary, quote, url, match=None):
+def save(state, buyer, number, title, closed, decided, summary, quote, url, match=None, verdict="no_bids"):
     """Write one finding. A title or status already set by a person is kept."""
     path = DATA / "findings" / (re.sub(r"[^a-z0-9]+", "-", f"{state} {buyer.split(',')[0]} {number}".lower()).strip("-") + ".json")
     old = json.loads(path.read_text()) if path.exists() else {}
-    f = {"key": hashlib.sha1(f"{url}{number}".encode()).hexdigest()[:16], "verdict": "no_bids", "reference": number, "title": old.get("title") or title,
+    f = {"key": hashlib.sha1(f"{url}{number}".encode()).hexdigest()[:16], "verdict": verdict, "reference": number, "title": old.get("title") or title,
          "closed": closed, "decided": decided, "summary": old.get("summary") or summary, "quote": quote, "council": buyer, "state": state, "url": url,
          "check": old.get("check") or {"now": "unknown"}, "checked": date.today().isoformat()}
     if match and f["check"]["now"] == "unknown" and match not in f["check"].get("cleared", []):

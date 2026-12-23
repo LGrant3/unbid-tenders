@@ -4,12 +4,18 @@
  "title": "Ferguson VBFB Shed Extension",
  "closed": null,
  "decided": "2025-06-25",
- "summary": "Tenders were above budget.",
+ "summary": "Tenders were above budget. The council did not award it.",
  "quote": "Does not accept any tenders",
  "key": "02984ca8a0b2",
  "council": "Shire of Dardanup",
  "state": "WA",
  "url": "https://www.dardanup.wa.gov.au/council-meetings/ordinary-council-meeting/ordinary-council-meeting-19-november-2025/338/documents/confirmed-minutes-ordinary-council-meeting-19-11-2025.pdf",
  "judged_in": "chat",
- "found": "2026-12-23"
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "evidence": "No later award or new tender found in the council documents read.",
+  "evidence_url": null
+ },
+ "checked": "2026-12-23"
 }

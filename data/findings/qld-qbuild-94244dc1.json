@@ -1,0 +1,20 @@
+{
+ "key": "a6e27bb3918c07ae",
+ "verdict": "not_awarded",
+ "reference": "94244DC1",
+ "title": "Keperra social housing: design and build 10 units",
+ "closed": "2026-02-20",
+ "decided": "2026-12-14",
+ "summary": "Offers for these 10 units came in higher than recent prices for similar social housing, so QBuild cancelled the tender.",
+ "quote": "Following evaluation, the offers received for this project were higher than the pricing levels recently achieved for comparable social housing projects.",
+ "council": "QBuild, Brisbane City Council area",
+ "state": "QLD",
+ "url": "https://etender.hpw.qld.gov.au/public/TenderDetailsCancelled.aspx?tid=16080",
+ "check": {
+  "now": "unknown",
+  "cleared": [
+   "UnderReview 17008 79 CANTERBURY STREET, MOUNT GRAVATT EAST - Document and Construct Delivery of 12 units -  "
+  ]
+ },
+ "checked": "2026-12-23"
+}
