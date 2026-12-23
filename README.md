@@ -71,7 +71,7 @@ Needs Python 3.13 and `pdftotext` (from poppler-utils).
 pip install --require-hashes -r requirements.txt
 python -m pytest
 
-python -m scout.scan --only Mingenew      # one council
+python -m scout.scan --only Mingenew      # one council. Add --verbose for a line per site
 python -m scout.handoff show              # passages waiting to be judged
 python -m scout.handoff take answers.json # put the verdicts through the checks
 

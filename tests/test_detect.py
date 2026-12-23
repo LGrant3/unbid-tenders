@@ -2,7 +2,8 @@ from datetime import date
 
 import pytest
 
-from scout.detect import find, newest_year
+from scout.common import worth_judging_from
+from scout.detect import find, is_about, newest_year
 from scout.scan import past_year, score, tidy
 
 YEARS = ["2026", "2025-12"]
@@ -43,6 +44,7 @@ def test_not_awarded():
         "RFT 07/007 closed 6 December 2007. No tenders received.",
         # The opposite: there were bids, just no late ones
         "The tender closed on 5 August 2026. Eight (8) submissions were received and no late tenders were received. The tender evaluation panel met.",
+        "RFT 9-2026 for the pool contract. The price preference was not applied as no submissions were received from local tenderers.",
         "Request for tender 12-2026. Council does not accept submissions via email. Tenders are lodged on Tenderlink.",
         "Tender opening report for RFT 115-25. Tenders closed 2026. Late Tenders Received: Nil. The opening of the tender was witnessed.",
     ],
@@ -54,8 +56,31 @@ def test_false_alarms_are_ignored(text):
 def test_years():
     assert newest_year("25/26 program, 2024") == 2026
     assert newest_year("none") is None
+    assert newest_year("closed 26/5/26") == newest_year("29 Jul 26") == 2026
+    assert newest_year("21 Feb 24") == 2024
     assert past_year(date(2026, 12, 23)) == ["2026", "2025-12"]
     assert past_year(date(2027, 1, 5)) == ["2027", "2026"]
+
+
+def test_tokens_are_not_spent_on_tenders_about_to_drop_off():
+    assert worth_judging_from(date(2026, 12, 23)) == 2026
+    assert worth_judging_from(date(2027, 3, 1)) == 2026
+
+
+def test_hidden_characters_are_removed():
+    text = "RFT 1 closed 1 May 2026. No ten\u200bders were \x1b\u202ereceived for the contract."
+    assert find(text, since=2025)[0]["phrase"] == "No tenders were received"
+
+
+def test_known_tenders_are_recognised_when_a_register_shifts():
+    row = (
+        "RFT 0000067 Shakespeare Park 29 Jul 26 NO TENDERS RECEIVED RFT 0000081 Lot 481 20 Jul 26 No Problems"
+    )
+    passage = {"snippet": row, "phrase": "NO TENDERS RECEIVED"}
+    assert is_about(passage, "RFT 0000067")
+    assert not is_about(passage, "RFT 0000081")  # the next row
+    assert not is_about({**passage, "snippet": f"RFT 0000043 Seating {row}"}, "RFT 0000043")  # the row before
+    assert not is_about(passage, "67")  # too short to be sure
 
 
 def test_link_choice():

@@ -8,13 +8,13 @@ import asyncio
 import heapq
 import re
 import time
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date
 from urllib.parse import unquote, urldefrag, urljoin
 
 from .common import DATA, FIRST_YEAR, dump, load
-from .detect import find
+from .detect import find, is_about
 from .fetch import Site, async_client, opencities_meetings, parse_html, pdf_text, url_key
 
 TENDER = re.compile(r"tender|procure|\brf[tqpx]\b|quotation", re.I)
@@ -135,10 +135,10 @@ def new_links(site, base, links, seen, plan, pages_read):
         yield priority, url, label
 
 
-async def scan(council, client, state, plan):
-    """Read one site, most promising pages first, until a limit is reached."""
+async def scan(council, client, state, plan, tally):
+    """Read one site into tally, most promising pages first, until a limit is reached."""
     home = council["home"]
-    site, seen, tally = Site(client, home, state), set(), Tally()
+    site, seen = Site(client, home, state), set()
     order = tender_pages = 0
     queue = [(0, 0, 0, home, "")]
     for url in [*council.get("pages", []), *(home + path for path in USUAL)]:
@@ -189,7 +189,6 @@ async def scan(council, client, state, plan):
                 order += 1
                 heapq.heappush(queue, (new_priority, depth + 1, order, link, link_label))
     tally.left = len(queue)
-    return tally
 
 
 def is_thin(report, pages):
@@ -221,20 +220,31 @@ class Memory:
         self.judged = load(DATA / "judged.json", {})
         self.waiting = {c["key"]: c for c in load(DATA / "candidates.json", [])}
         self.reports = {r["council"]: r for r in load(DATA / "scan_report.json", [])}
+        self.found = defaultdict(set)  # tender numbers already on file for each council
+        for path in (DATA / "findings").glob("*.json"):
+            f = load(path)
+            self.found[f["council"]].add(f.get("reference") or "")
         self.saved = time.monotonic()
 
-    def add(self, name, tally):
+    def add(self, name, tally, failed=None):
         for c in tally.found:
-            if c["key"] not in self.judged:
+            if c["key"] in self.judged:
+                continue
+            if any(is_about(c, reference) for reference in self.found[name]):
+                self.judged[c["key"]] = "already found"  # no need to spend tokens on it
+            else:
                 self.waiting.setdefault(c["key"], c)
         counts = {k: getattr(tally, k) for k in ("html", "pdf", "known", "error", "left")}
         self.reports[name] = {"council": name, **counts, "found": len(tally.found)}
+        if failed:
+            self.reports[name]["failed"] = failed
 
     def save(self, at_least_every=0):
         if time.monotonic() - self.saved < at_least_every:
             return
         dump(DATA / "candidates.json", list(self.waiting.values()))
         dump(DATA / "scan_report.json", sorted(self.reports.values(), key=lambda r: r["council"]))
+        dump(DATA / "judged.json", self.judged, indent=0)
         dump(DATA / "state.json", self.state, indent=0)
         self.saved = time.monotonic()
 
@@ -259,6 +269,7 @@ def arguments():
     p.add_argument("--seconds", type=int, default=Plan.seconds, help="longest time on one site")
     p.add_argument("--years", default=",".join(past_year()), help="years or months to look for")
     p.add_argument("--at-once", type=int, default=16, help="sites read side by side")
+    p.add_argument("--verbose", action="store_true", help="print a line for every site")
     return p.parse_args()
 
 
@@ -270,20 +281,21 @@ async def main():
     async with async_client() as client:
 
         async def one(council):
-            name = council["name"]
+            name, tally = council["name"], Tally()
             async with gate:
                 try:
-                    work = scan(council, client, memory.state, plan)
-                    tally = await asyncio.wait_for(work, plan.seconds + 120)
+                    work = scan(council, client, memory.state, plan, tally)
+                    await asyncio.wait_for(work, plan.seconds + 120)
+                    failed = None
                 except Exception as e:  # one broken site must not stop the other hundreds
-                    memory.reports[name] = {"council": name, "failed": type(e).__name__}
-                    totals["failed"] += 1
-                else:
-                    memory.add(name, tally)
-                    totals.update(
-                        pages=tally.html, pdfs=tally.pdf, known=tally.known, passages=len(tally.found)
-                    )
-            print(memory.reports[name], flush=True)
+                    failed = type(e).__name__
+            # Kept even after a failure, because the files it read won't be opened again.
+            memory.add(name, tally, failed)
+            totals.update(pages=tally.html, pdfs=tally.pdf, known=tally.known, passages=len(tally.found))
+            if failed:
+                print(name, "stopped early:", failed, flush=True)
+            elif args.verbose:
+                print(memory.reports[name], flush=True)
             memory.save(at_least_every=10)
 
         await asyncio.gather(*map(one, councils))

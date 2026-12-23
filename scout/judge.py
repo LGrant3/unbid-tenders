@@ -12,6 +12,7 @@ from typing import Literal
 from pydantic import BaseModel
 
 from .common import DATA, dump, load, slug, squash
+from .detect import phrase_start
 
 READER, CHECKER = "claude-haiku-5-5", "claude-sonnet-5-6"
 # US$ per million tokens (input, output), from platform.claude.com/docs/en/about-claude/pricing.
@@ -75,10 +76,7 @@ class Meter:
 
 def marked(passage):
     """The passage with the suspicious phrase wrapped in >>> <<<."""
-    text, phrase = passage["snippet"], passage["phrase"]
-    # The phrase normally starts 700 characters in. An earlier copy of the same words isn't the one meant.
-    i = text.find(phrase, max(0, min(700, len(text)) - 5))
-    i = text.find(phrase) if i < 0 else i
+    text, phrase, i = passage["snippet"], passage["phrase"], phrase_start(passage)
     return text if i < 0 else f"{text[:i]}>>>{phrase}<<<{text[i + len(phrase) :]}"
 
 

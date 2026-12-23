@@ -4,7 +4,7 @@ import hashlib
 import re
 from datetime import date
 
-from .common import FIRST_YEAR
+from .common import worth_judging_from
 
 THING = r"(?:tenders?|submissions?|offers?|bids?|quotations?|quotes?|responses?|proposals?|tenderers?|respondents?)"
 NO_BID = re.compile(
@@ -51,12 +51,24 @@ LEGAL = re.compile(
     r"|no tender was submitted that met|either no (?:tender|bid)"
     r"|no (?:acceptable|compliant) (?:tenders?|submissions?) ha(?:s|ve) been received|as alternative tenders"
     r"|any tenders? that were not submitted|authority to (?:decline|reject|accept)|reserves the right"
-    r"|accept any tender\. • reject|hard copy",
+    r"|accept any tender\. • reject|hard copy|received from (?:local|regional)",
     re.I,
 )
 TENDER_WORD = re.compile(r"tender|offer|bid|quot", re.I)
+ANOTHER_TENDER = re.compile(
+    r"\b(?:rf[tqpx]|itt|eoi|vp|tender|contract|quotation)\W{0,3}(?:no\W+|number\W+)?\w*\d", re.I
+)
 YEAR = re.compile(r"\b20[0-3]\d\b")
+# 26/5/26 and 26 May 26
+SHORT_DATE = re.compile(
+    r"\b\d{1,2}(?:/\d{1,2}/|[ -](?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[ -])(\d\d)\b", re.I
+)
 FINANCIAL_YEAR = re.compile(r"\b(?:20)?(\d\d)\s?[/-]\s?(?:20)?(\d\d)\b")
+
+# Soft hyphens, terminal codes and invisible or direction-changing characters, which can hide text from a reader.
+HIDDEN = re.compile(
+    r"[\x00-\x08\x0e-\x1f\x7f-\x84\x86-\x9f\u00ad\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff\U000e0000-\U000e007f]"
+)
 
 SAME_PASSAGE = 600  # characters
 BEFORE, AFTER = 700, 500  # how much text around the phrase to keep
@@ -65,8 +77,31 @@ BEFORE, AFTER = 700, 500  # how much text around the phrase to keep
 def newest_year(text):
     """Latest year named in a passage, counting financial years like 25/26. None if there is none."""
     years = [int(y) for y in YEAR.findall(text)]
+    years += [2000 + int(y) for y in SHORT_DATE.findall(text)]
     years += [2000 + int(b) for a, b in FINANCIAL_YEAR.findall(text) if int(b) == int(a) + 1]
     return max((y for y in years if y <= date.today().year + 1), default=None)
+
+
+def phrase_start(passage):
+    """Where the suspicious phrase sits in its snippet, or -1."""
+    text, phrase = passage["snippet"], passage["phrase"]
+    # It normally starts BEFORE characters in. An earlier copy of the same words isn't the one meant.
+    i = text.find(phrase, max(0, min(BEFORE, len(text)) - 5))
+    return text.find(phrase) if i < 0 else i
+
+
+def is_about(passage, reference):
+    """True if this passage's phrase belongs to the tender with this number.
+
+    Registers shift whenever a row is added, which makes old passages look new. The number must come shortly
+    before the phrase, with no other tender's number in between.
+    """
+    if len(reference) < 5 or not re.search(r"\d", reference):
+        return False
+    end = max(0, phrase_start(passage))
+    lead = passage["snippet"][max(0, end - 200) : end].lower()
+    found, _, between = lead.rpartition(reference.lower())
+    return bool(found or lead.startswith(reference.lower())) and not ANOTHER_TENDER.search(between)
 
 
 def is_noise(text, start, end, phrase):
@@ -80,9 +115,10 @@ def is_noise(text, start, end, phrase):
     )
 
 
-def find(text, since=FIRST_YEAR):
+def find(text, since=None):
     """Return the suspicious passages in a document: [{kind, phrase, snippet, key}]."""
-    text = re.sub(r"\s+", " ", text.replace("\u00ad", "")).strip()
+    since = since or worth_judging_from()
+    text = re.sub(r"\s+", " ", HIDDEN.sub("", text)).strip()
     hits = [
         (m.start(), m.end(), kind, m.group())
         for kind, pattern in (("no_bids", NO_BID), ("not_awarded", NOT_AWARDED))

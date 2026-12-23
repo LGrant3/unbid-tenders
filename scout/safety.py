@@ -13,6 +13,10 @@ from urllib.parse import urlsplit
 PRIVATE_SUFFIXES = (".local", ".localhost", ".internal", ".intranet", ".lan", ".home", ".corp", ".arpa")
 
 
+HOST = re.compile(r"(?:[a-z0-9_](?:[a-z0-9_-]*[a-z0-9])?\.)+[a-z0-9-]+")
+HIDDEN = re.compile(r"[\x00-\x1f\x7f\\]")
+
+
 def host_of(url):
     try:
         return (urlsplit(url).hostname or "").lower().rstrip(".")
@@ -30,7 +34,8 @@ def is_public_https(url):
     host = host_of(url)
     if parts.scheme != "https" or parts.username or parts.password or port not in (None, 443):
         return False
-    if "." not in host or host.endswith(PRIVATE_SUFFIXES) or ":" in host:
+    # Plain letters, digits and hyphens only. Anything else could be read differently by the next program.
+    if not HOST.fullmatch(host) or host.endswith(PRIVATE_SUFFIXES) or HIDDEN.search(url):
         return False
     # The last part of a real host name is never a number. This catches 127.0.0.1, 127.1 and 0x7f.1 alike.
     return not re.fullmatch(r"\d+|0x[0-9a-f]*", host.rsplit(".", 1)[-1])

@@ -108,7 +108,7 @@ class Site:
                 r, body = await self._open(f"https://{host}/robots.txt", HEADERS, MAX_ROBOTS, anywhere_public)
                 rules = Rules(r.status_code, body.decode("utf-8", "replace"))
             except (httpx.HTTPError, httpx.InvalidURL, Blocked):
-                rules = Rules(404, "")
+                rules = Rules(503, "")  # couldn't be read, so stay out
             self.robots[host] = rules
             self.pause = max(self.pause, rules.delay)
         return self.robots[host].allow(url)

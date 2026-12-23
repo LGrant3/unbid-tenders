@@ -9,7 +9,7 @@ import pytest
 
 from scout import fetch, safety
 from scout.fetch import Blocked, Portal, Rules, Site, no_ai_input, opencities_meetings, parse_html, pdf_text
-from scout.scan import score
+from scout.scan import Plan, Tally, scan, score
 
 HOME = "https://www.x.wa.gov.au/"
 
@@ -32,6 +32,12 @@ HOME = "https://www.x.wa.gov.au/"
         "https://user:pass@x.gov.au/",
         "https://x.gov.au:8443/",
         "https://x.gov.au:port/",
+        "https://x.gov.au\t.evil.example/",
+        "https://x.gov.au\x00/",
+        "https://x.gov.au%2eevil.example/",
+        "https://x.gov.au\\@evil.example/",
+        "https://\u2179.gov.au/",
+        "https://x..gov.au/",
         "",
     ],
 )
@@ -123,6 +129,36 @@ def test_robots_txt_is_obeyed():
 def test_a_broken_robots_txt_means_stay_out():
     assert not Rules(503, "").allow(HOME)
     assert Rules(404, "").allow(HOME)
+
+
+def test_an_unreadable_robots_txt_means_stay_out():
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            raise httpx.ConnectTimeout("no answer")
+        return html("hello")
+
+    assert read(HOME + "a", handler)[:2] == ("skip", "robots.txt")
+
+
+def test_passages_survive_a_site_that_stops_answering():
+    text = "RFT 9 closed 1 October 2026. No tenders were received for the contract."
+
+    async def handler(request):
+        if request.url.path == "/slow-tender":
+            await asyncio.sleep(60)
+        if request.url.path == "/":
+            return html('<a href="/past-tenders">past tenders</a><a href="/slow-tender">tender</a>')
+        return html(text) if request.url.path == "/past-tenders" else httpx.Response(404)
+
+    async def go():
+        tally, plan = Tally(), Plan(["2026"], seconds=60)
+        async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
+            council = {"name": "X", "state": "WA", "home": HOME}
+            with pytest.raises(TimeoutError):
+                await asyncio.wait_for(scan(council, client, {}, plan, tally), 4)
+        return tally
+
+    assert [p["phrase"] for p in asyncio.run(go()).found] == ["No tenders were received"]
 
 
 def test_ai_input_signal_is_obeyed():

@@ -123,7 +123,8 @@ def main():
                 verdict="no_bids",
                 match=match,
             )
-            print(status, t["number"], "|", match or "")
+            if status == "review":
+                print("CHECK", t["number"], "|", match or "")
 
 
 if __name__ == "__main__":

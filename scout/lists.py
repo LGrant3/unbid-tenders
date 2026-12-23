@@ -114,7 +114,8 @@ def record(state, tender, url, match, tally):
         match=match,
     )
     tally[f"{state} {status}"] += 1
-    print(state, status, tender["closed"], tender["buyer"], "|", tender["title"], "|", match or "")
+    if status == "review":
+        print("CHECK", state, tender["number"], tender["buyer"], "|", tender["title"][:80], "|", match or "")
 
 
 def victoria(tally):

@@ -149,7 +149,8 @@ def main():
                 verdict="no_bids" if none else "not_awarded",
                 match=match,
             )
-            print(status, t["number"], "|", t["title"][:80], "|", match or "")
+            if status == "review":
+                print("CHECK", t["number"], "|", t["title"][:80], "|", match or "")
     print(
         f"{len(gone)} cancelled tenders, {sum(no_offers(t['reason']) for t in gone.values())} with no offers"
     )

@@ -2,12 +2,18 @@
 
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 USER_AGENT = "UnbidTendersBot/0.2 (+https://github.com/rflct5/unbid-tenders)"
 FIRST_YEAR = date.today().year - 1  # tenders older than last calendar year are never collected
+
+
+def worth_judging_from(today=None):
+    """The oldest year worth spending tokens on. The site keeps a tender for a year, so late in the year anything
+    dated only last year is about to drop off."""
+    return ((today or date.today()) - timedelta(365 - 45)).year
 
 
 def load(path, default=None):
