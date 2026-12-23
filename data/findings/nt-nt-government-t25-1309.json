@@ -1,0 +1,19 @@
+{
+ "key": "6b96eeffd057a3da",
+ "verdict": "no_bids",
+ "reference": "T25-1309",
+ "title": "Katherine Region - Robinson River - Maintenance of Aerodrome for a Period of 36 Months",
+ "closed": "2026-04-27",
+ "decided": null,
+ "summary": "The Northern Territory Government's closing list for this tender says no tenders were received.",
+ "quote": "No Tenders Received",
+ "council": "NT Government, Big Rivers",
+ "state": "NT",
+ "url": "https://tendersonline.nt.gov.au/Tender/Details/26388?status=Closed",
+ "check": {
+  "now": "readvertised",
+  "evidence": "Possible match: Closed T25-1309B Katherine Region - Robinson River - Maintenance of Aerodrome for a Period of 36 ",
+  "evidence_url": "https://tendersonline.nt.gov.au/Tender/Details/26388?status=Closed"
+ },
+ "checked": "2026-12-23"
+}

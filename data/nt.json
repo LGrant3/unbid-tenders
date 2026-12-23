@@ -1,0 +1,51 @@
+{
+ "T25-1309": {
+  "number": "T25-1309",
+  "title": "Katherine Region - Robinson River - Maintenance of Aerodrome for a Period of 36 Months",
+  "closed": "2026-04-27",
+  "region": "Big Rivers",
+  "sale": false
+ },
+ "Q26-0026": {
+  "number": "Q26-0026",
+  "title": "Darwin Region - Territory Energy Link - Landowner Management Software Program for a Period of 24 Months",
+  "closed": "2026-05-05",
+  "region": "Darwin, Palmerston, Litchfield",
+  "sale": false
+ },
+ "T25-1309A": {
+  "number": "T25-1309A",
+  "title": "Katherine Region - Robinson River - Maintenance of Aerodrome for a Period of 36 Months",
+  "closed": "2026-05-28",
+  "region": "Big Rivers",
+  "sale": false
+ },
+ "Q26-0019": {
+  "number": "Q26-0019",
+  "title": "Top End - Consultancy - Engagement of an Independent Chair for the Adelaide River Water Advisory Committee for a Period of 24 Months",
+  "closed": "2026-06-10",
+  "region": "Top End",
+  "sale": false
+ },
+ "RFT0860": {
+  "number": "RFT0860",
+  "title": "Sadadeen Complex - Disposal of Temple Bar Water Pump Station",
+  "closed": "2026-09-25",
+  "region": "Central Australia",
+  "sale": true
+ },
+ "T26-1306": {
+  "number": "T26-1306",
+  "title": "Alice Springs Region - Repairs and Maintenance of Building Management Systems for a Period of 36 Months",
+  "closed": "2026-10-15",
+  "region": "Central Australia",
+  "sale": false
+ },
+ "RFT0886": {
+  "number": "RFT0886",
+  "title": "Sadadeen Complex - Disposal of Temple Bar Water Pump Station",
+  "closed": "2026-11-04",
+  "region": "Central Australia",
+  "sale": true
+ }
+}

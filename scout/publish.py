@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from .judge import DATA
 
-GONE = {"awarded", "cancelled", "readvertised", "reserved"}      # reserved: council is dealing only with named suppliers
+GONE = {"awarded", "cancelled", "readvertised", "reserved", "review"}      # reserved: dealing only with named suppliers. review: a person must look first
 
 def row(f):
     c = f.get("check") or {}

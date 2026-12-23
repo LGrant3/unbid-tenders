@@ -17,9 +17,24 @@ Australian councils advertise work that sometimes gets **no bids at all**. The r
 
 - **537 councils on the list.** 356 had their minutes or tender registers read, 73 opened but only as web pages, and 108 refused automated visitors. Refusals are respected, not worked around. Most of South Australia (61 councils) refuses, so that state is barely covered. `data/not_covered.json` names every gap.
 - About 5,600 PDFs and 9,000 web pages were read with no model calls. That came down to 299 short passages for Claude to judge.
-- **20 tenders had really drawn no bids.** Eight have since been awarded, two were re-advertised, and two are being settled with named suppliers. The other eight are listed.
+- **20 council tenders had really drawn no bids.** Eight have since been awarded, two were re-advertised, and two are being settled with named suppliers. The other eight are listed.
+- The state portals added 17 more no-bid tenders. Ten had been re-advertised or awarded, and seven are listed.
 - On the Western Australian test set, keyword search alone was right 21 times out of 51 when it said "no bids". That gap is why a model reads each passage.
 - That test set is in `evals/`: 132 passages, read and labelled by Claude in a chat session. It can only measure passages the scan found, so it says nothing about tenders the scan missed. `evals/TRAPS.md` lists the cases that fooled simpler approaches.
+
+## State government portals
+
+| Portal | Says when there were no bids? | Used |
+|---|---|---|
+| QLD: QBuild eTender | Yes. Its cancelled list prints the reason, such as "No offers received" | Yes, `scout.qbuild` |
+| NT: Quotations and Tenders Online | Yes. The closing list says "No Tenders Received" | Yes, `scout.nt` |
+| VIC, TAS | Only "Not Awarded", with no reason | No, it isn't proof |
+| ACT | Has a "Not Awarded" status, but its search returned nothing | No |
+| SA | Closed tenders need a login | No |
+| QLD: QTenders | Its robots.txt closes the data feed to automated visitors | No |
+| NSW, WA, AusTender | Unknown. They block automated visitors | No |
+
+These two records state the answer outright, so plain code reads them and no model is needed. If a newer job looks similar, the listing is held back until a person checks it.
 
 ## Two ways to run it
 

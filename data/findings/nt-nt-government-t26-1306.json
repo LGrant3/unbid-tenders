@@ -1,0 +1,19 @@
+{
+ "key": "a6862c6f902f678b",
+ "verdict": "no_bids",
+ "reference": "T26-1306",
+ "title": "Alice Springs Region - Repairs and Maintenance of Building Management Systems for a Period of 36 Months",
+ "closed": "2026-10-15",
+ "decided": null,
+ "summary": "The Northern Territory Government's closing list for this tender says no tenders were received.",
+ "quote": "No Tenders Received",
+ "council": "NT Government, Central Australia",
+ "state": "NT",
+ "url": "https://tendersonline.nt.gov.au/Tender/Details/26530?status=Closed",
+ "check": {
+  "now": "readvertised",
+  "evidence": "Possible match: Closed T26-1306A Alice Springs Region - Repairs and Maintenance of Building Management Systems fo",
+  "evidence_url": "https://tendersonline.nt.gov.au/Tender/Details/26530?status=Closed"
+ },
+ "checked": "2026-12-23"
+}

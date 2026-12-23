@@ -103,3 +103,19 @@ def test_reserved_for_named_suppliers_is_not_listed():
     from scout.publish import rows
     f = {"verdict": "no_bids", "state": "QLD", "council": "X", "title": "T", "summary": "s", "closed": "2026-08-26", "url": "https://x.qld.gov.au/a"}
     assert rows([{**f, "check": {"now": "reserved"}}]) == [] and len(rows([{**f, "check": {"now": "unknown"}}])) == 1
+
+def test_reissued_state_tenders_are_caught():
+    from scout.portals import similar
+    assert similar("SARINA STATE HIGH SCHOOL - Principal Consultant - Consultancy Lift plus other upgrades", "SARINA STATE HIGH SCHOOL - Principal Consultant - EFA Stage 2 works")
+    assert not similar("BUNDABERG COURTHOUSE - Fee Proposal - Principal Mechanical Design - HVAC further works", "INNISFAIL COURTHOUSE - Principal Consultancy - Principal Consultant")
+
+def test_qbuild_reasons():
+    from scout.qbuild import no_offers
+    for t in ("No offers received", "Cancelled due to nil offers, to be retendered.", "Tender cancelled due to receiving no offers."): assert no_offers(t), t
+    for t in ("all suppliers withdrew offers", "No conforming offers received", "Tender cancelled due to age", "submissions received lack of value for money"): assert not no_offers(t), t
+
+def test_nt_closing_list():
+    from scout.nt import closing_list, NONE
+    page = "Closing list Index T26-1306 Repairs of Systems Q26-0100 Fencing Works Details T26-1306 Repairs of Systems Tenderers No Tenders Received Q26-0100 Fencing Works Tenderers Acme Pty Ltd Back to list"
+    got = closing_list(page)
+    assert [(n, t, b.startswith(NONE)) for n, t, b in got] == [("T26-1306", "Repairs of Systems", True), ("Q26-0100", "Fencing Works", False)]

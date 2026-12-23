@@ -1,0 +1,19 @@
+{
+ "key": "1e568884966cbbef",
+ "verdict": "no_bids",
+ "reference": "Q26-0026",
+ "title": "Darwin Region - Territory Energy Link - Landowner Management Software Program for a Period of 24 Months",
+ "closed": "2026-05-05",
+ "decided": null,
+ "summary": "The Northern Territory Government's closing list for this tender says no tenders were received.",
+ "quote": "No Tenders Received",
+ "council": "NT Government, Darwin, Palmerston, Litchfield",
+ "state": "NT",
+ "url": "https://tendersonline.nt.gov.au/Tender/Details/26140?status=Archived",
+ "check": {
+  "now": "awarded",
+  "evidence": "Possible match: Awarded Q26-0026A Darwin Region - Territory Energy Link - Landowner Management Software Program fo",
+  "evidence_url": "https://tendersonline.nt.gov.au/Tender/Details/26140?status=Archived"
+ },
+ "checked": "2026-12-23"
+}
