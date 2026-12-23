@@ -21,7 +21,7 @@ PLANNING = re.compile(r"development (?:application|approval)|planning (?:scheme|
 # Policy and tender-notice boilerplate, not events.
 BOILER = re.compile(r"\b(?:if|where|when|should|unless|in the event|in cases?|may|reserves? the right|not bound|no obligation|whether)\b[^.;]{0,110}$", re.I)
 # The regulations councils paste into almost every tender report.
-LEGAL = re.compile(r"no tender was submitted that met|either no (?:tender|bid)|no (?:acceptable|compliant) (?:tenders?|submissions?) ha(?:s|ve) been received|as alternative tenders|any tenders? that were not submitted|authority to (?:decline|reject|accept)|reserves the right|accept any tender\. • reject|hard copy", re.I)
+LEGAL = re.compile(r"no late (?:tender|submission)|late tenders received|does? not accept (?:late )?(?:tender|submission)s? (?:by|via)|not accept late|all tenders that were not rejected|option \d\W{1,5}(?:that council )?(?:do )?(?:not award|declines)|no tender was submitted that met|either no (?:tender|bid)|no (?:acceptable|compliant) (?:tenders?|submissions?) ha(?:s|ve) been received|as alternative tenders|any tenders? that were not submitted|authority to (?:decline|reject|accept)|reserves the right|accept any tender\. • reject|hard copy", re.I)
 TENDER_WORD = re.compile(r"tender|offer|bid|quot", re.I)
 YEAR = re.compile(r"\b20[0-3]\d\b")
 

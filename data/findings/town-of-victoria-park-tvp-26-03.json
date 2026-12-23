@@ -1,0 +1,23 @@
+{
+ "verdict": "no_bids",
+ "reference": "TVP/26/03",
+ "title": "Gas Supply to Aqualife Centre",
+ "closed": "2026-06-05",
+ "decided": null,
+ "summary": "No submission was received. The register names Energy Matrix Group as the supplier.",
+ "quote": "No Submission received",
+ "key": "98f6ec54702e",
+ "council": "Town of Victoria Park",
+ "state": "WA",
+ "url": "https://www.victoriapark.wa.gov.au/registers/tender",
+ "judged_in": "chat",
+ "found": "2026-12-23",
+ "check": {
+  "now": "awarded",
+  "closed": "2026-06-05",
+  "evidence": "Register names Energy Matrix Group Pty Ltd, $356,740.",
+  "evidence_url": "https://www.victoriapark.wa.gov.au/registers/tender",
+  "best_url": "https://www.victoriapark.wa.gov.au/registers/tender"
+ },
+ "checked": "2026-12-23"
+}

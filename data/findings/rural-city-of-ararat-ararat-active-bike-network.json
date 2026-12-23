@@ -1,0 +1,23 @@
+{
+ "verdict": "no_bids",
+ "reference": null,
+ "title": "Ararat Active Bike Network",
+ "closed": null,
+ "decided": "2026-01-27",
+ "summary": "No tenders were received on the original call. Council planned to break the works down and quote them individually.",
+ "quote": "No tenders were received",
+ "key": "13d2c20b418f",
+ "council": "Rural City of Ararat",
+ "state": "VIC",
+ "url": "https://www.ararat.vic.gov.au/sites/default/files/2026-02/CM%20Minutes%20260127.pdf",
+ "judged_in": "chat",
+ "found": "2026-12-23",
+ "check": {
+  "now": "awarded",
+  "closed": null,
+  "evidence": "July 2026 minutes show the project 60% spent with line marking remaining.",
+  "evidence_url": "https://www.ararat.vic.gov.au/sites/default/files/2026-07/CM%20Minutes%20260728.pdf",
+  "best_url": "https://www.ararat.vic.gov.au/sites/default/files/2026-02/CM%20Minutes%20260127.pdf"
+ },
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,23 @@
+{
+ "verdict": "no_bids",
+ "reference": "T23-25",
+ "title": "Advertising Funded Bus Shelter Program",
+ "closed": null,
+ "decided": "2025-05-27",
+ "summary": "No responses were received. Council chose to negotiate with two named providers instead of tendering again.",
+ "quote": "no responses were received",
+ "key": "22844ef6daf7",
+ "council": "Canterbury-Bankstown City Council",
+ "state": "NSW",
+ "url": "https://www.cbcity.nsw.gov.au/sites/default/files/2025-05/minutes_-_ordinary_meeting_-_27_may_2025.pdf",
+ "judged_in": "chat",
+ "found": "2026-12-23",
+ "check": {
+  "now": "reserved",
+  "closed": null,
+  "evidence": "Council declined to invite fresh tenders and chose two named providers.",
+  "evidence_url": "https://www.cbcity.nsw.gov.au/sites/default/files/2025-05/minutes_-_ordinary_meeting_-_27_may_2025.pdf",
+  "best_url": "https://www.cbcity.nsw.gov.au/sites/default/files/2025-05/minutes_-_ordinary_meeting_-_27_may_2025.pdf"
+ },
+ "checked": "2026-12-23"
+}

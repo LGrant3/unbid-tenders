@@ -71,3 +71,35 @@ def test_chat_verdicts_face_the_same_checks(tmp_path, monkeypatch):
     handoff.take(v)
     assert len(list((tmp_path / "findings").glob("*.json"))) == 1
     assert [c["key"] for c in json.loads((tmp_path / "candidates.json").read_text())] == ["k2"]   # refused, so it stays in the queue
+
+def test_dynamic_minutes_lists():
+    from datetime import date; from scout.fetch import opencities_meetings
+    row = '<a data-cvid="0d199466-ea1c-4499-bb42-a16907310d09" href="#"><span>{}</span></a>'
+    y = str(date.today().year)
+    got = opencities_meetings(row.format(f"1 January {y}") , "https://www.x.vic.gov.au/minutes", [y])
+    assert "cvid=0d199466" in got[0][0] and score(got[0][0], got[0][1], [y]) == 2
+    assert not opencities_meetings(row.format("1 January 2019"), "https://www.x.vic.gov.au/minutes", [y])
+
+def test_ai_input_signal_is_obeyed():
+    from scout.fetch import no_ai_input
+    assert no_ai_input("User-agent: *\nContent-Signal: search=yes, ai-input=no, ai-train=no\nAllow: /")
+    assert not no_ai_input("# ai-input: inputting content into one or more AI models\nUser-agent: *\nAllow: /")
+    assert not no_ai_input("User-agent: *\nContent-Signal: search=yes,ai-train=no\nAllow: /")
+
+def test_infocouncil_frame_is_followed():
+    from scout.fetch import parse_html
+    links = parse_html('<iframe src="https://yass.infocouncil.biz/"></iframe><iframe src="https://www.youtube.com/x"></iframe>')[1]
+    assert [h for h, _ in links] == ["https://yass.infocouncil.biz/"]
+
+def test_repeat_false_alarms_are_filtered():
+    from scout.detect import find
+    for t in ("The tender closed on 5 August 2026. Eight (8) submissions were received and no late tenders were received. The tender evaluation panel met.",
+              "Request for tender 12-2026. Council does not accept submissions via email. Tenders are lodged on Tenderlink.",
+              "Tender opening report for RFT 115-25. Tenders closed 2026. Late Tenders Received: Nil. The opening of the tender was witnessed."):
+        assert find(t) == [], t
+    assert find("RFT CON00819 Disposal of Biosolids. Open request for tender closed on 28 October 2026 at 10am with no responses received.")
+
+def test_reserved_for_named_suppliers_is_not_listed():
+    from scout.publish import rows
+    f = {"verdict": "no_bids", "state": "QLD", "council": "X", "title": "T", "summary": "s", "closed": "2026-08-26", "url": "https://x.qld.gov.au/a"}
+    assert rows([{**f, "check": {"now": "reserved"}}]) == [] and len(rows([{**f, "check": {"now": "unknown"}}])) == 1

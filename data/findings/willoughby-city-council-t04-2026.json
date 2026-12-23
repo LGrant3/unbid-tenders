@@ -1,0 +1,23 @@
+{
+ "verdict": "no_bids",
+ "reference": "T04-2026",
+ "title": "Leisure centre lease for allied health services",
+ "closed": "2026-08-18",
+ "decided": null,
+ "summary": "Council invited tenders to lease space in the Willoughby Leisure Centre for allied health services. No submissions were received.",
+ "quote": "No submissions were received",
+ "key": "bf2ff5add7d1",
+ "council": "Willoughby City Council",
+ "state": "NSW",
+ "url": "https://www.willoughby.nsw.gov.au/Council/Working-with-us/Tenders-and-contracts/List-of-submissions-received",
+ "judged_in": "chat",
+ "found": "2026-12-23",
+ "check": {
+  "now": "unknown",
+  "closed": "2026-08-18",
+  "evidence": "Submissions list shows none received. No later lease decision found in the pages read.",
+  "evidence_url": "https://www.willoughby.nsw.gov.au/Council/Working-with-us/Tenders-and-contracts/List-of-submissions-received",
+  "best_url": "https://www.willoughby.nsw.gov.au/Council/Working-with-us/Tenders-and-contracts/List-of-submissions-received"
+ },
+ "checked": "2026-12-23"
+}

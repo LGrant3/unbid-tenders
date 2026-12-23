@@ -13,16 +13,17 @@ Australian councils advertise work that sometimes gets **no bids at all**. The r
 | 5. Approve | A person approves each finding, with its quote and source, before it goes live | No |
 | 6. Publish | The site rebuilds from approved files | No |
 
-## Results so far (23 December 2026, Western Australia)
+## Results so far (23 December 2026, all states)
 
-- 90 councils tried, 88 finished: 2,298 pages and 1,243 PDFs read, with no model calls.
-- That came down to 132 short passages. Ten separate tenders had really drawn no bids. Six were already awarded or re-advertised, and four are listed.
-- Keyword search alone was right 21 times out of 51 when it said "no bids". That gap is why a model reads each passage.
-- The passages are kept as a labelled test set in `evals/`. They were read and labelled by Claude in a chat session, with a person approving what goes live. `evals/TRAPS.md` lists the cases that fooled simpler approaches.
+- **537 councils on the list.** 356 had their minutes or tender registers read, 73 opened but only as web pages, and 108 refused automated visitors. Refusals are respected, not worked around. Most of South Australia (61 councils) refuses, so that state is barely covered. `data/not_covered.json` names every gap.
+- About 5,600 PDFs and 9,000 web pages were read with no model calls. That came down to 299 short passages for Claude to judge.
+- **20 tenders had really drawn no bids.** Eight have since been awarded, two were re-advertised, and two are being settled with named suppliers. The other eight are listed.
+- On the Western Australian test set, keyword search alone was right 21 times out of 51 when it said "no bids". That gap is why a model reads each passage.
+- That test set is in `evals/`: 132 passages, read and labelled by Claude in a chat session. It can only measure passages the scan found, so it says nothing about tenders the scan missed. `evals/TRAPS.md` lists the cases that fooled simpler approaches.
 
 ## Two ways to run it
 
-**Weekly, by hand (how it runs now).** `scout.scan --state WA`, then `scout.handoff show`. Claude judges in a chat session, `scout.handoff take` runs the same code checks on the answers, and the result is pushed here.
+**Weekly, by hand (how it runs now).** `scout.scan` (or `--state WA`), then `scout.handoff show`. Claude judges in a chat session, `scout.handoff take` runs the same code checks on the answers, and the result is pushed here.
 
 **Unattended.** The same pipeline through the Claude API and GitHub Actions. It is built but switched off: add `ANTHROPIC_API_KEY` and uncomment the schedule in `.github/workflows/scout.yml`.
 
@@ -33,7 +34,7 @@ Australian councils advertise work that sometimes gets **no bids at all**. The r
 - "Now awarded" or "re-advertised" needs proof too. Without it the agent must answer "unknown".
 - The agent has one read-only tool, locked to the council's own website, and at most 7 turns.
 - Spend stops at US$0.50 a stage per run (`MAX_USD_PER_RUN`). Unread passages wait for the next run.
-- The scanner obeys robots.txt, identifies itself, and makes one request at a time per council.
+- The scanner obeys robots.txt, crawl delays and "no AI input" signals, identifies itself, and makes one request at a time per council.
 
 ## Run it with the API
 

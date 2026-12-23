@@ -1,0 +1,23 @@
+{
+ "verdict": "no_bids",
+ "reference": null,
+ "title": "Mount Isa Civic Centre fire system upgrade",
+ "closed": null,
+ "decided": "2026-03-25",
+ "summary": "An early 2025 tender received no submissions. Council issued a new, construction-only tender in May 2025.",
+ "quote": "no submissions were received",
+ "key": "b7f8dca54485",
+ "council": "Mount Isa City Council",
+ "state": "QLD",
+ "url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/council/documents/agendas-and-minutes/25.03.2026-public-agenda-om.pdf",
+ "judged_in": "chat",
+ "found": "2026-12-23",
+ "check": {
+  "now": "readvertised",
+  "closed": null,
+  "evidence": "A construction-only tender was issued in May 2025.",
+  "evidence_url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/council/documents/agendas-and-minutes/25.03.2026-public-agenda-om.pdf",
+  "best_url": "https://www.mountisa.qld.gov.au/files/assets/public/v/1/council/documents/agendas-and-minutes/25.03.2026-public-agenda-om.pdf"
+ },
+ "checked": "2026-12-23"
+}

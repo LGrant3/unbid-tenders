@@ -1,0 +1,1088 @@
+[
+ {
+  "name": "Balranald Shire Council",
+  "state": "NSW",
+  "site": "balranald.nsw.gov.au",
+  "reason": "403/103"
+ },
+ {
+  "name": "Blue Mountains City Council",
+  "state": "NSW",
+  "site": "bmcc.nsw.gov.au",
+  "reason": "403/863"
+ },
+ {
+  "name": "Hawkesbury City Council",
+  "state": "NSW",
+  "site": "hawkesbury.nsw.gov.au",
+  "reason": "403/5383"
+ },
+ {
+  "name": "Liverpool City Council",
+  "state": "NSW",
+  "site": "liverpool.nsw.gov.au",
+  "reason": "403/5377"
+ },
+ {
+  "name": "Maitland City Council",
+  "state": "NSW",
+  "site": "maitland.nsw.gov.au",
+  "reason": "ReadTimeout"
+ },
+ {
+  "name": "Newcastle City Council",
+  "state": "NSW",
+  "site": "newcastle.nsw.gov.au",
+  "reason": "403/919"
+ },
+ {
+  "name": "Orange City Council",
+  "state": "NSW",
+  "site": "orange.nsw.gov.au",
+  "reason": "403/5372"
+ },
+ {
+  "name": "Randwick City Council",
+  "state": "NSW",
+  "site": "randwick.nsw.gov.au",
+  "reason": "403/5375"
+ },
+ {
+  "name": "Sydney City Council",
+  "state": "NSW",
+  "site": "cityofsydney.nsw.gov.au",
+  "reason": "403/5385"
+ },
+ {
+  "name": "Wagga Wagga City Council",
+  "state": "NSW",
+  "site": "wagga.nsw.gov.au",
+  "reason": "403/5364"
+ },
+ {
+  "name": "Wollongong City Council",
+  "state": "NSW",
+  "site": "wollongong.nsw.gov.au",
+  "reason": "403/5385"
+ },
+ {
+  "name": "Dubbo Regional Council",
+  "state": "NSW",
+  "site": "dubbo.nsw.gov.au",
+  "reason": "403/5368"
+ },
+ {
+  "name": "Eurobodalla Shire Council",
+  "state": "NSW",
+  "site": "esc.nsw.gov.au",
+  "reason": "403/5352"
+ },
+ {
+  "name": "Inverell Shire Council",
+  "state": "NSW",
+  "site": "inverell.nsw.gov.au",
+  "reason": "403/5364"
+ },
+ {
+  "name": "Port Stephens Council",
+  "state": "NSW",
+  "site": "portstephens.nsw.gov.au",
+  "reason": "403/5387"
+ },
+ {
+  "name": "Sutherland Shire Council",
+  "state": "NSW",
+  "site": "sutherlandshire.nsw.gov.au",
+  "reason": "403/5398"
+ },
+ {
+  "name": "Doomadgee Aboriginal Shire Council",
+  "state": "QLD",
+  "site": "doomadgee.qld.gov.au",
+  "reason": "403/2477"
+ },
+ {
+  "name": "Barcaldine Regional Council",
+  "state": "QLD",
+  "site": "barcaldine.qld.gov.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "Cairns Regional Council",
+  "state": "QLD",
+  "site": "cairns.qld.gov.au",
+  "reason": "403/5372"
+ },
+ {
+  "name": "Townsville City Council",
+  "state": "QLD",
+  "site": "townsville.qld.gov.au",
+  "reason": "403/5381"
+ },
+ {
+  "name": "Lockyer Valley Regional Council",
+  "state": "QLD",
+  "site": "lockyervalley.qld.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "North Burnett Regional Council",
+  "state": "QLD",
+  "site": "northburnett.qld.gov.au",
+  "reason": "403/5395"
+ },
+ {
+  "name": "Mareeba Shire Council",
+  "state": "QLD",
+  "site": "msc.qld.gov.au",
+  "reason": "403/1320"
+ },
+ {
+  "name": "Richmond Shire Council",
+  "state": "QLD",
+  "site": "richmond.qld.gov.au",
+  "reason": "403/919"
+ },
+ {
+  "name": "Adelaide Hills Council",
+  "state": "SA",
+  "site": "ahc.sa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Adelaide Plains Council",
+  "state": "SA",
+  "site": "apc.sa.gov.au",
+  "reason": "403/5351"
+ },
+ {
+  "name": "Alexandrina Council",
+  "state": "SA",
+  "site": "alexandrina.sa.gov.au",
+  "reason": "403/5381"
+ },
+ {
+  "name": "Barossa Council",
+  "state": "SA",
+  "site": "barossa.sa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Barunga West Council",
+  "state": "SA",
+  "site": "barungawest.sa.gov.au",
+  "reason": "403/5386"
+ },
+ {
+  "name": "Berri and Barmera Council",
+  "state": "SA",
+  "site": "berribarmera.sa.gov.au",
+  "reason": "403/5388"
+ },
+ {
+  "name": "Campbelltown Council",
+  "state": "SA",
+  "site": "campbelltown.sa.gov.au",
+  "reason": "403/5385"
+ },
+ {
+  "name": "Charles Sturt Council",
+  "state": "SA",
+  "site": "charlessturt.sa.gov.au",
+  "reason": "403/5381"
+ },
+ {
+  "name": "Clare and Gilbert Valleys Council",
+  "state": "SA",
+  "site": "claregilbertvalleys.sa.gov.au",
+  "reason": "403/5408"
+ },
+ {
+  "name": "Coober Pedy Council",
+  "state": "SA",
+  "site": "cooberpedy.sa.gov.au",
+  "reason": "403/5377"
+ },
+ {
+  "name": "Copper Coast Council",
+  "state": "SA",
+  "site": "coppercoast.sa.gov.au",
+  "reason": "403/5381"
+ },
+ {
+  "name": "District Council of Ceduna",
+  "state": "SA",
+  "site": "ceduna.sa.gov.au",
+  "reason": "403/5362"
+ },
+ {
+  "name": "District Council of Cleve",
+  "state": "SA",
+  "site": "cleve.sa.gov.au",
+  "reason": "403/5365"
+ },
+ {
+  "name": "District Council of Franklin Harbour",
+  "state": "SA",
+  "site": "franklinharbour.sa.gov.au",
+  "reason": "403/5399"
+ },
+ {
+  "name": "District Council of Karoonda East Murray",
+  "state": "SA",
+  "site": "dckem.sa.gov.au",
+  "reason": "403/5359"
+ },
+ {
+  "name": "District Council of Kimba",
+  "state": "SA",
+  "site": "kimba.sa.gov.au",
+  "reason": "403/5367"
+ },
+ {
+  "name": "District Council of Lower Eyre Peninsula",
+  "state": "SA",
+  "site": "lowereyrepeninsula.sa.gov.au",
+  "reason": "403/5410"
+ },
+ {
+  "name": "District Council of Mount Remarkable",
+  "state": "SA",
+  "site": "mtr.sa.gov.au",
+  "reason": "403/5359"
+ },
+ {
+  "name": "District Council of Orroroo Carrieton",
+  "state": "SA",
+  "site": "orroroo.sa.gov.au",
+  "reason": "403/5365"
+ },
+ {
+  "name": "District Council of Streaky Bay",
+  "state": "SA",
+  "site": "streakybay.sa.gov.au",
+  "reason": "403/5377"
+ },
+ {
+  "name": "District Council of Tumby Bay",
+  "state": "SA",
+  "site": "tumbybay.sa.gov.au",
+  "reason": "403/5368"
+ },
+ {
+  "name": "Elliston Council",
+  "state": "SA",
+  "site": "elliston.sa.gov.au",
+  "reason": "403/5366"
+ },
+ {
+  "name": "Flinders Ranges Council",
+  "state": "SA",
+  "site": "flindersrangescouncil.sa.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Gawler Council",
+  "state": "SA",
+  "site": "gawler.sa.gov.au",
+  "reason": "403/5361"
+ },
+ {
+  "name": "Goyder Council",
+  "state": "SA",
+  "site": "goyder.sa.gov.au",
+  "reason": "403/5362"
+ },
+ {
+  "name": "Grant Council",
+  "state": "SA",
+  "site": "dcgrant.sa.gov.au",
+  "reason": "403/5369"
+ },
+ {
+  "name": "Holdfast Bay Council",
+  "state": "SA",
+  "site": "holdfast.sa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Kangaroo Island Council",
+  "state": "SA",
+  "site": "kangarooisland.sa.gov.au",
+  "reason": "403/5396"
+ },
+ {
+  "name": "Kingston District Council",
+  "state": "SA",
+  "site": "kingstondc.sa.gov.au",
+  "reason": "403/5376"
+ },
+ {
+  "name": "Light Regional Council",
+  "state": "SA",
+  "site": "light.sa.gov.au",
+  "reason": "403/5359"
+ },
+ {
+  "name": "Loxton Waikerie Council",
+  "state": "SA",
+  "site": "loxtonwaikerie.sa.gov.au",
+  "reason": "403/5396"
+ },
+ {
+  "name": "Marion Council",
+  "state": "SA",
+  "site": "marion.sa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Mid Murray Council",
+  "state": "SA",
+  "site": "mid-murray.sa.gov.au",
+  "reason": "403/5378"
+ },
+ {
+  "name": "Mitcham Council",
+  "state": "SA",
+  "site": "mitchamcouncil.sa.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Mount Barker District Council",
+  "state": "SA",
+  "site": "mountbarker.sa.gov.au",
+  "reason": "403/5386"
+ },
+ {
+  "name": "Mount Gambier Council",
+  "state": "SA",
+  "site": "mountgambier.sa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Murray Bridge Council",
+  "state": "SA",
+  "site": "murraybridge.sa.gov.au",
+  "reason": "404/315"
+ },
+ {
+  "name": "Naracoorte Lucindale Council",
+  "state": "SA",
+  "site": "naracoortelucindale.sa.gov.au",
+  "reason": "403/5404"
+ },
+ {
+  "name": "Northern Areas Council",
+  "state": "SA",
+  "site": "nacouncil.sa.gov.au",
+  "reason": "403/5365"
+ },
+ {
+  "name": "Peterborough District Council",
+  "state": "SA",
+  "site": "peterborough.sa.gov.au",
+  "reason": "403/5389"
+ },
+ {
+  "name": "Playford Council",
+  "state": "SA",
+  "site": "playford.sa.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Port Adelaide Enfield Council",
+  "state": "SA",
+  "site": "cityofpae.sa.gov.au",
+  "reason": "403/5375"
+ },
+ {
+  "name": "Port Augusta Council",
+  "state": "SA",
+  "site": "portaugusta.sa.gov.au",
+  "reason": "403/5378"
+ },
+ {
+  "name": "Port Lincoln Council",
+  "state": "SA",
+  "site": "portlincoln.sa.gov.au",
+  "reason": "403/5380"
+ },
+ {
+  "name": "Port Pirie Council",
+  "state": "SA",
+  "site": "pirie.sa.gov.au",
+  "reason": "403/5368"
+ },
+ {
+  "name": "Prospect Council",
+  "state": "SA",
+  "site": "prospect.sa.gov.au",
+  "reason": "403/5363"
+ },
+ {
+  "name": "Renmark Paringa Council",
+  "state": "SA",
+  "site": "renmarkparinga.sa.gov.au",
+  "reason": "403/5390"
+ },
+ {
+  "name": "Robe Council",
+  "state": "SA",
+  "site": "robe.sa.gov.au",
+  "reason": "403/5354"
+ },
+ {
+  "name": "Roxby Downs Council",
+  "state": "SA",
+  "site": "roxbydowns.sa.gov.au",
+  "reason": "403/5378"
+ },
+ {
+  "name": "Salisbury Council",
+  "state": "SA",
+  "site": "salisbury.sa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Southern Mallee Council",
+  "state": "SA",
+  "site": "southernmallee.sa.gov.au",
+  "reason": "403/5397"
+ },
+ {
+  "name": "Tatiara Council",
+  "state": "SA",
+  "site": "tatiara.sa.gov.au",
+  "reason": "403/5367"
+ },
+ {
+  "name": "Tea Tree Gully Council",
+  "state": "SA",
+  "site": "teatreegully.sa.gov.au",
+  "reason": "403/5390"
+ },
+ {
+  "name": "The Coorong Council",
+  "state": "SA",
+  "site": "coorong.sa.gov.au",
+  "reason": "403/5362"
+ },
+ {
+  "name": "Victor Harbor Council",
+  "state": "SA",
+  "site": "victor.sa.gov.au",
+  "reason": "403/5363"
+ },
+ {
+  "name": "Wakefield Council",
+  "state": "SA",
+  "site": "wrc.sa.gov.au",
+  "reason": "403/5353"
+ },
+ {
+  "name": "Walkerville Council",
+  "state": "SA",
+  "site": "walkerville.sa.gov.au",
+  "reason": "403/5379"
+ },
+ {
+  "name": "Wattle Range Council",
+  "state": "SA",
+  "site": "wattlerange.sa.gov.au",
+  "reason": "403/5378"
+ },
+ {
+  "name": "Whyalla Council",
+  "state": "SA",
+  "site": "whyalla.sa.gov.au",
+  "reason": "403/5372"
+ },
+ {
+  "name": "Wudinna District Council",
+  "state": "SA",
+  "site": "wudinna.sa.gov.au",
+  "reason": "403/5364"
+ },
+ {
+  "name": "Yankalilla Council",
+  "state": "SA",
+  "site": "yankalilla.sa.gov.au",
+  "reason": "403/5378"
+ },
+ {
+  "name": "Circular Head Council",
+  "state": "TAS",
+  "site": "circularhead.tas.gov.au",
+  "reason": "403/5392"
+ },
+ {
+  "name": "Derwent Valley Council",
+  "state": "TAS",
+  "site": "derwentvalley.tas.gov.au",
+  "reason": "403/5392"
+ },
+ {
+  "name": "Flinders Council",
+  "state": "TAS",
+  "site": "flinders.tas.gov.au",
+  "reason": "403/5372"
+ },
+ {
+  "name": "Kentish Council",
+  "state": "TAS",
+  "site": "kentish.tas.gov.au",
+  "reason": "403/5369"
+ },
+ {
+  "name": "Latrobe Council",
+  "state": "TAS",
+  "site": "latrobe.tas.gov.au",
+  "reason": "403/5374"
+ },
+ {
+  "name": "City of Bayside",
+  "state": "VIC",
+  "site": "bayside.vic.gov.au",
+  "reason": "ReadError"
+ },
+ {
+  "name": "City of Greater Geelong",
+  "state": "VIC",
+  "site": "geelongcity.vic.gov.au",
+  "reason": "403/5445"
+ },
+ {
+  "name": "City of Latrobe",
+  "state": "VIC",
+  "site": "latrobe.vic.gov.au",
+  "reason": "ReadTimeout"
+ },
+ {
+  "name": "City of Manningham",
+  "state": "VIC",
+  "site": "manningham.vic.gov.au",
+  "reason": "403/919"
+ },
+ {
+  "name": "City of Maribyrnong",
+  "state": "VIC",
+  "site": "maribyrnong.vic.gov.au",
+  "reason": "ProxyError"
+ },
+ {
+  "name": "City of Melbourne",
+  "state": "VIC",
+  "site": "melbourne.vic.gov.au",
+  "reason": "403/919"
+ },
+ {
+  "name": "City of Moonee Valley",
+  "state": "VIC",
+  "site": "mvcc.vic.gov.au",
+  "reason": "200/212"
+ },
+ {
+  "name": "City of Port Phillip",
+  "state": "VIC",
+  "site": "portphillip.vic.gov.au",
+  "reason": "429/21237"
+ },
+ {
+  "name": "City of Warrnambool",
+  "state": "VIC",
+  "site": "warrnambool.vic.gov.au",
+  "reason": "403/5375"
+ },
+ {
+  "name": "City of Yarra",
+  "state": "VIC",
+  "site": "yarracity.vic.gov.au",
+  "reason": "403/4556"
+ },
+ {
+  "name": "Rural City of Benalla",
+  "state": "VIC",
+  "site": "benalla.vic.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Cardinia Shire Council",
+  "state": "VIC",
+  "site": "cardinia.vic.gov.au",
+  "reason": "403/5395"
+ },
+ {
+  "name": "Mitchell Shire Council",
+  "state": "VIC",
+  "site": "mitchellshire.vic.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Towong Shire Council",
+  "state": "VIC",
+  "site": "towong.vic.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Shire of Halls Creek",
+  "state": "WA",
+  "site": "hallscreek.wa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Shire of Manjimup",
+  "state": "WA",
+  "site": "manjimup.wa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Shire of Narrogin",
+  "state": "WA",
+  "site": "narroginshire.wa.gov.au",
+  "reason": "ConnectError"
+ },
+ {
+  "name": "Shire of Sandstone",
+  "state": "WA",
+  "site": "sandstone.wa.gov.au",
+  "reason": "202/0"
+ },
+ {
+  "name": "Shire of Carnamah",
+  "state": "WA",
+  "site": "carnamah.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Coorow",
+  "state": "WA",
+  "site": "coorow.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Corrigin",
+  "state": "WA",
+  "site": "corrigin.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Dumbleyung",
+  "state": "WA",
+  "site": "dumbleyung.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Mount Magnet",
+  "state": "WA",
+  "site": "mtmagnet.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Mount Marshall",
+  "state": "WA",
+  "site": "mtmarshall.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Toodyay",
+  "state": "WA",
+  "site": "toodyay.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Shire of Woodanilling",
+  "state": "WA",
+  "site": "woodanilling.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Karratha",
+  "state": "WA",
+  "site": "karratha.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Bunbury",
+  "state": "WA",
+  "site": "bunbury.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Town of Mosman Park",
+  "state": "WA",
+  "site": "mosmanpark.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Armadale",
+  "state": "WA",
+  "site": "my.armadale.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Canning",
+  "state": "WA",
+  "site": "canning.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Fremantle",
+  "state": "WA",
+  "site": "fremantle.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "West Daly Regional Council",
+  "state": "NT",
+  "site": "westdaly.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Municipality of North Sydney",
+  "state": "NSW",
+  "site": "northsydney.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Walgett Shire Council",
+  "state": "NSW",
+  "site": "walgett.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Swan",
+  "state": "WA",
+  "site": "swan.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Joondalup",
+  "state": "WA",
+  "site": "joondalup.wa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Blacktown City Council",
+  "state": "NSW",
+  "site": "blacktown.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Norwood, Payneham and St Peters Council",
+  "state": "SA",
+  "site": "npsp.sa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Coffs Harbour City Council",
+  "state": "NSW",
+  "site": "coffsharbour.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Gwydir Shire Council",
+  "state": "NSW",
+  "site": "gwydir.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Wodonga",
+  "state": "VIC",
+  "site": "wodonga.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "South Gippsland Shire Council",
+  "state": "VIC",
+  "site": "southgippsland.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "West Torrens Council",
+  "state": "SA",
+  "site": "westtorrens.sa.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "East Gippsland Shire Council",
+  "state": "VIC",
+  "site": "eastgippsland.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Boroondara",
+  "state": "VIC",
+  "site": "boroondara.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Northern Grampians Shire Council",
+  "state": "VIC",
+  "site": "ngshire.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Golden Plains Shire Council",
+  "state": "VIC",
+  "site": "goldenplains.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Wyndham",
+  "state": "VIC",
+  "site": "wyndham.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Corangamite Shire Council",
+  "state": "VIC",
+  "site": "corangamite.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Brisbane City Council",
+  "state": "QLD",
+  "site": "brisbane.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Indigo Shire Council",
+  "state": "VIC",
+  "site": "indigoshire.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Bundaberg Regional Council",
+  "state": "QLD",
+  "site": "bundaberg.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Moreton Bay City Council",
+  "state": "QLD",
+  "site": "moretonbay.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Cook Shire Council",
+  "state": "QLD",
+  "site": "cook.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Tablelands Regional Council",
+  "state": "QLD",
+  "site": "trc.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Gold Coast City Council",
+  "state": "QLD",
+  "site": "goldcoast.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Toowoomba Regional Council",
+  "state": "QLD",
+  "site": "tr.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Charters Towers Regional Council",
+  "state": "QLD",
+  "site": "charterstowers.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Northern Beaches",
+  "state": "NSW",
+  "site": "northernbeaches.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Parramatta City Council",
+  "state": "NSW",
+  "site": "cityofparramatta.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Logan City",
+  "state": "QLD",
+  "site": "logan.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Cherbourg Aboriginal Shire Council",
+  "state": "QLD",
+  "site": "cherbourg.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Forbes Shire Council",
+  "state": "NSW",
+  "site": "forbes.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Bellingen Shire Council",
+  "state": "NSW",
+  "site": "bellingen.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Kyogle Council",
+  "state": "NSW",
+  "site": "kyogle.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Carrathool Shire Council",
+  "state": "NSW",
+  "site": "carrathool.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Upper Hunter Shire Council",
+  "state": "NSW",
+  "site": "upperhunter.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Casey",
+  "state": "VIC",
+  "site": "casey.vic.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Albury City Council",
+  "state": "NSW",
+  "site": "alburycity.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Oberon Shire Council",
+  "state": "NSW",
+  "site": "oberon.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Wollondilly Shire Council",
+  "state": "NSW",
+  "site": "wollondilly.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Municipality of Woollahra",
+  "state": "NSW",
+  "site": "woollahra.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Barkly Regional Council",
+  "state": "NT",
+  "site": "barkly.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Huon Valley Council",
+  "state": "TAS",
+  "site": "huonvalley.tas.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Municipality of Hunter's Hill",
+  "state": "NSW",
+  "site": "huntershill.nsw.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Napranum Aboriginal Shire Council",
+  "state": "QLD",
+  "site": "napranum.qld.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Belyuen Shire Council",
+  "state": "NT",
+  "site": "belyuen.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Glenorchy",
+  "state": "TAS",
+  "site": "gcc.tas.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Darwin Waterfront Precinct Council",
+  "state": "NT",
+  "site": "waterfront.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "King Island Council",
+  "state": "TAS",
+  "site": "kingisland.tas.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "East Arnhem Regional Council",
+  "state": "NT",
+  "site": "eastarnhem.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Coomalie Shire Council",
+  "state": "NT",
+  "site": "coomalie.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Groote Archipelago Regional Council",
+  "state": "NT",
+  "site": "groote.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Central Desert Regional Council",
+  "state": "NT",
+  "site": "centraldesert.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Wagait Shire Council",
+  "state": "NT",
+  "site": "wagait.nt.gov.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Lithgow City Council",
+  "state": "NSW",
+  "site": "council.lithgow.com",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Lake Macquarie City Council",
+  "state": "NSW",
+  "site": "lakemac.com.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Adelaide",
+  "state": "SA",
+  "site": "cityofadelaide.com.au",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "City of Onkaparinga",
+  "state": "SA",
+  "site": "onkaparingacity.com",
+  "reason": "no minutes files could be opened"
+ },
+ {
+  "name": "Greater Shepparton City Council",
+  "state": "VIC",
+  "site": "greatershepparton.com.au",
+  "reason": "no minutes files could be opened"
+ }
+]

@@ -70,7 +70,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 let all = [];
 function draw() {
   const words = $('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean);
-  const hit = all.filter((t) => { const k = `${t.state} ${NAMES[t.state] || ''} ${t.council}`.toLowerCase().split(/[\s-]+/); return words.every((w) => k.some((x) => x.startsWith(w))); });
+  const hit = all.filter((t) => { const k = `${t.state} ${NAMES[t.state] || ''} ${t.council}`.toLowerCase().split(/[\s-]+/); return words.every((w) => NAMES[w.toUpperCase()] ? t.state.toLowerCase() === w : k.some((x) => x.startsWith(w))); });   // "wa" is Western Australia, not New South Wales
   $('list').replaceChildren(...hit.map((t, i) => {
     const r = el('button', 'row'); r.type = 'button'; r.style.animationDelay = Math.min(i, 10) * 60 + 'ms';
     const st = el('span', '', t.state); st.style.cssText = 'flex:none;width:52px;font-weight:600';
