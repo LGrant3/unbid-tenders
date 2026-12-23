@@ -44,7 +44,7 @@ Most publish no outcome at all. Sydney Water runs tenders through Ariba, Hunter 
 
 ## The two lists
 
-**No bids** needs the buyer's own record to say nobody bid. **Not awarded** is wider: it holds every no-bid tender, plus tenders where bids came in but none was accepted. Tenders that drew bids leave that list after 12 months. If the buyer is negotiating directly with a supplier, the listing says so. Later council documents were searched for awards and re-tenders, and anything found to be filled, dropped or re-advertised is removed.
+**No bids** needs the buyer's own record to say nobody bid. **Not awarded** is wider: it holds every no-bid tender, plus tenders where bids came in but none was accepted. Both lists cover the past 12 months. If the buyer is negotiating directly with a supplier, the listing says so. Later council documents were searched for awards and re-tenders, and anything found to be filled, dropped or re-advertised is removed.
 
 ## Two ways to run it
 

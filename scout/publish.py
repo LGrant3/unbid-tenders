@@ -6,7 +6,7 @@ from .judge import DATA
 
 GONE = {"awarded", "cancelled", "readvertised", "review"}      # review: a person must look first
 # "reserved" means the buyer is dealing only with named suppliers. It was not awarded, but it isn't open to others, so it leaves the no-bids list.
-MONTHS_KEPT = 365      # days. A declined tender goes stale, so older ones drop off by themselves. No-bid tenders stay until they are known to be filled.
+DAYS_KEPT = 365      # The site says "past 12 months", so older tenders drop off both lists by themselves.
 
 def row(f):
     c = f.get("check") or {}
@@ -19,12 +19,12 @@ def row(f):
 
 def rows(findings, today=None):
     """Everything not awarded. Rows with no_bids also appear in the no-bids list."""
-    best, cut = {}, ((today or date.today()) - timedelta(MONTHS_KEPT)).isoformat()
+    best, cut = {}, ((today or date.today()) - timedelta(DAYS_KEPT)).isoformat()
     for f in findings:
         if f["verdict"] not in ("no_bids", "not_awarded") or (f.get("check") or {}).get("now") in GONE: continue
         r = row(f)
         if not r["date"] or not r["url"].startswith("https://"): continue
-        if not r["no_bids"] and max(r["date"], f.get("decided") or "") < cut: continue
+        if max(r["date"], f.get("decided") or "") < cut: continue
         best.setdefault((r["council"], (r["reference"] or r["title"]).lower().replace(" ", "")), r)     # one row per tender
     return sorted(best.values(), key=lambda r: r["date"], reverse=True)
 

@@ -66,6 +66,7 @@ def test_site_hides_gone_and_duplicates():
 def test_old_declined_tenders_drop_off():
     old = {**F().model_dump(), "council": "Shire of X", "state": "WA", "url": "https://a", "verdict": "not_awarded", "closed": "2025-06-01", "decided": "2025-07-01"}
     assert rows([old], today=date(2026, 12, 23)) == [] and len(rows([old], today=date(2026, 1, 5))) == 1
+    assert rows([{**old, "verdict": "no_bids"}], today=date(2026, 12, 23)) == []
 
 def test_chat_verdicts_face_the_same_checks(tmp_path, monkeypatch):
     import json; from scout import handoff
