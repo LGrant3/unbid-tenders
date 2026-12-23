@@ -85,7 +85,8 @@ dialog::backdrop{background:rgba(2,7,40,.7)}
 <h2 id="works" style="margin:0;font-size:clamp(24px,3.6vw,32px);line-height:1.18;font-weight:700;letter-spacing:-.025em;text-wrap:balance"></h2>
 <p id="detail" style="margin:0;font-size:17px;line-height:1.5;color:#eef2ff"></p>
 <div id="facts" style="border-bottom:1px solid rgba(255,255,255,.18)"></div>
-<a id="go" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:#fff;color:#0a1f86;font-size:17px;font-weight:600;text-decoration:none">Go to official website</a>
+<a id="go" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:#fff;color:#0a1f86;font-size:17px;font-weight:600;text-decoration:none">View original source</a>
+<a id="src" rel="noopener" style="align-self:center;margin:-4px 0 -6px;padding:10px;font-weight:500"></a>
 </div></dialog>
 <dialog id="info" aria-labelledby="ah"><div style="max-height:calc(100dvh - 40px);overflow-y:auto;box-sizing:border-box;padding:clamp(24px,4vw,40px);border-radius:20px;background:rgba(17,41,150,.97);border:1px solid rgba(255,255,255,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 30px 80px rgba(4,12,70,.5);display:flex;flex-direction:column;gap:18px">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:16px"><h2 id="ah" style="margin:0;font-size:clamp(24px,3.6vw,32px);line-height:1.18;font-weight:700;letter-spacing:-.025em">About</h2><button type="button" id="ax" aria-label="Close" style="flex:none;width:44px;height:44px;margin:-8px -10px -8px 0;padding:0;border:0;border-radius:12px;background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"></path></svg></button></div>
@@ -114,8 +115,9 @@ function draw() {
   if (!hit.length) { const p = el('p', '', all.length ? 'No tenders found for that state or council.' : 'No tenders listed yet.'); p.style.cssText = 'margin:0;padding:26px 22px;border-top:1px solid rgba(255,255,255,.12)'; $('list').append(p); }
 }
 function open_(t) {
-  $('who').textContent = `${t.council}, ${t.state}`; $('works').textContent = t.title; $('detail').textContent = t.detail; $('go').href = t.url;
-  const facts = [[t.date_label, day(t.date, 'long')], ['Tender number', t.reference], ['Bids received', t.bids], ['Outcome', t.no_bids ? '' : 'Not awarded'], ['Since then', t.since], ['Last checked', day(t.checked, 'long')]];
+  $('who').textContent = `${t.council}, ${t.state}`; $('works').textContent = t.title; $('detail').textContent = t.detail; $('go').href = t.url; $('go').textContent = t.link;
+  $('src').hidden = !t.source; if (t.source) { $('src').href = t.source; $('src').textContent = 'Original source: ' + t.source_link.replace('View ', ''); }
+  const facts = [[t.date_label, day(t.date, 'long')], ['Tender number', t.reference], ['Bids received', t.bids], ['Outcome', t.no_bids ? '' : 'Not awarded'], ['Since then', t.since], ['Where to look', t.page > 1 ? 'Page ' + t.page + (t.source ? ' of the ' + t.source_link.replace(/View (council |tender )?/, '') : '') : ''], ['Last checked', day(t.checked, 'long')]];
   $('facts').replaceChildren(...facts.filter((f) => f[1]).map(([k, v]) => { const d = el('div', 'fact'), a = el('span', '', k); a.style.color = '#dbe4ff'; d.append(a, el('b', '', v)); return d; }));
   $('box').showModal();
 }

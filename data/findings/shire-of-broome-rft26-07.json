@@ -9,7 +9,7 @@
  "key": "f9baa88a651c",
  "council": "Shire of Broome",
  "state": "WA",
- "url": "https://www.broome.wa.gov.au/Council/Procurement/Tenders/Tender-Register",
+ "url": "https://www.broome.wa.gov.au/files/assets/public/v/1/tender-register-rft26-07-v5.pdf",
  "judged_in": "chat",
  "found": "2026-12-23",
  "check": {
@@ -17,5 +17,6 @@
   "evidence": "No later award or new tender found in the council documents read.",
   "evidence_url": null
  },
- "checked": "2026-12-23"
+ "checked": "2026-12-23",
+ "page": null
 }

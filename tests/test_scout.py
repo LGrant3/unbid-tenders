@@ -136,3 +136,12 @@ def test_qbuild_failed_offers():
     from scout.qbuild import failed
     assert failed("all suppliers withdrew offers") and failed("submissions received lack of value for money")
     assert not failed("Tender cancelled due to age") and not failed("Tender Withdrawn") and not failed("Change in scope")
+
+def test_links_say_what_they_open():
+    from scout.publish import kind, links
+    assert kind("https://x.nsw.gov.au/Council/agendas-and-minutes/27-october-2026-ordinary-council-meeting-business-paper_1.pdf") == "papers"
+    assert kind("https://y.infocouncil.biz/RedirectToDoc.aspx?URL=Open/2026/08/OC_19082026_MIN_1212.PDF") == "minutes"
+    assert kind("https://w.wa.gov.au/ClientData/Electronic_RFx_Register_2025.pdf") == "register"
+    assert kind("https://www.tenders.vic.gov.au/tender/view?id=1") == "tender"
+    a = links({"page": 9, "tender_url": "https://t"}, "https://c/minutes.pdf")
+    assert (a["url"], a["link"], a["source"], a["source_link"]) == ("https://t", "View tender", "https://c/minutes.pdf#page=9", "View council minutes")

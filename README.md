@@ -55,6 +55,7 @@ Most publish no outcome at all. Sydney Water runs tenders through Ariba, Hunter 
 ## Why it can be trusted
 
 - Two models must agree, and disagreement means it isn't listed.
+- Every button says what it opens: the tender, a tender register or council minutes, with the page number for long PDFs.
 - Every listing carries an exact quote. If the quote isn't in the document, code rejects it.
 - "Now awarded" or "re-advertised" needs proof too. Without it the agent must answer "unknown".
 - The agent has one read-only tool, locked to the council's own website, and at most 7 turns.

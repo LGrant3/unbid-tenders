@@ -5,17 +5,19 @@
  "closed": null,
  "decided": "2026-12-16",
  "summary": "Council declined every tender and chose to negotiate directly.",
- "quote": "refused all tender submissions",
+ "quote": "Refuse all tender submissions for RFT 2027",
  "key": "9db5b1f68ee1",
  "council": "Queanbeyan-Palerang Regional Council",
  "state": "NSW",
- "url": "https://www.qprc.nsw.gov.au/News-Media/Council-meeting-summary-16-December-2026",
+ "url": "https://www.qprc.nsw.gov.au/files/assets/public/v/1/2026-council-meeting-documents/2026-minutes/20261216-ordinary-minutes.pdf",
  "judged_in": "chat",
  "found": "2026-12-23",
  "check": {
   "now": "reserved",
   "evidence": "Council is negotiating directly.",
-  "evidence_url": "https://www.qprc.nsw.gov.au/News-Media/Council-meeting-summary-16-December-2026"
+  "evidence_url": null,
+  "best_url": null
  },
- "checked": "2026-12-23"
+ "checked": "2026-12-23",
+ "page": 10
 }

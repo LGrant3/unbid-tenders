@@ -1,6 +1,6 @@
 {
  "verdict": "not_awarded",
- "reference": null,
+ "reference": "RFT 01/2026",
  "title": "Van Dongen Park landscaping, stage one",
  "closed": "2025-12-16",
  "decided": "2026-01-27",
@@ -17,5 +17,8 @@
   "evidence": "No later award or new tender found in the council documents read.",
   "evidence_url": null
  },
- "checked": "2026-12-23"
+ "checked": "2026-12-23",
+ "page": 7,
+ "tender_url": "https://www.carnarvon.wa.gov.au/documents/329/tender-rft-012026-van-dongen-park-stage-one-landscaping-and-construction",
+ "tender_kind": "notice"
 }
