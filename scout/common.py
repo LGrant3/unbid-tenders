@@ -6,7 +6,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-USER_AGENT = "UnbidTendersBot/0.2 (+https://github.com/rflct5/unbid-tenders)"
+USER_AGENT = "UnbidTendersBot/0.2 (+https://github.com/LGrant3/unbid-tenders)"
 FIRST_YEAR = date.today().year - 1  # tenders older than last calendar year are never collected
 
 

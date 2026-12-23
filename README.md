@@ -1,8 +1,8 @@
 # Unbid Tenders
 
-[![Checks](https://github.com/rflct5/unbid-tenders/actions/workflows/checks.yml/badge.svg)](https://github.com/rflct5/unbid-tenders/actions/workflows/checks.yml)
+[![Checks](https://github.com/LGrant3/unbid-tenders/actions/workflows/checks.yml/badge.svg)](https://github.com/LGrant3/unbid-tenders/actions/workflows/checks.yml)
 
-**[Open the live site](https://rflct5.github.io/unbid-tenders/)**
+**[Open the live site](https://lgrant3.github.io/unbid-tenders/)**
 
 Australian governments regularly put work out to tender and get no bids, or get bids and award nothing. The record of that is buried in meeting minutes, tender registers and state portals. This project finds those tenders and lists them on one free, searchable page.
 
