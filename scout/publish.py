@@ -5,6 +5,7 @@ The text came from other people's websites, so every field is checked before it 
 python -m scout.publish
 """
 
+import hashlib
 import re
 import unicodedata
 from datetime import date, timedelta
@@ -139,7 +140,19 @@ def rows(findings, today=None):
     return sorted(out.values(), key=lambda r: r["date"], reverse=True)
 
 
+def stamp(page, folder=SITE):
+    """Add each file's fingerprint to its address, so a browser never pairs a new page with an old saved style."""
+
+    def fingerprint(m):
+        digest = hashlib.sha256((folder / m[1]).read_bytes()).hexdigest()[:10]
+        return f'"{m[1]}?v={digest}"'
+
+    return re.sub(r'"(style\.css|app\.js)(?:\?v=\w+)?"', fingerprint, page)
+
+
 def main():
+    page = SITE / "index.html"
+    page.write_text(stamp(page.read_text(encoding="utf-8")), encoding="utf-8")
     listed = rows(load(path) for path in sorted((DATA / "findings").glob("*.json")))
     dump(SITE / "tenders.json", listed)
     print(sum(r["no_bids"] for r in listed), "with no bids,", len(listed), "not awarded in total")

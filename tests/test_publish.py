@@ -3,7 +3,7 @@ from datetime import date
 import pytest
 
 from scout.links import find_page
-from scout.publish import Refused, kind, links, rows, text
+from scout.publish import SITE, Refused, kind, links, rows, stamp, text
 
 TODAY = date(2026, 12, 23)
 BASE = {
@@ -90,3 +90,20 @@ def test_the_right_page_is_found():
     pages = ["No tenders were received for the pool", "RFT 12-26 hub. No tenders were", "received for it"]
     assert find_page(pages, "no tenders were received", "Evacuation hub", "RFT 12-26") == 2
     assert find_page(pages, "something else entirely", "Evacuation hub", "RFT 12-26") is None
+
+
+def test_changed_files_get_new_addresses(tmp_path):
+    (tmp_path / "style.css").write_text("a")
+    (tmp_path / "app.js").write_text("a")
+    page = '<link href="style.css"><script src="app.js?v=old"></script>'
+    before = stamp(page, tmp_path)
+    assert stamp(before, tmp_path) == before
+    (tmp_path / "style.css").write_text("b")
+    after = stamp(before, tmp_path)
+    assert after != before
+    assert after.count("?v=") == 2
+
+
+def test_the_page_is_stamped():
+    page = (SITE / "index.html").read_text(encoding="utf-8")
+    assert stamp(page) == page
