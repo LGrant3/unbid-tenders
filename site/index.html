@@ -2,141 +2,86 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unbid Tenders | Find tenders in your state that were never awarded</title>
-<meta name="theme-color" content="#0a1f86">
 <meta name="description" content="Australian government and council tenders that drew no bids or were never awarded.">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#0a1f86;font-family:Geist,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.45}
-a{color:#ffffff}a:hover{color:#dfe8ff}
-:focus-visible{outline:2px solid #ffffff;outline-offset:3px}
-input::placeholder{color:#d3ddff;opacity:1}
-input[type=search]::-webkit-search-cancel-button{display:none}
-.row{transition:background .18s;animation:drop .45s ease-out}
-.row:hover{background:rgba(255,255,255,.09)}
-.row .go{transition:transform .18s}.row:hover .go{transform:translateX(3px)}
-.row:focus-visible{outline-offset:-3px}
-.sm{display:none}
-@media (max-width:640px){.lg{display:none!important}.sm{display:inline}}
-.pulse{animation:run 9s linear infinite}
-@keyframes run{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}
-@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
-@media (prefers-reduced-motion:reduce){.row,.row .go,.pulse,.depth,.thaw,.tab,.tab::before{animation:none;transition:none}}
-.depth{position:fixed;inset:-20%;pointer-events:none;background:radial-gradient(ellipse 46% 34% at 24% 32%,rgba(4,11,70,.62),transparent 72%),radial-gradient(ellipse 40% 42% at 82% 54%,rgba(5,13,78,.55),transparent 70%),radial-gradient(ellipse 52% 30% at 46% 88%,rgba(4,11,70,.6),transparent 72%);animation:drift 44s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate3d(5%,-4%,0) scale(1.06)}}
-.name{position:absolute;z-index:2;top:16px;left:20px;display:flex;align-items:center;min-height:44px;font-weight:600;letter-spacing:-.01em}
-@property --frost{syntax:'<percentage>';inherits:false;initial-value:0%}
-.tabs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:-12px}
-.tab{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:128px;padding:16px 12px;border-radius:20px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.07));box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 12px 32px rgba(2,8,48,.36);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:#fff;font:inherit;font-weight:600;line-height:1.25;text-align:center;text-wrap:balance;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .3s ease .08s,border-color .4s,transform .18s}
-.tab small{display:block;margin-top:5px;font-size:14px;font-weight:400;opacity:.86}
-.tab:active{transform:scale(.98)}
-.tab::before{content:"";position:absolute;inset:0;z-index:-1;--frost:0%;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.1 -.36'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23f)'/%3E%3C/svg%3E") 0 0/160px,radial-gradient(ellipse 75% 80% at 50% 50%,rgba(226,235,255,.7),rgba(250,252,255,.94));
- -webkit-mask-image:radial-gradient(circle at var(--x,50%) var(--y,50%),#000 calc(var(--frost) - 45%),transparent var(--frost));mask-image:radial-gradient(circle at var(--x,50%) var(--y,50%),#000 calc(var(--frost) - 45%),transparent var(--frost));transition:--frost .75s cubic-bezier(.3,.7,.2,1)}
-.tab[aria-pressed=true]{color:#0a1f7d;border-color:rgba(255,255,255,.95)}
-.tab[aria-pressed=true]::before{--frost:190%}
-.thaw{animation:thaw .5s ease-out}
-@keyframes thaw{from{opacity:.25;filter:blur(9px)}}
-.about{position:absolute;z-index:2;top:16px;right:20px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.08));box-shadow:inset 0 1px 0 rgba(255,255,255,.35);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:#fff;font:inherit;font-weight:500;cursor:pointer;transition:background .18s}
-.about:hover{background:rgba(255,255,255,.24)}
-dialog{padding:0;border:0;background:transparent;color:#fff;width:calc(100% - 40px);max-width:640px;max-height:calc(100dvh - 40px);overflow:visible}
-dialog::backdrop{background:rgba(2,7,40,.7)}
-.row{display:flex;align-items:center;gap:16px;width:100%;min-height:68px;padding:13px 22px;border:0;border-top:1px solid rgba(255,255,255,.12);background:transparent;color:#fff;font:inherit;text-align:left;cursor:pointer;animation-fill-mode:backwards}
-.muted{color:#d3ddff}.fact{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1px solid rgba(255,255,255,.18)}.fact b{font-weight:600;text-align:right}
-</style>
+<meta name="theme-color" content="#0a1f86">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-<div style="position:relative;min-height:100vh;box-sizing:border-box;overflow:hidden;background:#0a1f86;color:#fff;font-family:Geist,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.45">
-<div aria-hidden="true" class="depth"></div>
-<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 60% 420px at 50% 0, #1533b0, transparent)"></div>
-<div aria-hidden="true" style="position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px); background-size: 40px 40px; -webkit-mask-image: radial-gradient(ellipse 70% 440px at 50% 0, #000, transparent); mask-image: radial-gradient(ellipse 70% 440px at 50% 0, #000, transparent)"></div>
-<svg aria-hidden="true" width="200" height="560" viewBox="0 0 200 560" fill="none" style="position: absolute; left: min(0px, calc(50% - 640px)); top: 0">
-<g stroke="#a9c3ff" stroke-opacity=".24"><path d="M0 200h80l40 40v160l-40 40H0"></path><path d="M0 120h120l40 40v80"></path></g>
-<path class="pulse" d="M0 120h120l40 40v80" stroke="#c4ecff" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="22 678"></path>
-<circle cx="160" cy="240" r="2.5" fill="#c4ecff"></circle>
-</svg>
-<svg aria-hidden="true" width="200" height="560" viewBox="0 0 200 560" fill="none" style="position: absolute; right: min(0px, calc(50% - 640px)); top: 80px">
-<g stroke="#a9c3ff" stroke-opacity=".24"><path d="M200 200h-80l-40 40v160l40 40h80"></path><path d="M200 120H80l-40 40v80"></path></g>
-<path class="pulse" d="M200 200h-80l-40 40v160l40 40h80" stroke="#c4ecff" stroke-opacity=".8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="22 678"></path>
-<circle cx="40" cy="240" r="2.5" fill="#c4ecff"></circle>
-</svg>
+<div class="page">
+  <div class="depth" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="grid" aria-hidden="true"></div>
+  <svg class="circuit left" aria-hidden="true" width="200" height="560" viewBox="0 0 200 560" fill="none">
+    <g stroke="#a9c3ff" stroke-opacity=".24"><path d="M0 200h80l40 40v160l-40 40H0"/><path d="M0 120h120l40 40v80"/></g>
+    <path class="pulse" d="M0 120h120l40 40v80"/>
+    <circle cx="160" cy="240" r="2.5" fill="#c4ecff"/>
+  </svg>
+  <svg class="circuit right" aria-hidden="true" width="200" height="560" viewBox="0 0 200 560" fill="none">
+    <g stroke="#a9c3ff" stroke-opacity=".24"><path d="M200 200h-80l-40 40v160l40 40h80"/><path d="M200 120H80l-40 40v80"/></g>
+    <path class="pulse" d="M200 200h-80l-40 40v160l40 40h80"/>
+    <circle cx="40" cy="240" r="2.5" fill="#c4ecff"/>
+  </svg>
 
-<span class="name">Liam Grant</span>
-<button type="button" class="about" id="about">About</button>
-<main style="position: relative; max-width: 880px; margin: 0 auto; padding: clamp(84px, 8vw, 96px) 20px 64px; display: flex; flex-direction: column; gap: 28px">
-<h1 style="margin: 0 auto; max-width: 15em; font-size: clamp(32px, 4.8vw, 54px); line-height: 1.1; font-weight: 700; letter-spacing: -.035em; text-align: center; text-wrap: balance">Find tenders in your state that were never awarded</h1>
-<div class="tabs" role="group" aria-label="Choose a list">
-<button type="button" class="tab" id="unawarded" aria-pressed="true"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"></circle><path d="m8.6 13.4-1.4 7.1L12 17.8l4.8 2.7-1.4-7.1"></path><path d="m10 7 4 4M14 7l-4 4"></path></svg><span>Tenders not awarded<small>Past 12 months</small></span></button>
-<button type="button" class="tab" id="none" aria-pressed="false"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 13.5 6.2 5.9A1.4 1.4 0 0 1 7.5 5h9a1.4 1.4 0 0 1 1.3.9l2.7 7.6V18a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"></path><path d="M3.5 13.5h4.7l1.3 2.4h5l1.3-2.4h4.7"></path></svg><span>Tenders with no bids<small>Past 12 months</small></span></button>
+  <span class="name">Liam Grant</span>
+  <button type="button" class="about" id="about-open">About</button>
+
+  <main>
+    <h1>Find tenders in your state that were never awarded</h1>
+
+    <div class="tabs" role="group" aria-label="Choose a list">
+      <button type="button" class="tab" id="tab-all" aria-pressed="true">
+        <svg class="icon" aria-hidden="true" width="30" height="30" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="m8.6 13.4-1.4 7.1L12 17.8l4.8 2.7-1.4-7.1"/><path d="m10 7 4 4M14 7l-4 4"/></svg>
+        <span>Tenders not awarded<small>Past 12 months</small></span>
+      </button>
+      <button type="button" class="tab" id="tab-no-bids" aria-pressed="false">
+        <svg class="icon" aria-hidden="true" width="30" height="30" viewBox="0 0 24 24"><path d="M3.5 13.5 6.2 5.9A1.4 1.4 0 0 1 7.5 5h9a1.4 1.4 0 0 1 1.3.9l2.7 7.6V18a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"/><path d="M3.5 13.5h4.7l1.3 2.4h5l1.3-2.4h4.7"/></svg>
+        <span>Tenders with no bids<small>Past 12 months</small></span>
+      </button>
+    </div>
+
+    <div class="search">
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      <input type="search" id="search" aria-label="Search by state or council" placeholder="Search by state or council" autocomplete="off" maxlength="80">
+    </div>
+
+    <div class="table">
+      <div class="head wide" aria-hidden="true"><span class="state">State</span><span class="main">Tender</span><span class="council">Council or agency</span><span class="date">Date</span></div>
+      <div id="list" aria-live="polite"></div>
+    </div>
+    <noscript><p class="note">Please turn on JavaScript to see the list.</p></noscript>
+  </main>
 </div>
-<div style="display: flex; align-items: center; height: 60px; border-radius: 16px; background: linear-gradient(rgba(255,255,255,.2), rgba(255,255,255,.1)); border: 1px solid rgba(255,255,255,.3); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 12px 32px rgba(2,8,48,.36); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px)">
-<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" style="flex: none; margin-left: 22px"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
-<input type="search" aria-label="Search by state or council" placeholder="Search by state or council" id="q" autocomplete="off" style="flex: 1 1 0; min-width: 0; height: 100%; box-sizing: border-box; border: 0; border-radius: 16px; padding: 0 22px 0 14px; background: transparent; color: #ffffff; font: inherit; font-size: 17px; outline-offset: -4px">
-</div>
-<div style="border-radius:16px;overflow:hidden;background:rgba(4,13,72,.42);border:1px solid rgba(255,255,255,.16)">
-<div class="lg" aria-hidden="true" style="display: flex; gap: 16px; padding: 13px 22px; font-size: 14px; color: #c6d3ff"><span style="flex: none; width: 52px">State</span><span style="flex: 1 1 0">Tender</span><span style="flex: none; width: 230px">Council or agency</span><span style="flex: none; width: 122px">Date</span></div>
-<div id="list" aria-live="polite"></div>
-</div>
-</main>
-</div>
-<dialog id="box" aria-labelledby="works"><div style="max-height:calc(100dvh - 40px);overflow-y:auto;box-sizing:border-box;padding:clamp(24px,4vw,40px);border-radius:20px;background:rgba(17,41,150,.97);border:1px solid rgba(255,255,255,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 30px 80px rgba(4,12,70,.5);display:flex;flex-direction:column;gap:18px">
-<div style="display:flex;align-items:center;justify-content:space-between;gap:16px"><span id="who" style="color:#dbe4ff;font-weight:500"></span><button type="button" id="x" aria-label="Close" style="flex:none;width:44px;height:44px;margin:-8px -10px -8px 0;padding:0;border:0;border-radius:12px;background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"></path></svg></button></div>
-<h2 id="works" style="margin:0;font-size:clamp(24px,3.6vw,32px);line-height:1.18;font-weight:700;letter-spacing:-.025em;text-wrap:balance"></h2>
-<p id="detail" style="margin:0;font-size:17px;line-height:1.5;color:#eef2ff"></p>
-<div id="facts" style="border-bottom:1px solid rgba(255,255,255,.18)"></div>
-<a id="go" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:#fff;color:#0a1f86;font-size:17px;font-weight:600;text-decoration:none">View original source</a>
-<a id="src" rel="noopener" style="align-self:center;margin:-4px 0 -6px;padding:10px;font-weight:500"></a>
-</div></dialog>
-<dialog id="info" aria-labelledby="ah"><div style="max-height:calc(100dvh - 40px);overflow-y:auto;box-sizing:border-box;padding:clamp(24px,4vw,40px);border-radius:20px;background:rgba(17,41,150,.97);border:1px solid rgba(255,255,255,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 30px 80px rgba(4,12,70,.5);display:flex;flex-direction:column;gap:18px">
-<div style="display:flex;align-items:center;justify-content:space-between;gap:16px"><h2 id="ah" style="margin:0;font-size:clamp(24px,3.6vw,32px);line-height:1.18;font-weight:700;letter-spacing:-.025em">About</h2><button type="button" id="ax" aria-label="Close" style="flex:none;width:44px;height:44px;margin:-8px -10px -8px 0;padding:0;border:0;border-radius:12px;background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"></path></svg></button></div>
-<p style="margin:0;font-size:17px;line-height:1.55;color:#eef2ff">Unbid Tenders is a free list of Australian council and government tenders that drew no bids or were never awarded. Each week, an AI agent system reads public tender registers, council minutes and state portals to find them, and a person approves every update. Many agencies don’t publish their results, so the list isn’t complete. Some work may since have been filled, so check with the council or agency first.</p>
-<a href="https://github.com/rflct5/unbid-tenders" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:#fff;color:#0a1f86;font-size:17px;font-weight:600;text-decoration:none">See how it was built</a>
-</div></dialog>
-<script>
-const $ = (id) => document.getElementById(id);
-const NAMES = { WA:'western australia', NSW:'new south wales', QLD:'queensland', VIC:'victoria', SA:'south australia', TAS:'tasmania', NT:'northern territory' };
-const day = (d, m) => d ? new Date(d + 'T12:00').toLocaleDateString('en-AU', { day:'numeric', month:m, year:'numeric' }) : '';
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };   // textContent only: data can never become HTML
-let all = [], none = location.hash === '#no-bids';
-function draw() {
-  const words = $('q').value.toLowerCase().split(/[\s,]+/).filter(Boolean);
-  const hit = all.filter((t) => !none || t.no_bids).filter((t) => { const k = `${t.state} ${NAMES[t.state] || ''} ${t.council}`.toLowerCase().split(/[\s-]+/); return words.every((w) => NAMES[w.toUpperCase()] ? t.state.toLowerCase() === w : k.some((x) => x.startsWith(w))); });   // "wa" is Western Australia, not New South Wales
-  $('list').replaceChildren(...hit.map((t, i) => {
-    const r = el('button', 'row'); r.type = 'button'; r.style.animationDelay = Math.min(i, 10) * 60 + 'ms';
-    const st = el('span', '', t.state); st.style.cssText = 'flex:none;width:52px;font-weight:600';
-    const mid = el('span'); mid.style.cssText = 'flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:2px';
-    const ti = el('span', '', t.title); ti.style.cssText = 'font-size:17px;line-height:1.3;font-weight:600;letter-spacing:-.01em';
-    mid.append(ti, el('span', 'sm muted', t.council), el('span', 'sm muted', day(t.date, 'short')));
-    const co = el('span', 'lg muted', t.council); co.style.cssText = 'flex:none;width:230px';
-    const da = el('span', 'lg muted', day(t.date, 'short')); da.style.cssText = 'flex:none;width:122px;white-space:nowrap';
-    r.append(st, mid, co, da); r.onclick = () => open_(t); return r;
-  }));
-  if (!hit.length) { const p = el('p', '', all.length ? 'No tenders found for that state or council.' : 'No tenders listed yet.'); p.style.cssText = 'margin:0;padding:26px 22px;border-top:1px solid rgba(255,255,255,.12)'; $('list').append(p); }
-}
-function open_(t) {
-  $('who').textContent = `${t.council}, ${t.state}`; $('works').textContent = t.title; $('detail').textContent = t.detail; $('go').href = t.url; $('go').textContent = t.link;
-  $('src').hidden = !t.source; if (t.source) { $('src').href = t.source; $('src').textContent = 'Original source: ' + t.source_link.replace('View ', ''); }
-  const facts = [[t.date_label, day(t.date, 'long')], ['Tender number', t.reference], ['Bids received', t.bids], ['Outcome', t.no_bids ? '' : 'Not awarded'], ['Since then', t.since], ['Where to look', t.page > 1 ? 'Page ' + t.page + (t.source ? ' of the ' + t.source_link.replace(/View (council |tender )?/, '') : '') : ''], ['Last checked', day(t.checked, 'long')]];
-  $('facts').replaceChildren(...facts.filter((f) => f[1]).map(([k, v]) => { const d = el('div', 'fact'), a = el('span', '', k); a.style.color = '#dbe4ff'; d.append(a, el('b', '', v)); return d; }));
-  $('box').showModal();
-}
-function pick(toNone, e) {
-  const b = $(toNone ? 'none' : 'unawarded');
-  if (e && e.detail) { const r = b.getBoundingClientRect(); b.style.setProperty('--x', e.clientX - r.left + 'px'); b.style.setProperty('--y', e.clientY - r.top + 'px'); }      // frost spreads from the fingertip
-  $('none').setAttribute('aria-pressed', toNone); $('unawarded').setAttribute('aria-pressed', !toNone);
-  if (none === toNone) return;
-  none = toNone; history.replaceState(null, '', none ? '#no-bids' : location.pathname); draw();
-  $('list').classList.remove('thaw'); void $('list').offsetWidth; $('list').classList.add('thaw');
-}
-$('none').onclick = (e) => pick(true, e); $('unawarded').onclick = (e) => pick(false, e);
-if (none) pick(true);
-$('x').onclick = () => $('box').close();
-$('box').onclick = (e) => { if (e.target === $('box')) $('box').close(); };
-$('about').onclick = () => $('info').showModal(); $('ax').onclick = () => $('info').close();
-$('info').onclick = (e) => { if (e.target === $('info')) $('info').close(); };
-$('q').oninput = draw;
-fetch('tenders.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => { all = d; draw(); }).catch(() => { $('list').textContent = 'The list could not load. Please try again shortly.'; $('list').style.padding = '26px 22px'; });
-</script>
+
+<dialog id="tender" aria-labelledby="tender-title">
+  <div class="panel">
+    <div class="top">
+      <span class="who" id="tender-council"></span>
+      <button type="button" class="close" aria-label="Close"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+    <h2 id="tender-title"></h2>
+    <p id="tender-detail"></p>
+    <div class="facts" id="tender-facts"></div>
+    <a class="button" id="tender-link" rel="noopener noreferrer"></a>
+    <a class="second" id="tender-source" rel="noopener noreferrer"></a>
+  </div>
+</dialog>
+
+<dialog id="about" aria-labelledby="about-title">
+  <div class="panel">
+    <div class="top">
+      <h2 id="about-title">About</h2>
+      <button type="button" class="close" aria-label="Close"><svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    </div>
+    <p>Unbid Tenders is a free list of Australian council and government tenders that drew no bids or were never awarded. Each week, an AI agent system reads public tender registers, council minutes and state portals to find them, and a person approves every update. Many agencies don’t publish their results, so the list isn’t complete. Some work may since have been filled, so check with the council or agency first.</p>
+    <a class="button" href="https://github.com/rflct5/unbid-tenders" rel="noopener noreferrer">See how it was built</a>
+  </div>
+</dialog>
 </body>
 </html>

@@ -1,5 +1,12 @@
-__pycache__/
-.env
-*.pyc
-.pytest_cache/
+# Secrets
+.env*
+*.key
+*.pem
+
+# Built or temporary
 site/tenders.json
+*.part
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/

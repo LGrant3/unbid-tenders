@@ -1,23 +1,53 @@
-"""Score the model against hand-read passages, next to a plain keyword search.
-  python -m evals.run            keyword baseline only, free
-  python -m evals.run --model    also runs the reader model (needs an API key, a few cents)"""
-import json, sys
+"""Score the reader model against hand-read passages, next to a plain keyword search.
+
+python -m evals.run            # keyword search only, free
+python -m evals.run --model    # also runs the reader model. Needs an API key and costs a few cents
+"""
+
+import argparse
+import json
 from pathlib import Path
 
-L = json.loads(Path("evals/labelled.json").read_text())
+PASSAGES = json.loads((Path(__file__).parent / "labelled.json").read_text(encoding="utf-8"))
 WANT = "no_bids"
 
-def score(name, guesses):
-    tp = sum(g == WANT == l["expected"] for g, l in zip(guesses, L)); said = guesses.count(WANT); real = sum(l["expected"] == WANT for l in L)
-    print(f"{name:<16} said no-bids {said:>3} | right {tp:>3} | precision {tp / max(said, 1):.0%} | recall {tp / real:.0%}")
 
-score("keyword search", [l["keyword_guess"] for l in L])
-if "--model" in sys.argv:
+def report(name, guesses):
+    expected = [p["expected"] for p in PASSAGES]
+    said, real = guesses.count(WANT), expected.count(WANT)
+    right = sum(g == e == WANT for g, e in zip(guesses, expected, strict=True))
+    print(f"{name}: said no bids {said}, right {right}", end="")
+    print(f", precision {right / max(said, 1):.0%}, recall {right / real:.0%}")
+
+
+def run_model():
     import anthropic
-    from scout.judge import Meter, READER, ask, problems
-    client, meter, out = anthropic.Anthropic(), Meter(), []
-    for l in L:
-        f = ask(client, meter, READER, l); g = f.verdict if f and not (f.verdict != "other" and problems(f, l)) else "other"
-        out.append("old" if g == WANT and l["expected"] == "old" else g)       # age is judged later, by code
-        if out[-1] != l["expected"] and WANT in (out[-1], l["expected"]): print("MISS", l["council"], "| expected", l["expected"], "| got", out[-1], "|", l["phrase"])
-    score("reader model", out); print(f"about US${meter.usd:.3f}")
+
+    from scout.judge import READER, Meter, ask, problems
+
+    client, meter, guesses = anthropic.Anthropic(), Meter(), []
+    for p in PASSAGES:
+        finding = ask(client, meter, READER, p)
+        guess = finding.verdict if finding else "other"
+        if guess != "other" and problems(finding, p):
+            guess = "other"
+        if guess == WANT and p["expected"] == "old":
+            guess = "old"  # age is judged later, by code
+        if guess != p["expected"] and WANT in (guess, p["expected"]):
+            print("MISS", p["council"], "| expected", p["expected"], "| got", guess, "|", p["phrase"])
+        guesses.append(guess)
+    report("reader model", guesses)
+    print(meter)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--model", action="store_true", help="also run the reader model")
+    args = parser.parse_args()
+    report("keyword search", [p["keyword_guess"] for p in PASSAGES])
+    if args.model:
+        run_model()
+
+
+if __name__ == "__main__":
+    main()

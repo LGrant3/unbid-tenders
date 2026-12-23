@@ -1,78 +1,159 @@
-"""QBuild eTender (Queensland Government building work). Its public cancelled list prints the reason, such as "No offers received".
+"""QBuild eTender, for Queensland Government building work. Its public cancelled list prints the reason.
 
 python -m scout.qbuild
 """
-import re, time
+
+import re
 from datetime import datetime
-import httpx
-from bs4 import BeautifulSoup
-from .fetch import UA
-from .portals import overlap, save, similar
+
+from .common import FIRST_YEAR
+from .fetch import Portal
+from .portals import clean, overlap, save, similar, soup_of
 
 BASE = "https://etender.hpw.qld.gov.au/public/"
-NONE = re.compile(r"\b(?:no|nil|zero|0)\s+(?:\w+\s+){0,2}?(?:offers?|tenders?|bids?|responses?|submissions?|quotes?|quotations?|tenderers?|tender offers?)\b", re.I)
-NOT_NONE = re.compile(r"conforming|suitable|acceptable|compliant|longer|valid|no tenders? (?:was|were|will be|to be)?\s*(?:accepted|awarded)", re.I)
+NO_OFFERS = re.compile(
+    r"\b(?:no|nil|zero|0)\s+(?:\w+\s+){0,2}?"
+    r"(?:offers?|tenders?|bids?|responses?|submissions?|quotes?|quotations?|tenderers?|tender offers?)\b",
+    re.I,
+)
+# "No conforming offers" means somebody did offer.
+SOME_OFFERS = re.compile(
+    r"conforming|suitable|acceptable|compliant|longer|valid"
+    r"|no tenders? (?:was|were|will be|to be)?\s*(?:accepted|awarded)",
+    re.I,
+)
+WITHDREW = re.compile(r"withdr[ae]w", re.I)
+PRICE = re.compile(r"value for money|higher than|viable option|pricing received outside", re.I)
 
-FAILED = [(re.compile(r"withdr[ae]w", re.I), "Every supplier that made an offer withdrew it, so QBuild cancelled the tender."),
-          (re.compile(r"value for money|higher than|viable option|pricing received outside", re.I), "QBuild received offers but cancelled the tender because of price or value.")]
-
-def failed(reason):
-    """Offers came in, but none worked out. Cancellations for age, scope or a client's change of mind are left out."""
-    return None if re.search(r"^\s*tender withdrawn\s*$", reason, re.I) else next((text for p, text in FAILED if p.search(reason)), None)
-
-def form(soup):
-    return {i["name"]: i.get("value", "") for i in soup.find_all("input", {"type": "hidden"}) if i.get("name")}
-
-def rows(soup):
-    grid = soup.find(id=re.compile("gvTenders$")); out = {}
-    for a in grid.find_all("a", href=re.compile(r"TenderDetailsCancelled\.aspx\?tid=\d+")) if grid else []:
-        tid = re.search(r"tid=(\d+)", a["href"])[1]; r = out.setdefault(tid, {"tid": tid, "links": [], "tr": None}); r["links"].append(a.get_text(" ", strip=True))
-        tr = a.find_parent("tr")
-        while tr is not None and tr.find_parent("table") is not grid: tr = tr.find_parent("tr")
-        r["tr"] = tr
-    for r in out.values():
-        r["text"] = re.sub(r"\s+", " ", r.pop("tr").get_text(" ")).strip()
-        r["number"], r["title"] = r["links"][0], r["links"][-1]; del r["links"]
-        m = re.search(r"Reason:\s*(.*?)\s*Date:\s*(\d{1,2}/\d{1,2}/\d{4})", r["text"])
-        r["reason"], r["cancelled"] = (m[1], datetime.strptime(m[2], "%d/%m/%Y").date().isoformat()) if m else ("", None)
-    return list(out.values())
-
-def listing(c, name, read):
-    """Every page of one public list. read(soup) returns {tid: item}."""
-    url, found, page = f"{BASE}TendersListing{name}.aspx", {}, 1
-    r = c.get(url); r.raise_for_status(); soup = BeautifulSoup(r.text, "lxml")
-    while True:
-        new = {k: v for k, v in read(soup).items() if k not in found}; found.update(new)
-        if not new or f"Page${page + 1}'" not in str(soup).replace("&#39;", "'"): return found
-        page += 1; time.sleep(0.4)
-        data = {**form(soup), "__EVENTTARGET": "ctl00$ContentPlaceHolder1$gvTenders", "__EVENTARGUMENT": f"Page${page}"}
-        for s in soup.find_all("select"):      # keep the filters exactly as the page set them
-            o = s.find("option", selected=True) or s.find("option")
-            if s.get("name") and o: data[s["name"]] = o.get("value", o.get_text())
-        r = c.post(url, data=data); r.raise_for_status(); soup = BeautifulSoup(r.text, "lxml")
-
-def titles(soup):
-    return {re.search(r"tid=(\d+)", a["href"])[1]: a.get_text(" ", strip=True) for a in soup.find_all("a", href=re.compile(r"tid=\d+")) if len(a.get_text(strip=True)) > 14}
 
 def no_offers(reason):
-    return bool(NONE.search(reason)) and not NOT_NONE.search(reason)
+    return bool(NO_OFFERS.search(reason)) and not SOME_OFFERS.search(reason)
+
+
+def failed(reason):
+    """Why nothing was accepted, when offers did come in.
+
+    None for cancellations over age, scope or a client's change of mind.
+    """
+    if reason.strip().lower() == "tender withdrawn":
+        return None
+    if WITHDREW.search(reason):
+        return "Every supplier that made an offer withdrew it, so QBuild cancelled the tender."
+    if PRICE.search(reason):
+        return "QBuild received offers but cancelled the tender because of price or value."
+    return None
+
+
+def iso(day):
+    return datetime.strptime(day, "%d/%m/%Y").date().isoformat()
+
+
+def cancelled(soup):
+    """{id: tender} from one page of the cancelled list."""
+    grid, out = soup.find(id=re.compile("gvTenders$")), {}
+    links = grid.find_all("a", href=re.compile(r"TenderDetailsCancelled\.aspx\?tid=\d+")) if grid else []
+    for a in links:
+        tid = re.search(r"tid=(\d+)", a["href"])[1]
+        if tid in out:  # each tender has two links: its number, then its title
+            out[tid]["title"] = clean(a)
+            continue
+        row = a.find_parent("tr")
+        while row is not None and row.find_parent("table") is not grid:
+            row = row.find_parent("tr")
+        m = re.search(r"Reason:\s*(.*?)\s*Date:\s*(\d{1,2}/\d{1,2}/\d{4})", clean(row))
+        out[tid] = {
+            "number": clean(a),
+            "title": clean(a),
+            "reason": m[1] if m else "",
+            "cancelled": iso(m[2]) if m else None,
+        }
+    return out
+
+
+def titles(soup):
+    """{id: title} from one page of any other list."""
+    links = soup.find_all("a", href=re.compile(r"tid=\d+"))
+    return {re.search(r"tid=(\d+)", a["href"])[1]: clean(a) for a in links if len(clean(a)) > 14}
+
+
+def next_page(soup, page):
+    """The form fields that ask for a page, with the filters exactly as the site set them."""
+    data = {
+        i["name"]: i.get("value", "") for i in soup.find_all("input", {"type": "hidden"}) if i.get("name")
+    }
+    data |= {"__EVENTTARGET": "ctl00$ContentPlaceHolder1$gvTenders", "__EVENTARGUMENT": f"Page${page}"}
+    for s in soup.find_all("select"):
+        chosen = s.find("option", selected=True) or s.find("option")
+        if s.get("name") and chosen:
+            data[s["name"]] = chosen.get("value", chosen.get_text())
+    return data
+
+
+def listing(portal, name, read):
+    """Every page of one public list, joined."""
+    path, found, page = f"TendersListing{name}.aspx", {}, 1
+    soup = soup_of(portal.read(path))
+    while True:
+        new = {k: v for k, v in read(soup).items() if k not in found}
+        found |= new
+        page += 1
+        if not new or f"Page${page}'" not in str(soup).replace("&#39;", "'"):
+            return found
+        soup = soup_of(portal.read(path, "POST", data=next_page(soup, page)))
+
 
 def main():
-    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=90) as c:
-        cancelled = listing(c, "Cancelled", lambda s: {r["tid"]: r for r in rows(s)})
-        if not cancelled: raise SystemExit("The cancelled list came back empty. The page has probably changed.")
-        others = {tid: (where, t) for where in ("Current", "UnderReview", "Accepted") for tid, t in listing(c, where, titles).items()}
-        hits = [r for r in cancelled.values() if no_offers(r["reason"])]
-        for r in hits + [r for r in cancelled.values() if not no_offers(r["reason"]) and failed(r["reason"])]:
-            url = f"{BASE}TenderDetailsCancelled.aspx?tid={r['tid']}"
-            text = re.sub(r"\s+", " ", BeautifulSoup(c.get(url).text, "lxml").get_text(" ")); time.sleep(0.4)
-            m, area = re.search(r"Closing Date/Time : (\d{1,2}/\d{1,2}/\d{4})", text), re.search(r"Local Authorities : (.*?) Tender Category", text)
-            closed = datetime.strptime(m[1], "%d/%m/%Y").date().isoformat() if m else None
-            if (closed or r["cancelled"]) < "2025": continue
-            newer = [(overlap(r["title"], o), f"{w} {t} {o[:90]}") for t, (w, o) in others.items() if int(t) > int(r["tid"]) and similar(r["title"], o)]      # a re-issue always has a higher id
+    with Portal(BASE) as portal:
+        gone = listing(portal, "Cancelled", cancelled)
+        if not gone:
+            raise SystemExit("The cancelled list came back empty. The page has probably changed.")
+        others = {
+            tid: (where, title)
+            for where in ("Current", "UnderReview", "Accepted")
+            for tid, title in listing(portal, where, titles).items()
+        }
+        for tid, t in gone.items():
+            none = no_offers(t["reason"])
+            why = (
+                f"QBuild cancelled this tender. Its notice says: {t['reason']}"
+                if none
+                else failed(t["reason"])
+            )
+            if not why:
+                continue
+            path = f"TenderDetailsCancelled.aspx?tid={tid}"
+            text = clean(soup_of(portal.read(path)))
+            closed = re.search(r"Closing Date/Time : (\d{1,2}/\d{1,2}/\d{4})", text)
+            closed = iso(closed[1]) if closed else None
+            if (closed or t["cancelled"]) < str(FIRST_YEAR):
+                continue
+            area = re.search(r"Local Authorities : (.*?) Tender Category", text)
+            area = area[1].strip() if area else ""
+            # A job that is listed again always has a higher id.
+            newer = [
+                (overlap(t["title"], title), f"{where} {other} {title[:90]}")
+                for other, (where, title) in others.items()
+                if int(other) > int(tid) and similar(t["title"], title)
+            ]
             match = max(newer)[1] if newer else None
-            now = save("QLD", "QBuild" + (f", {area[1]} area" if area and area[1].strip() else ""), r["number"], r["title"], closed, r["cancelled"], f"QBuild cancelled this tender. Its notice says: {r['reason']}" if no_offers(r["reason"]) else failed(r["reason"]), r["reason"], url, match, "no_bids" if no_offers(r["reason"]) else "not_awarded")
-            print(now, r["number"], "|", r["title"][:80], "|", match or "")
-    print(f"{len(cancelled)} cancelled tenders, {len(hits)} with no offers")
+            status = save(
+                state="QLD",
+                buyer=f"QBuild, {area} area" if area else "QBuild",
+                number=t["number"],
+                title=t["title"],
+                closed=closed,
+                decided=t["cancelled"],
+                summary=why,
+                quote=t["reason"],
+                url=BASE + path,
+                verdict="no_bids" if none else "not_awarded",
+                match=match,
+            )
+            print(status, t["number"], "|", t["title"][:80], "|", match or "")
+    print(
+        f"{len(gone)} cancelled tenders, {sum(no_offers(t['reason']) for t in gone.values())} with no offers"
+    )
 
-if __name__ == "__main__": main()
+
+if __name__ == "__main__":
+    main()

@@ -1,43 +1,81 @@
-"""Weekly mode: Claude judges in a chat session instead of through the API.
-The same code checks apply either way, so a made-up quote is refused in both modes.
+"""Stage 2 by hand. Claude judges in a chat session instead of through the API.
 
-  python -m scout.handoff show             passages waiting, short enough to read in chat
-  python -m scout.handoff take FILE.json   verdicts back in: [{"key", "verdict", ...Finding fields}]
+The same code checks apply either way, so a made-up quote is refused in both.
+
+python -m scout.handoff show             # passages waiting, short enough to read in chat
+python -m scout.handoff take FILE.json   # verdicts back in: [{"key", "verdict", ...Finding fields}]
 """
-import json, sys
-from datetime import date
+
+import argparse
+from collections import Counter
 from pathlib import Path
+
 from pydantic import ValidationError
-from .judge import DATA, Finding, load, marked, name, problems
+
+from .common import DATA, dump, load
+from .judge import Finding, marked, path_for, problems, record
+
+EMPTY = dict.fromkeys(("reference", "title", "closed", "decided"))
+
 
 def show(kind=None, width=320):
-    for c in load(DATA / "candidates.json", []):
-        if kind and c["kind"] != kind: continue
-        s = marked(c); i = max(0, s.find(">>>"))
-        print(f"[{c['key']}] {c['council']} | {c['url'].rsplit('/', 1)[-1][:60]}\n{s[max(0, i - width):i + 200]}\n")
+    for p in load(DATA / "candidates.json", []):
+        if kind and p["kind"] != kind:
+            continue
+        text = marked(p)
+        i = max(0, text.find(">>>"))
+        print(f"[{p['key']}] {p['council']} | {p['url'].rsplit('/', 1)[-1][:60]}")
+        print(text[max(0, i - width) : i + 200], end="\n\n")
+
+
+def settle(verdict, passage):
+    """Return (result, reasons it was refused)."""
+    if verdict["verdict"] in ("other", "old"):  # old: true, but closed too long ago to list
+        return f"reader: {verdict['verdict']}", []
+    try:
+        finding = Finding(**EMPTY | {k: v for k, v in verdict.items() if k in Finding.model_fields})
+    except ValidationError:
+        return "refused", ["form not filled in"]
+    if bad := problems(finding, passage):
+        return "refused", bad
+    path = path_for(DATA / "findings", passage["council"], finding)
+    if path.exists():
+        return "already found", []
+    record(path, finding, passage, judged_in="chat")
+    return "agreed", []
+
 
 def take(path):
-    cands, done, n = {c["key"]: c for c in load(DATA / "candidates.json", [])}, load(DATA / "judged.json", {}), {}
-    (DATA / "findings").mkdir(exist_ok=True)
-    for v in json.loads(Path(path).read_text()):
-        c = cands.get(v["key"])
-        if c is None: why = "unknown key"
-        elif v["verdict"] in ("other", "old"): why = f"reader: {v['verdict']}"      # old: true, but closed too long ago to list
+    waiting = {p["key"]: p for p in load(DATA / "candidates.json", [])}
+    done, results = load(DATA / "judged.json", {}), Counter()
+    for verdict in load(Path(path)):
+        key = verdict["key"]
+        if key not in waiting:
+            results["unknown key"] += 1
+            continue
+        why, refused = settle(verdict, waiting[key])
+        results[why] += 1
+        if refused:
+            print("REFUSED", key, "; ".join(refused))  # stays in the queue
         else:
-            try: f = Finding(**{"reference": None, "title": None, "closed": None, "decided": None, **{k: x for k, x in v.items() if k in Finding.model_fields}})
-            except ValidationError: f = None
-            bad = ["form not filled in"] if f is None else problems(f, c)
-            p = f and DATA / "findings" / f"{name(c['council'], f)}.json"
-            if bad: print("REFUSED", v["key"], "; ".join(bad)); n["refused"] = n.get("refused", 0) + 1; continue
-            if p.exists(): why = "already found"
-            else:
-                p.write_text(json.dumps({**f.model_dump(), "key": c["key"], "council": c["council"], "state": c["state"], "url": c["url"], "judged_in": "chat", "found": date.today().isoformat()}, indent=1, ensure_ascii=False)); why = "agreed"
-        if why != "unknown key": done[v["key"]] = why
-        n[why] = n.get(why, 0) + 1
-    (DATA / "judged.json").write_text(json.dumps(done, indent=0))
-    (DATA / "candidates.json").write_text(json.dumps([c for k, c in cands.items() if k not in done], indent=1, ensure_ascii=False))
-    print(n, "| still waiting:", sum(k not in done for k in cands))
+            done[key] = why
+    left = [p for key, p in waiting.items() if key not in done]
+    dump(DATA / "judged.json", done, indent=0)
+    dump(DATA / "candidates.json", left)
+    print(dict(results), "| still waiting:", len(left))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    commands = p.add_subparsers(dest="command", required=True)
+    commands.add_parser("show").add_argument("kind", nargs="?", choices=["no_bids", "not_awarded"])
+    commands.add_parser("take").add_argument("file")
+    args = p.parse_args()
+    if args.command == "show":
+        show(args.kind)
+    else:
+        take(args.file)
+
 
 if __name__ == "__main__":
-    if sys.argv[1] == "show": show(*sys.argv[2:3])
-    else: take(sys.argv[2])
+    main()
